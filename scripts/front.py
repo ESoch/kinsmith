@@ -3,7 +3,7 @@
     uv run --no-project --with playwright --with pillow python scripts/front.py
 
 Uses the Chrome already installed. What stands in a window or on a card is always a photograph of the real page, taken
-after real presses. The blue stage, the edge round a card, the caption and the pointer are drawn here. A picture may be
+after real presses. The stage, the edge round a card, the caption and the pointer are drawn here. A picture may be
 seen on white or on black, because GitHub's own theme can differ from the computer's: so each brings its own ground.
 """
 
@@ -60,6 +60,7 @@ STILLS = {
 
 # The moving picture. Its window is as high as the cover of the family, so that the cover fills it.
 TOUR = "tour.gif"
+STEEL = "#b9c4cd"  # under the stills: quieter than the blue of the moving picture
 TOP, EDGE = 66, 28  # the room for the caption, and for the stage round the window
 WORD = 0.6  # seconds for each large word that is new, and never under LEAST for a line of them
 LEAST = 2.0
@@ -171,7 +172,7 @@ class Studio:
             shots = [self.card(name, scale, *card) for card in column]
             cards = (f'<div class="card">{self.shown(shot)}</div>' for shot in shots)
             inside += f'<div class="column">{"".join(cards)}</div>'
-        return self.stage(inside, edge, pad, gap)
+        return self.stage(inside, edge, pad, gap, ground=STEEL)
 
     @staticmethod
     def shown(shot):
