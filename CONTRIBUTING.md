@@ -15,7 +15,7 @@ Read [docs/design.md](docs/design.md). The three rules at the top decide every c
 
 If you change how a page looks, remake the pictures on the front page. This needs [uv](https://docs.astral.sh/uv/) and Chrome:
 
-    uv run --no-project --with playwright python scripts/check_site.py --front
+    uv run --no-project --with playwright --with pillow python scripts/front.py
 
 Maintainers run `scripts/release.sh` before a release: it stops if a public page has a blank to fill in, or if the public repository has GitHub's private report form turned off.
 

@@ -1,24 +1,21 @@
 <h1>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/logo/readme-header-dark.svg">
-    <img src="docs/logo/readme-header-light.svg" alt="Kinsmith. Made by one. Tested by another." width="640">
-  </picture>
+  <img src="docs/logo/readme-header.svg" alt="Kinsmith. Made by one. Tested by another." width="838">
 </h1>
 
 **Give your name. Get a family tree you can question.** Open any link and read the record behind it. Open any gap and read why it is empty.
 
-Kinsmith puts the AI agent you already use to work on your family. It asks what you know, looks for the records and cites them, and a second agent checks those records before any link is called confirmed. What you get is a private page that opens from your own disk. It works offline and by keyboard alone, fits a phone and follows your dark setting.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/proof-dark.png">
-  <img src="docs/proof-light.png" alt="A page headed: Tobias Quillfeather of the mill was the father of Bram Quillfeather. Confirmed. Below it are the words of two records, a baptism and a will. Beside them, under Who else was considered: Tobias Quillfeather, carter, ruled out. He was buried on 20 January 1860, and Bram was born two years later.">
-</picture>
-
-**Two men, one name, one village.** One press shows which of them was Bram's father, and why the other was not.
-
-**[Start your own](#start)** with a paid Claude plan, on macOS or Linux. Or [open this invented family](#in-a-terminal) on your computer first.
+**[Start your own](#start)** with a paid Claude plan, on macOS or Linux. Or try [the invented family below](#in-a-terminal) on your computer.
 
 > **An early version, looking for testers.** Try it on your own family, then [say how it went](https://github.com/ESoch/kinsmith/issues/new?template=tried.yml). Leave names and pictures out.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/tour.png">
+  <img src="docs/tour.gif" alt="A moving picture of an invented family's page, which asks: Who was Bram's father? First its cover, the Quillfeathers of Nether Sallow: eight people, back to about 1830, over a village and a ship. Then a pointer presses Explore the tree, and in the round tree an ancestor, Tobias Quillfeather of the mill. It presses See the proof, and the page says: Tobias Quillfeather of the mill was the father of Bram Quillfeather. Confirmed. Below are the words of a baptism and a will, and beside them another man of the same name, a carter, ruled out.">
+</picture>
+
+**Two men, one name, one village.** The proof shows which of them was Bram's father, and why the other was not.
+
+Kinsmith puts the AI agent you already use to work on your family. It asks what you know, looks for the records and cites them, and a second agent checks those records before any link is called confirmed. What you get is a private page that opens from your own disk. It works offline and by keyboard alone, fits a phone and follows your dark setting.
 
 [![Tests](https://github.com/ESoch/kinsmith/actions/workflows/test.yml/badge.svg)](https://github.com/ESoch/kinsmith/actions/workflows/test.yml)
 
@@ -26,42 +23,25 @@ Kinsmith puts the AI agent you already use to work on your family. It asks what 
 
 **Every link opens to its proof.** The record's own words, who checked it, and who else it could have been.
 
+<img src="docs/proof.png" alt="Three parts of one page. Confirmed: Tobias Quillfeather of the mill was the father of Bram Quillfeather. What the records say: a baptism of 1862, with the words Bram, son of Tobias Quillfeather and Wenna, abode the mill, and a will proved in 1891, with the words To my son Bram, shoemaker in Nether Sallow. Who else was considered: Tobias Quillfeather, carter, ruled out. He was buried on 20 January 1860, and Bram was born two years later.">
+
 **Every gap opens to its reason.** What was searched, an entry that could be read in the same place, and what might open it again.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/gap-dark.png">
-  <img src="docs/gap-light.png" alt="A page headed: Who was the father of Wenna Quillfeather? Stopped, no answer yet. Three kinds of record were searched and had nothing. The entry of her marriage might open it again. Under the search of civil births it names an entry that could be read there: Ann Croombe, born 11 July 1837.">
-</picture>
+<img src="docs/gap.png" alt="Two parts of one page. The question, Who was the father of Wenna Quillfeather? Stopped, no answer yet: three kinds of record were searched and had nothing. Then what was searched: the civil births of the district from July 1837 to the end of 1839, with no girl called Wenna, and an entry that could be read there, Ann Croombe, born 11 July 1837.">
 
 **Every sentence of a story opens its record.** Read a short account of a life or a moment, and press any line of it. What the records do not say stands at the end, and a photograph that shows only the place says so.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/story-dark.jpg">
-  <img src="docs/story-light.jpg" alt="Part of a story about a drive to Yellowstone in 1926. The sentence, The last she had patched herself, with sole leather and boot thread, and it holds, is pressed, and under it are the words of the postcard they come from. Beside it is an old photograph of a touring car in front of a geyser, marked: Not the family.">
-</picture>
+<img src="docs/story.png" alt="Part of a story about a drive to Yellowstone in 1926. The sentence, The last she had patched herself, with sole leather and boot thread, and it holds, is pressed, and under it are the words of the postcard they come from. Beside it is an old photograph of a car stuck in a muddy road, marked: Not the family.">
 
 <sub>Photograph: National Park Service. [Credits for every photograph in the invented family](kinsmith/start/demo/CREDITS.md).</sub>
 
 **One sentence starts it, and the page fills in by itself.** Your agent asks about your parents and the papers you have at home. Then it searches, checks and carries on. Leave the page open: new people and links appear while the agents work. Stop when you like and go on another day.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/home-dark.png">
-  <img src="docs/home-light.png" alt="The home page of an invented family, the Quillfeathers of Nether Sallow: eight people, back to about 1830, four of five links confirmed, and a round chart in which empty circles mark who has not been found yet.">
-</picture>
-
 **Drag a year to see who was alive together.** Each life is a bar on its side of the family, and the page says what happened that year.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/timeline-dark.png">
-  <img src="docs/timeline-light.png" alt="A timeline set to 1891, headed: In 1891, 4 of the family were alive. A hill shows how many were alive in each year. Under it a line runs down through the bars of their lives, with their ages: Tobias about 61, his son Bram 29, Ada 2 and Owen about 7.">
-</picture>
+<img src="docs/timeline.png" alt="A timeline set to 1891. A hill shows how many of the family were alive in each year, and under it stands: In 1891, 4 of the family were alive. Beside it are their ages in that year: Tobias about 61, his son Bram 29, Owen about 7 and Ada 2.">
 
 **The stats show how far you got.** How far back each side goes, how sure that is, and where the evidence comes from. Press a number to see what it counts.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/stats-dark.png">
-  <img src="docs/stats-light.png" alt="The stats of the same family: 8 people, 5 links established, 17 separate records, earliest year about 1830. A table shows how far each side goes: three grandparents are found, two confirmed and one probable, and the mother's mother is not found yet.">
-</picture>
 
 **A copy for relatives,** without the people in your tree who may be living, as far as its dates show: `./kinsmith page --share ~/for-relatives`, a new folder outside your family's. Read it before you send it, and send the whole folder.
 

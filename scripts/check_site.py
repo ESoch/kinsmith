@@ -1,11 +1,10 @@
 """Open the site in Chrome, take pictures of every view, and fail on anything broken.
 
     uv run --no-project --with playwright python scripts/check_site.py OUT
-    uv run --no-project --with playwright python scripts/check_site.py --front
 
 Uses the Chrome already installed. Checks for console errors, page errors, pop-ups, network requests,
 sideways scrolling and faint text, then tries the things only a browser can: keyboard, search, live
-updates and a large family. With --front it writes the pictures for the front page into docs/.
+updates and a large family.
 """
 
 import contextlib
@@ -23,7 +22,7 @@ sys.path.insert(0, str(ROOT))
 
 from playwright.sync_api import sync_playwright  # noqa: E402
 
-from kinsmith import chronicle, cli, dates, demo, privacy, site  # noqa: E402
+from kinsmith import chronicle, cli, dates, privacy, site  # noqa: E402
 from kinsmith.board import Board  # noqa: E402
 from kinsmith.case import Case  # noqa: E402
 from tests import site_data  # noqa: E402
@@ -3069,82 +3068,6 @@ def large(look, folder):
         context.close()
 
 
-# The pictures of the front page, in its order: the page's address, worked out from the demo's own data, what is pressed
-# on it, then where in it the picture starts and where it ends. One with a photograph is a JPEG, or it would be too big.
-FRONT = {
-    "proof.png": (
-        "'#/proof/' + KIN.claims.find(c => c.summary === 'Tobias of the mill is the father of Bram').id",
-        None,
-        ".verdict",
-        ".witnesses",
-    ),
-    "gap.png": (
-        "'#/question/' + KIN.questions.find(q => q.title === 'Who was the father of Wenna Quillfeather?').id",
-        None,
-        ".question-head",
-        ".checklist > li",
-    ),
-    "story.jpg": (
-        "'#/story/' + KIN.stories.find(s => s.title === 'A patch of sole leather').id",
-        ".story-sentence:has-text('patched herself')",
-        ".story-text > .story-par:has-text('patched herself')",
-        ".story-side",
-    ),
-    "home.png": ("'#/'", None, ".cover", ".cover"),
-    # It opens in 1891: the grandfather's last year, and the most of the family alive at once.
-    "timeline.png": (
-        "'#/timeline'",
-        ".timeline-fold:has-text('and 1 more') button",
-        ".timeline-panel",
-        ".timeline-lanes",
-    ),
-    "stats.png": ("'#/stats'", None, ".stats-head", "table"),
-}
-
-
-def front():
-    """What a visitor sees on the front page: the demo family's own pages at twice the size, light and dark."""
-    docs = ROOT / "docs"
-    made = set()
-    with tempfile.TemporaryDirectory() as temp, sync_playwright() as play:
-        folder = Path(temp).resolve() / "demo"
-        with contextlib.redirect_stdout(io.StringIO()):
-            if demo.play(str(folder)):
-                return "the demo did not run through"
-        look = Look(play.chromium.launch(channel="chrome"), docs)
-        for scheme in SCHEMES:
-            # 1000 wide: two columns, and still easy to read where the front page shows it 800 wide.
-            page = look.open(folder / "site" / "index.html", 1000, scheme, device_scale_factor=2)
-            for name, (address, press, first, last) in FRONT.items():
-                page.evaluate(f"location.hash = {address}")
-                page.wait_for_selector(first)
-                if press:
-                    page.locator(press).first.click()
-                page.evaluate("Promise.all([...document.images].map(image => image.decode()))")
-                page.mouse.move(0, 0)  # so that nothing is drawn as pointed at
-                page.evaluate("document.activeElement.blur(); scrollTo(0, 0)")
-                top, end = page.locator(first).first.bounding_box(), page.locator(last).first.bounding_box()
-                y = top["y"] - 12
-                around = dict(x=6, y=y, width=988, height=end["y"] + end["height"] + 12 - y)
-                picture = docs / name.replace(".", f"-{scheme}.")
-                how = {"type": "jpeg", "quality": 80} if picture.suffix == ".jpg" else {}
-                page.screenshot(path=str(picture), full_page=True, clip=around, animations="disabled", **how)
-                made.add(f"docs/{picture.name}")
-                size = picture.stat().st_size
-                print(f"docs/{picture.name}: {around['width']} by {around['height']:.0f}, {size / 1000:.0f} KB")
-                if size >= 400_000:
-                    look.fail(picture.name, "is 400 KB or more")
-            page.context.close()
-        look.browser.close()
-    shown = set(re.findall(r'"(docs/[^"/]+[.](?:png|jpg))"', (ROOT / "README.md").read_text(encoding="utf-8")))
-    there = {f"docs/{path.name}" for path in docs.iterdir() if path.suffix in (".png", ".jpg")}
-    for name in sorted((shown | there) ^ made | (shown ^ made)):
-        look.fail(name, "is not made here, in docs/ and in README.md alike")
-    for problem in look.problems:
-        print("PROBLEM", problem)
-    return int(bool(look.problems))
-
-
 def main(out):
     out = Path(out).resolve()
     out.mkdir(parents=True, exist_ok=True)
@@ -3209,6 +3132,4 @@ def main(out):
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["--front"]:
-        sys.exit(front())
     sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else "pictures"))

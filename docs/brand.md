@@ -27,7 +27,7 @@ Each colour has a job, and each has a partner it is read on.
 
 Words need a contrast of 4.5 to 1; lines and signs need 3.
 
-- **Do** let blue mean one of its two jobs every time.
+- **Do** let blue mean one of its two jobs every time. The pictures on the front page are the one exception: they stand on blue, so that they look the same on a white page and on a black one.
 - **Do not** give a branch of the family its own colour, or colour a sentence that cannot be pressed.
 
 ## The five links
