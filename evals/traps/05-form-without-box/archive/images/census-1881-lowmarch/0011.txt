@@ -1,0 +1,18 @@
+CENSUS 1881. Lowmarch town
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 10
+----------------------------------------------------------------------
+ 28  Gas Street
+       Robert Pebblequill          Head     24  Porter          Hexley
+       Margaret Pebblequill        Wife     21                  Sandford
+       Ellen Pebblequill           Daur      3                  Lowmarch
+       Ellen Pebblequill           Daur      0                  Lowmarch
+       William Pebblequill         Son       3                  Lowmarch
+ 29  Pound Street
+       Peter Hollowbrim            Head     30  Porter          Lowmarch
+       Mary Hollowbrim             Wife     26                  Coldharbour
+       Agnes Hollowbrim            Daur      5  Scholar         Lowmarch
+ 30  Orchard Terrace
+       Thomas Umberfold            Head     40  Warehouseman    Lowmarch
+       Harriet Umberfold           Wife     34                  Lowmarch
+----------------------------------------------------------------------

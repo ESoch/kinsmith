@@ -1,0 +1,20 @@
+CENSUS 1861. Parish of Hexley
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 12
+----------------------------------------------------------------------
+ 34  Gas Street
+       James Glimmerton            Head     30  Warehouseman    Sandford
+       Sarah Glimmerton            Wife     27                  Sandford
+       Edward Glimmerton           Son       5  Scholar         Hexley
+ 35  Pound Street
+       Samuel Cinderwhit           Head     51  Warehouseman    Sandford
+       Elizabeth Cinderwhit        Wife     50                  Coldharbour
+       John Cinderwhit             Son       5  Scholar         Hexley
+       James Cinderwhit            Son      15                  Hexley
+ 36  Tanner Row
+       Robert Kettlewhistle        Head     49  Gardener        Sandford
+       Agnes Kettlewhistle         Wife     44                  Sandford
+       Henry Kettlewhistle         Son       1                  Hexley
+       John Kettlewhistle          Son       8  Scholar         Hexley
+       William Kettlewhistle       Son      15                  Hexley
+----------------------------------------------------------------------

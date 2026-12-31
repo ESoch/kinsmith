@@ -1,0 +1,20 @@
+CENSUS 1861. Parish of Hexley
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 4
+----------------------------------------------------------------------
+ 10  Gas Street
+       Thomas Quicksedge           Head     52  Platelayer      Sandford
+       Margaret Quicksedge         Wife     47                  Sandford
+       Ann Quicksedge              Daur      9  Scholar         Hexley
+ 11  Ferry Road
+       Samuel Underbough           Head     32  Porter          Sandford
+       Elizabeth Underbough        Wife     27                  Sandford
+       James Underbough            Son       3                  Hexley
+       Louisa Underbough           Daur      5  Scholar         Hexley
+ 12  Orchard Terrace
+       John Tumblewick             Head     44  Porter          Hexley
+       Margaret Tumblewick         Wife     38                  Coldharbour
+       Edward Tumblewick           Son      12  Scholar         Hexley
+       Fanny Tumblewick            Daur      0                  Hexley
+       Margaret Tumblewick         Daur     15                  Hexley
+----------------------------------------------------------------------

@@ -1,0 +1,19 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 12
+----------------------------------------------------------------------
+ 34  Stonebeck Foot
+       George Copperquill          Head     29  Labourer        Marlby
+       Fanny Copperquill           Wife     25                  Marlby
+       James Copperquill           Son       6  Scholar         Stonebeck
+       Daniel Copperquill          Son       8  Scholar         Stonebeck
+ 35  Stonebeck
+       Francis Whortlecombe        Head     42  Carrier         Stonebeck
+       Ellen Whortlecombe          Wife     41                  Gill Head
+       Thomas Whortlecombe         Son       2                  Stonebeck
+       Daniel Whortlecombe         Son       6  Scholar         Stonebeck
+       Samuel Whortlecombe         Son      10  Scholar         Stonebeck
+ 36  Stonebeck Foot
+       Edward Copperquill          Head     33  Carrier         Stonebeck
+       Ann Copperquill             Wife     31                  Stonebeck
+----------------------------------------------------------------------

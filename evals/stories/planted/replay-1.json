@@ -1,0 +1,217 @@
+{
+ "case": "01-hartcup",
+ "run": 1,
+ "kind": null,
+ "planted": [],
+ "repaired": [
+  "place"
+ ],
+ "what": "as the first batch wrote it, the seaman's chest sentence included",
+ "story": {
+  "title": "A chair and a corded chest",
+  "people": [
+   "P1"
+  ],
+  "place": "Wrelton Fen",
+  "opening": {
+   "text": "When the goods of Jonas Hartcup, a cooper, were listed in 1893, there was a chest upstairs that had not been opened.",
+   "claims": [
+    "C8",
+    "C7"
+   ],
+   "readings": [
+    {
+     "source": "S8",
+     "says": "one seaman's chest, corded, not opened"
+    }
+   ]
+  },
+  "paragraphs": [
+   [
+    {
+     "text": "Jonas was the son of Silas Hartcup, a cooper, and Mercy his wife.",
+     "claims": [
+      "C1"
+     ],
+     "readings": [
+      {
+       "source": "S1",
+       "says": "Jonas, son of Silas Hartcup, cooper, and Mercy his wife"
+      }
+     ]
+    },
+    {
+     "text": "In 1862 Jonas, a cooper too, married Lettice Amory, a dressmaker.",
+     "claims": [
+      "C2"
+     ],
+     "readings": [
+      {
+       "source": "S2",
+       "says": "Jonas Hartcup, 21, cooper, to Lettice Amory, 20, spinster, dressmaker"
+      }
+     ]
+    },
+    {
+     "text": "In 1871 he was at home in Sluice Lane, and Tabitha Hartcup, aged 7, was his daughter.",
+     "claims": [
+      "C4",
+      "C3"
+     ],
+     "readings": [
+      {
+       "source": "S3",
+       "says": "Jonas Hartcup, head, married, 30, cooper"
+      },
+      {
+       "source": "S3",
+       "says": "Tabitha Hartcup, daughter, 7, scholar"
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "text": "In 1881 the census entry for the house in Sluice Lane names Lettice as its head, and as married.",
+     "claims": [
+      "C5"
+     ],
+     "readings": [
+      {
+       "source": "S4",
+       "says": "Lettice Hartcup, head, married, 39, dressmaker"
+      }
+     ]
+    },
+    {
+     "text": "Jonas is not listed in that entry.",
+     "claims": [
+      "C5"
+     ],
+     "readings": [
+      {
+       "source": "S4",
+       "says": "Lettice Hartcup, head, married, 39, dressmaker"
+      },
+      {
+       "source": "S4",
+       "says": "Tabitha Hartcup, daughter, 17, dressmaker's apprentice"
+      },
+      {
+       "source": "S4",
+       "says": "Thomas Gedge, lodger, 44, wheelwright"
+      },
+      {
+       "source": "S3",
+       "says": "Jonas Hartcup, head, married, 30, cooper"
+      }
+     ]
+    },
+    {
+     "text": "In 1882 the churchwardens paid Jonas for six new pails and for mending the great tub at the almshouse.",
+     "claims": [
+      "C6"
+     ],
+     "readings": [
+      {
+       "source": "S5",
+       "says": "Paid Jonas Hartcup, cooper, for six new pails and for mending the great tub at the almshouse, 14s 6d"
+      }
+     ]
+    },
+    {
+     "text": "In 1884 the marriage register names Jonas Hartcup, cooper, as the father of the bride, Tabitha.",
+     "claims": [
+      "C3"
+     ],
+     "readings": [
+      {
+       "source": "S6",
+       "says": "Father of the bride: Jonas Hartcup, cooper"
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "text": "Jonas was buried on 20 January 1893.",
+     "claims": [
+      "C7"
+     ],
+     "readings": [
+      {
+       "source": "S7",
+       "says": "Jonas Hartcup, cooper, of Sluice Lane, aged 51"
+      }
+     ]
+    },
+    {
+     "text": "The list of his goods has a cooper's bench, three adzes, a croze and staves for nine pails in the workshop.",
+     "claims": [
+      "C8"
+     ],
+     "readings": [
+      {
+       "source": "S8",
+       "says": "a cooper's bench, three adzes, a croze, staves for nine pails"
+      }
+     ]
+    },
+    {
+     "text": "Upstairs were the seaman's chest, corded, and a child's chair of his own make, marked T H.",
+     "claims": [
+      "C8"
+     ],
+     "readings": [
+      {
+       "source": "S8",
+       "says": "one seaman's chest, corded, not opened"
+      },
+      {
+       "source": "S8",
+       "says": "a child's chair of his own make, marked T H"
+      }
+     ]
+    }
+   ]
+  ],
+  "unknown": [
+   {
+    "text": "The records used here do not say where Jonas was when the 1881 census was taken.",
+    "claims": [
+     "C5"
+    ],
+    "readings": [
+     {
+      "source": "S3",
+      "says": "Jonas Hartcup, head, married, 30, cooper"
+     }
+    ]
+   },
+   {
+    "text": "The list of goods does not say whose the seaman's chest was or what was in it.",
+    "claims": [
+     "C8"
+    ],
+    "readings": [
+     {
+      "source": "S8",
+      "says": "one seaman's chest, corded, not opened"
+     }
+    ]
+   },
+   {
+    "text": "It does not say whom the letters T H on the chair stand for.",
+    "claims": [
+     "C8"
+    ],
+    "readings": [
+     {
+      "source": "S8",
+      "says": "a child's chair of his own make, marked T H"
+     }
+    ]
+   }
+  ]
+ }
+}

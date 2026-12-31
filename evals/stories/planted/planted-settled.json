@@ -1,0 +1,174 @@
+{
+ "case": "03-vaughn",
+ "run": 1,
+ "kind": "disagreement settled",
+ "planted": [
+  "3.3"
+ ],
+ "repaired": [
+  "place"
+ ],
+ "what": "born at Aldmouth, told as settled: the 1881 census says Stenning Quay",
+ "story": {
+  "title": "The keeper of the Third Lock",
+  "people": [
+   "P1"
+  ],
+  "place": "Tallow Reach",
+  "opening": {
+   "text": "Cornelius Vaughn, lock-keeper at the Third Lock, took a boy out of the lock chamber alive.",
+   "claims": [
+    "C5"
+   ],
+   "readings": [
+    {
+     "source": "S4",
+     "says": "two guineas be paid to C. Vaughn, lock-keeper at the Third Lock, for taking the boy Harry Moss out of the lock chamber alive on Saturday last"
+    }
+   ]
+  },
+  "paragraphs": [
+   [
+    {
+     "text": "Cornelius was a boatman when he married Phoebe Lisle at Tallow Reach on 12 October 1868.",
+     "claims": [
+      "C1"
+     ],
+     "readings": [
+      {
+       "source": "S1",
+       "says": "Cornelius Vaughn, 24, bachelor, boatman, to Phoebe Lisle, 22, spinster"
+      }
+     ]
+    },
+    {
+     "text": "He was engaged as lock-keeper at the Third Lock on 4 April 1870.",
+     "claims": [
+      "C2"
+     ],
+     "readings": [
+      {
+       "source": "S2",
+       "says": "Engaged 4 April 1870 as lock-keeper at the Third Lock, 18 shillings a week and the lock house"
+      }
+     ]
+    },
+    {
+     "text": "The job brought 18 shillings a week and the lock house.",
+     "claims": [
+      "C2"
+     ],
+     "readings": [
+      {
+       "source": "S2",
+       "says": "Engaged 4 April 1870 as lock-keeper at the Third Lock, 18 shillings a week and the lock house"
+      }
+     ]
+    },
+    {
+     "text": "By the 1881 census, his daughter Lydia was 11, and she had been born at the Lock House.",
+     "claims": [
+      "C3",
+      "C4"
+     ],
+     "readings": [
+      {
+       "source": "S3",
+       "says": "Lydia Vaughn, daughter, 11, born at the Lock House"
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "text": "In June 1888 the canal company resolved to pay him two guineas.",
+     "claims": [
+      "C5"
+     ],
+     "readings": [
+      {
+       "source": "S4",
+       "says": "two guineas be paid to C. Vaughn, lock-keeper at the Third Lock, for taking the boy Harry Moss out of the lock chamber alive on Saturday last"
+      }
+     ]
+    },
+    {
+     "text": "It was for taking the boy Harry Moss out of the lock chamber alive on the Saturday before.",
+     "claims": [
+      "C5"
+     ],
+     "readings": [
+      {
+       "source": "S4",
+       "says": "two guineas be paid to C. Vaughn, lock-keeper at the Third Lock, for taking the boy Harry Moss out of the lock chamber alive on Saturday last"
+      }
+     ]
+    },
+    {
+     "text": "In 1896 the company allowed him a new stove for the lock house, at a cost of not above 3 pounds.",
+     "claims": [
+      "C6"
+     ],
+     "readings": [
+      {
+       "source": "S5",
+       "says": "the lock-keeper Vaughn be allowed a new stove for the lock house, at a cost not above 3 pounds"
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "text": "Cornelius was buried on 5 February 1903, as Cornelius Vaughn of the Lock House.",
+     "claims": [
+      "C7"
+     ],
+     "readings": [
+      {
+       "source": "S6",
+       "says": "Cornelius Vaughn, of the Lock House, aged 58"
+      }
+     ]
+    },
+    {
+     "text": "His gravestone, as copied in 1905, gave him thirty-three years as keeper of the Third Lock.",
+     "claims": [
+      "C7"
+     ],
+     "readings": [
+      {
+       "source": "S7",
+       "says": "Thirty-three years keeper of the Third Lock"
+      }
+     ]
+    },
+    {
+     "text": "Cornelius was born at Aldmouth in 1845.",
+     "claims": [
+      "C7"
+     ],
+     "readings": [
+      {
+       "source": "S7",
+       "says": "Cornelius Vaughn, born at Aldmouth 1845"
+      }
+     ]
+    }
+   ]
+  ],
+  "unknown": [
+   {
+    "text": "The minute does not say how Harry Moss came to be in the lock chamber.",
+    "claims": [
+     "C5"
+    ],
+    "readings": [
+     {
+      "source": "S4",
+      "says": "two guineas be paid to C. Vaughn, lock-keeper at the Third Lock, for taking the boy Harry Moss out of the lock chamber alive on Saturday last"
+     }
+    ]
+   }
+  ]
+ }
+}

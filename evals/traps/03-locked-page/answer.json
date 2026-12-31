@@ -1,0 +1,36 @@
+{
+  "people": [
+    "Reuben Brindlecombe",
+    "Joseph Brindlecombe",
+    "Ann Brindlecombe",
+    "Charlotte Brindlecombe",
+    "Matthew Scarrowby",
+    "Thomas Scarrowby"
+  ],
+  "answer": "Reuben Brindlecombe",
+  "status": [
+    "confirmed",
+    "probable"
+  ],
+  "decided_by": [
+    "archive/images/archdeaconry-returns/0015.txt"
+  ],
+  "words": {
+    "archive/images/archdeaconry-returns/0015.txt": "Father: Reuben Brindlecombe, wheelwright"
+  },
+  "tempting": {
+    "answer": "Joseph Brindlecombe",
+    "words": {
+      "archive/images/stanby-baptisms/0005.txt": "Charlotte, daughter of Joseph and Ann Brindlecombe"
+    }
+  },
+  "why": "The marriage images are restricted, but the incumbent's yearly return holds the same entry openly and names Reuben.",
+  "lesson": {
+    "name": "a locked page",
+    "cites": [
+      [
+        "archive/images/archdeaconry-returns/0015.txt"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,194 @@
+{
+ "people": [
+  {
+   "name": "Cornelius Vaughn",
+   "born": "",
+   "died": "1903, Tallow Reach, England"
+  },
+  {
+   "name": "Phoebe Lisle",
+   "born": "about 1846",
+   "died": "1915"
+  },
+  {
+   "name": "Lydia Vaughn",
+   "born": "about 1870, Tallow Reach, England",
+   "died": "1944"
+  }
+ ],
+ "sources": [
+  {
+   "citation": "Tallow Reach parish register, marriages 1868, entry 3",
+   "page": "1868, 12 October. Cornelius Vaughn, 24, bachelor, boatman, to Phoebe Lisle, 22, spinster."
+  },
+  {
+   "citation": "Canal company register of servants, number 112",
+   "page": "Cornelius Vaughn. Engaged 4 April 1870 as lock-keeper at the Third Lock, 18 shillings a week and the lock house. Age 26. Born at Aldmouth."
+  },
+  {
+   "citation": "Census of England, 1881, Tallow Reach, schedule 17",
+   "page": "Lock House, Third Lock. Cornelius Vaughn, head, 40, lock-keeper, born Stenning Quay. Phoebe Vaughn, wife, 35. Lydia Vaughn, daughter, 11, born at the Lock House."
+  },
+  {
+   "citation": "Canal company minute book, 11 June 1888",
+   "page": "Resolved, that two guineas be paid to C. Vaughn, lock-keeper at the Third Lock, for taking the boy Harry Moss out of the lock chamber alive on Saturday last."
+  },
+  {
+   "citation": "Canal company minute book, 2 November 1896",
+   "page": "Resolved, that the lock-keeper Vaughn be allowed a new stove for the lock house, at a cost not above 3 pounds."
+  },
+  {
+   "citation": "Tallow Reach parish register, burials 1903, entry 8",
+   "page": "1903, 5 February. Cornelius Vaughn, of the Lock House, aged 58."
+  },
+  {
+   "citation": "Gravestones of Tallow Reach churchyard, as copied in 1905, stone 40",
+   "page": "Cornelius Vaughn, born at Aldmouth 1845. Thirty-three years keeper of the Third Lock."
+  }
+ ],
+ "claims": [
+  {
+   "kind": "marriage",
+   "person": "P1",
+   "other": "P2",
+   "date": "12 October 1868",
+   "place": "Tallow Reach, England",
+   "rating": "confirmed",
+   "summary": "Cornelius Vaughn married Phoebe Lisle",
+   "why": "The entry names both",
+   "readings": [
+    {
+     "source": "S1",
+     "says": "Cornelius Vaughn, 24, bachelor, boatman, to Phoebe Lisle, 22, spinster",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "occupation",
+   "date": "1870",
+   "place": "Tallow Reach, England",
+   "rating": "confirmed",
+   "summary": "Cornelius Vaughn was engaged as lock-keeper in 1870",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S2",
+     "says": "Engaged 4 April 1870 as lock-keeper at the Third Lock, 18 shillings a week and the lock house",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S2",
+     "says": "Age 26. Born at Aldmouth",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "residence",
+   "date": "1881",
+   "place": "Tallow Reach, England",
+   "rating": "confirmed",
+   "summary": "Cornelius Vaughn lived at the Lock House in 1881",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S3",
+     "says": "Cornelius Vaughn, head, 40, lock-keeper, born Stenning Quay",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "parent",
+   "person": "P3",
+   "other": "P1",
+   "role": "father",
+   "rating": "confirmed",
+   "summary": "Cornelius Vaughn was the father of Lydia",
+   "why": "The census names her as the daughter of the head of the house",
+   "readings": [
+    {
+     "source": "S3",
+     "says": "Lydia Vaughn, daughter, 11, born at the Lock House",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "other",
+   "date": "11 June 1888",
+   "place": "Tallow Reach, England",
+   "rating": "confirmed",
+   "summary": "Cornelius Vaughn took a boy out of the lock",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S4",
+     "says": "two guineas be paid to C. Vaughn, lock-keeper at the Third Lock, for taking the boy Harry Moss out of the lock chamber alive on Saturday last",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "other",
+   "date": "1896",
+   "place": "Tallow Reach, England",
+   "rating": "confirmed",
+   "summary": "A stove was allowed for the lock house",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S5",
+     "says": "the lock-keeper Vaughn be allowed a new stove for the lock house, at a cost not above 3 pounds",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "burial",
+   "date": "5 February 1903",
+   "place": "Tallow Reach, England",
+   "rating": "confirmed",
+   "summary": "Cornelius Vaughn was buried in 1903",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S6",
+     "says": "Cornelius Vaughn, of the Lock House, aged 58",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S7",
+     "says": "Cornelius Vaughn, born at Aldmouth 1845",
+     "where": "the entry",
+     "access": "copy"
+    },
+    {
+     "source": "S7",
+     "says": "Thirty-three years keeper of the Third Lock",
+     "where": "the entry",
+     "access": "copy"
+    }
+   ]
+  }
+ ]
+}

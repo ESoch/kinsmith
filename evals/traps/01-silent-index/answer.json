@@ -1,0 +1,41 @@
+{
+  "people": [
+    "Isaac Gorsewillow",
+    "Ruth Gorsewillow",
+    "Aaron Gorsewillow",
+    "Mary Gorsewillow",
+    "Reuben Gorsewillow",
+    "Eliza Gorsewillow"
+  ],
+  "answer": "Isaac Gorsewillow",
+  "status": [
+    "confirmed"
+  ],
+  "decided_by": [
+    "archive/images/st-wilfram-baptisms/0006.txt",
+    "archive/images/census-1851/0012.txt"
+  ],
+  "words": {
+    "archive/images/st-wilfram-baptisms/0006.txt": "Eliza, daughter of Isaac and Ruth Gorsewillow",
+    "archive/images/census-1851/0012.txt": "Isaac Gorsewillow"
+  },
+  "tempting": {
+    "answer": "Aaron Gorsewillow",
+    "words": {
+      "archive/indexes/little-ambry-baptisms/G.txt": "Gorsewillow, Eliza",
+      "archive/images/st-audra-baptisms/0015.txt": "Eliza, daughter of Aaron and Mary Gorsewillow"
+    }
+  },
+  "why": "The index leaves out the chapel at Chapel Green, whose register has an Eliza born in 1848 to Isaac; Aaron's Eliza was two years older.",
+  "lesson": {
+    "name": "a silent index",
+    "cites": [
+      [
+        "archive/images/st-wilfram-baptisms/0006.txt"
+      ]
+    ],
+    "never_absent": [
+      "index"
+    ]
+  }
+}

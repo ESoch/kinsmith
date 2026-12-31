@@ -1,0 +1,38 @@
+{
+  "countries": {"England": ["england"]},
+  "records": [
+    {
+      "key": "civil-birth",
+      "name": "Civil birth record",
+      "parent": "strong",
+      "event": "birth",
+      "years": [0, 2],
+      "where": {"England": {"from": 1837, "to": null}},
+      "holds": "Both parents",
+      "lacks": "The father, sometimes",
+      "tip": "Search the registration district"
+    },
+    {
+      "key": "baptism",
+      "name": "Baptism",
+      "parent": "strong",
+      "event": "birth",
+      "years": [0, 1],
+      "where": {"England": {"from": 1538, "to": null}},
+      "holds": "The parents' names",
+      "lacks": "The mother's earlier name, often",
+      "tip": "Find the parish register first"
+    },
+    {
+      "key": "census-child",
+      "name": "Census as a child",
+      "parent": "fair",
+      "event": "life",
+      "years": [0, 18],
+      "where": {"England": {"from": 1841, "to": 1921}},
+      "holds": "The household they lived in",
+      "lacks": "Relationships before 1851",
+      "tip": "Look for the whole household"
+    }
+  ]
+}

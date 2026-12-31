@@ -1,0 +1,22 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 10
+----------------------------------------------------------------------
+ 28  Sheep Street
+       George Quicksedge           Head     39  Shoemaker       Coldharbour
+       Margaret Quicksedge         Wife     34                  Coldharbour
+       Martha Quicksedge           Daur     10  Scholar         Little Ambry
+       Agnes Quicksedge            Daur      8  Scholar         Little Ambry
+ 29  Sheep Street
+       William Wimblepool          Head     25  Blacksmith      Coldharbour
+       Louisa Wimblepool           Wife     21                  Little Ambry
+       John Wimblepool             Son       2                  Little Ambry
+       George Wimblepool           Son       5  Scholar         Little Ambry
+       Sarah Wimblepool            Daur      3                  Little Ambry
+ 30  Back Lane
+       William Umberfold           Head     47  Hurdle maker    Marlby
+       Fanny Umberfold             Wife     43                  Great Ambry
+       Sarah Umberfold             Daur      6  Scholar         Little Ambry
+       Agnes Umberfold             Daur     12  Scholar         Little Ambry
+       Mary Umberfold              Daur      3                  Little Ambry
+----------------------------------------------------------------------

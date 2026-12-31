@@ -1,0 +1,20 @@
+CENSUS 1881. Lowmarch town
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 9
+----------------------------------------------------------------------
+ 25  Gas Street
+       Thomas Lanternby            Head     34  Painter         Sandford
+       Elizabeth Lanternby         Wife     33                  Lowmarch
+       Robert Lanternby            Son       9  Scholar         Lowmarch
+       Ann Lanternby               Daur      2                  Lowmarch
+       Ellen Lanternby             Daur     11  Scholar         Lowmarch
+ 26  Orchard Terrace
+       Edward Rookhollow           Head     35  Platelayer      Sandford
+       Mary Rookhollow             Wife     35                  Lowmarch
+       Margaret Rookhollow         Daur      8  Scholar         Lowmarch
+       George Rookhollow           Son      12  Scholar         Lowmarch
+       Henry Rookhollow            Son      14                  Lowmarch
+ 27  Gas Street
+       Henry Mossgrove             Head     24  Porter          Lowmarch
+       Martha Mossgrove            Wife     23                  Sandford
+----------------------------------------------------------------------

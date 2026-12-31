@@ -1,0 +1,234 @@
+{
+ "people": [
+  {
+   "name": "Dorcas Yelland",
+   "born": "about 1836",
+   "died": "1908"
+  },
+  {
+   "name": "Reuben Pennifold",
+   "born": "about 1832",
+   "died": "1879, Brindle Cross, England"
+  },
+  {
+   "name": "William Pennifold",
+   "born": "about 1862, England",
+   "died": "1934"
+  },
+  {
+   "name": "Ann Pennifold",
+   "born": "about 1870, England",
+   "died": "1951"
+  }
+ ],
+ "sources": [
+  {
+   "citation": "Brindle Cross parish register, marriages 1861, entry 7",
+   "page": "1861, 3 June. Reuben Pennifold, 29, farmer, of Saltings Farm, to Dorcas Yelland, 25, spinster."
+  },
+  {
+   "citation": "Brindle Cross parish register, burials 1879, entry 12",
+   "page": "1879, 3 March. Reuben Pennifold, farmer, of Saltings Farm, aged 47."
+  },
+  {
+   "citation": "Conveyance of Saltings Farm, 7 April 1879",
+   "page": "Dorcas Pennifold of Brindle Cross, widow, conveys to Abel Stroud, yeoman, the farm called Saltings, forty-two acres with house and barn, for the sum of 610 pounds."
+  },
+  {
+   "citation": "Account of the sale of stock at Saltings Farm, April 1879",
+   "page": "Sold: one grey mare, nine milking cows, two ricks of hay, the waggon. Paid out of the proceeds: Mr Gann, corn merchant, 38 pounds; Dr Ames, 6 pounds. Kept back by Mrs Pennifold: the long clock and her butter churn."
+  },
+  {
+   "citation": "Passenger list of the ship Corinna, Bristol to Quebec, sailed 22 April 1879",
+   "page": "Second cabin. Mrs D. Pennifold, 43, widow; Wm. Pennifold, 17; Ann Pennifold, 9. Luggage: four trunks, one clock case."
+  },
+  {
+   "citation": "Census of Canada, 1881, Ashby township, Quebec, household 44",
+   "page": "Pennifold, Dorcas, 45, widow, born England, farmer. Pennifold, William, 19, born England, farm labourer. Pennifold, Ann, 11, born England, at school."
+  },
+  {
+   "citation": "Ashby township assessment roll, 1886",
+   "page": "Dorcas Pennifold, lot 9, sixty acres, thirty cleared, eight cows."
+  }
+ ],
+ "claims": [
+  {
+   "kind": "marriage",
+   "person": "P2",
+   "other": "P1",
+   "date": "3 June 1861",
+   "place": "Brindle Cross, England",
+   "rating": "confirmed",
+   "summary": "Reuben Pennifold married Dorcas Yelland",
+   "why": "The entry names both",
+   "readings": [
+    {
+     "source": "S1",
+     "says": "Reuben Pennifold, 29, farmer, of Saltings Farm, to Dorcas Yelland, 25, spinster",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P2",
+   "event": "burial",
+   "date": "3 March 1879",
+   "place": "Brindle Cross, England",
+   "rating": "confirmed",
+   "summary": "Reuben Pennifold was buried in 1879",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S2",
+     "says": "Reuben Pennifold, farmer, of Saltings Farm, aged 47",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "other",
+   "date": "7 April 1879",
+   "place": "Brindle Cross, England",
+   "rating": "confirmed",
+   "summary": "Dorcas Pennifold sold Saltings Farm",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S3",
+     "says": "Dorcas Pennifold of Brindle Cross, widow, conveys to Abel Stroud, yeoman, the farm called Saltings, forty-two acres with house and barn, for the sum of 610 pounds",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "other",
+   "date": "April 1879",
+   "place": "Brindle Cross, England",
+   "rating": "confirmed",
+   "summary": "What was sold, paid and kept at Saltings Farm",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S4",
+     "says": "one grey mare, nine milking cows, two ricks of hay, the waggon",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S4",
+     "says": "Mr Gann, corn merchant, 38 pounds; Dr Ames, 6 pounds",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S4",
+     "says": "Kept back by Mrs Pennifold: the long clock and her butter churn",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "migration",
+   "date": "22 April 1879",
+   "place": "Bristol to Quebec",
+   "rating": "confirmed",
+   "summary": "Dorcas Pennifold sailed in the Corinna",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S5",
+     "says": "Mrs D. Pennifold, 43, widow; Wm. Pennifold, 17; Ann Pennifold, 9",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S5",
+     "says": "Luggage: four trunks, one clock case",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "parent",
+   "person": "P3",
+   "other": "P1",
+   "role": "mother",
+   "rating": "probable",
+   "summary": "Dorcas Pennifold was the mother of William",
+   "why": "The census puts him in her house, and names no relationship",
+   "readings": [
+    {
+     "source": "S6",
+     "says": "Pennifold, William, 19, born England, farm labourer",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "parent",
+   "person": "P4",
+   "other": "P1",
+   "role": "mother",
+   "rating": "probable",
+   "summary": "Dorcas Pennifold was the mother of Ann",
+   "why": "The census puts her in her house, and names no relationship",
+   "readings": [
+    {
+     "source": "S6",
+     "says": "Pennifold, Ann, 11, born England, at school",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "residence",
+   "date": "1881",
+   "place": "Ashby township, Quebec",
+   "rating": "confirmed",
+   "summary": "Dorcas Pennifold farmed in Ashby in 1881",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S6",
+     "says": "Pennifold, Dorcas, 45, widow, born England, farmer",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "residence",
+   "date": "1886",
+   "place": "Ashby township, Quebec",
+   "rating": "confirmed",
+   "summary": "Dorcas Pennifold had sixty acres in 1886",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S7",
+     "says": "Dorcas Pennifold, lot 9, sixty acres, thirty cleared, eight cows",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  }
+ ]
+}

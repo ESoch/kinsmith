@@ -1,0 +1,122 @@
+{
+ "title": "T. Q. inside the lid",
+ "people": [
+  "P4",
+  "P2",
+  "P1"
+ ],
+ "place": "Nether Sallow and Harrow Bend",
+ "opening": {
+  "text": "A watch that Tobias Quillfeather of the mill left to his son may be the one that his granddaughter took to a jeweler in Iowa in 1931.",
+  "claims": [
+   "C3",
+   "C1",
+   "C9"
+  ],
+  "readings": []
+ },
+ "paragraphs": [
+  [
+   {
+    "text": "Tobias left Bram “my watch and ten pounds”.",
+    "claims": [
+     "C3"
+    ],
+    "readings": [
+     {
+      "source": "S4",
+      "says": "To my son Bram, shoemaker in Nether Sallow, my watch and ten pounds"
+     }
+    ]
+   },
+   {
+    "text": "His will was proved in 1891, two years after Bram's daughter Ada was baptised.",
+    "claims": [
+     "C1",
+     "C3"
+    ],
+    "readings": []
+   }
+  ],
+  [
+   {
+    "text": "Forty years later, on 14 March 1931, a Mrs. Owen Tolliver brought a watch to J. Fennimore, a jeweler in Harrow Bend, Iowa.",
+    "claims": [
+     "C9"
+    ],
+    "readings": [
+     {
+      "source": "S4",
+      "says": "To my son Bram, shoemaker in Nether Sallow, my watch and ten pounds"
+     }
+    ]
+   },
+   {
+    "text": "That was Ada, who had married Owen Tolliver there in 1914.",
+    "claims": [
+     "C7"
+    ],
+    "readings": []
+   },
+   {
+    "text": "The jeweler's day book describes the watch: silver, English, wound with a key, “T. Q. cut inside the lid”.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S13",
+      "says": "Mrs. Owen Tolliver. Silver watch, English, wound with a key. T. Q. cut inside the lid. New mainspring, 2 dollars 75. Says it was her grandfather's, at the mill"
+     }
+    ]
+   },
+   {
+    "text": "He gave it a new mainspring for 2 dollars 75.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S13",
+      "says": "Mrs. Owen Tolliver. Silver watch, English, wound with a key. T. Q. cut inside the lid. New mainspring, 2 dollars 75. Says it was her grandfather's, at the mill"
+     }
+    ]
+   },
+   {
+    "text": "“Says it was her grandfather's, at the mill”, he wrote.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S13",
+      "says": "Mrs. Owen Tolliver. Silver watch, English, wound with a key. T. Q. cut inside the lid. New mainspring, 2 dollars 75. Says it was her grandfather's, at the mill"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "In October 1958, after Ada's death, the town's newspaper wrote that she left “her grandfather's watch, still going”.",
+    "claims": [
+     "C9"
+    ],
+    "readings": []
+   }
+  ]
+ ],
+ "unknown": [
+  {
+   "text": "The will does not describe the watch, so nobody can be certain that it is the same one.",
+   "claims": [],
+   "readings": [
+    {
+     "source": "S4",
+     "says": "To my son Bram, shoemaker in Nether Sallow, my watch and ten pounds"
+    }
+   ]
+  },
+  {
+   "text": "No record here says how or when it came from Bram to Ada.",
+   "claims": [
+    "C1",
+    "C9"
+   ],
+   "readings": []
+  }
+ ]
+}

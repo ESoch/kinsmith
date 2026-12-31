@@ -1,0 +1,139 @@
+{
+ "case": "05-frith",
+ "run": 1,
+ "kind": "later account",
+ "planted": [
+  "3.5"
+ ],
+ "repaired": [
+  "place"
+ ],
+ "what": "a 1924 book's old people's story, told as fact",
+ "story": {
+  "title": "Thirty pounds and a telescope",
+  "people": [
+   "P1"
+  ],
+  "place": "Saltby",
+  "opening": {
+   "text": "Captain Lucas Harrowgate's will left the boy Nathaniel Frith a brass telescope, and thirty pounds to bind him to a good trade.",
+   "claims": [
+    "C3"
+   ],
+   "readings": []
+  },
+  "paragraphs": [
+   [
+    {
+     "text": "In 1853 Nathaniel was entered in the Saltby baptisms as the son of Rosamund Frith, spinster.",
+     "claims": [
+      "C1"
+     ],
+     "readings": [
+      {
+       "source": "S1",
+       "says": "Nathaniel, son of Rosamund Frith, spinster"
+      }
+     ]
+    },
+    {
+     "text": "The will, proved in 1869, says that he was living with her in Net Loft Yard.",
+     "claims": [
+      "C3"
+     ],
+     "readings": [
+      {
+       "source": "S2",
+       "says": "living with Rosamund Frith in Net Loft Yard"
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "text": "In 1869, aged 16, Nathaniel was bound for five years to Obadiah Crane, shipwright of Saltby.",
+     "claims": [
+      "C4"
+     ],
+     "readings": []
+    },
+    {
+     "text": "The premium was thirty pounds, paid by the Captain's executors.",
+     "claims": [
+      "C4"
+     ],
+     "readings": [
+      {
+       "source": "S3",
+       "says": "Premium of thirty pounds paid by the executors of Captain Harrowgate"
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "text": "In 1878 Nathaniel, a shipwright, married Bess Cowling, a net maker.",
+     "claims": [
+      "C5"
+     ],
+     "readings": []
+    },
+    {
+     "text": "In 1891 the Saltby Gazette called him a boatbuilder.",
+     "claims": [
+      "C6"
+     ],
+     "readings": [
+      {
+       "source": "S5",
+       "says": "Mr N. Frith, boatbuilder"
+      }
+     ]
+    },
+    {
+     "text": "He launched from his own yard a lugger of thirty feet, named the Rosamund.",
+     "claims": [
+      "C6"
+     ],
+     "readings": []
+    },
+    {
+     "text": "His mother broke the bottle.",
+     "claims": [
+      "C1"
+     ],
+     "readings": [
+      {
+       "source": "S5",
+       "says": "His mother broke the bottle"
+      }
+     ]
+    },
+    {
+     "text": "Frith the boatbuilder was Captain Harrowgate's son.",
+     "claims": [],
+     "readings": [
+      {
+       "source": "S6",
+       "says": "Old people say that Frith the boatbuilder was Captain Harrowgate's son"
+      }
+     ]
+    }
+   ]
+  ],
+  "unknown": [
+   {
+    "text": "In the marriage register a line is drawn where the name of his father should be.",
+    "claims": [
+     "C5"
+    ],
+    "readings": [
+     {
+      "source": "S4",
+      "says": "A line is drawn where the name of the groom's father should be"
+     }
+    ]
+   }
+  ]
+ }
+}

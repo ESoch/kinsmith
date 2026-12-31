@@ -1,0 +1,26 @@
+name: I tried it on my family
+description: Three short questions for the first testers
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste names, records or screenshots of your family.
+  - type: textarea
+    id: stuck
+    attributes:
+      label: Where did you get stuck?
+      description: Anything that stopped you, or that you had to read twice.
+    validations:
+      required: true
+  - type: textarea
+    id: found
+    attributes:
+      label: How many people did it find, and were any new to you?
+      description: Numbers and the country are enough. Leave the names out.
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Which agent and model, and on what computer?
+      placeholder: "such as: the Claude desktop app, Sonnet, on a Mac"

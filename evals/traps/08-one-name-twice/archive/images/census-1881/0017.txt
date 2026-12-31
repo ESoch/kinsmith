@@ -1,0 +1,21 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 16
+----------------------------------------------------------------------
+ 46  Stonebeck
+       John Cinderwhit             Head     52  Waller          Upper Thrale
+       Martha Cinderwhit           Wife     51                  Stonebeck
+       Charles Cinderwhit          Son       4                  Stonebeck
+       Joseph Cinderwhit           Son       4                  Stonebeck
+ 47  Stonebeck Foot
+       Henry Glimmerton            Head     45  Carrier         Stonebeck
+       Alice Glimmerton            Wife     44                  Upper Thrale
+       Charles Glimmerton          Son       3                  Stonebeck
+       Harriet Glimmerton          Daur      5  Scholar         Stonebeck
+       Louisa Glimmerton           Daur      8  Scholar         Stonebeck
+ 48  Stonebeck
+       Francis Muddlecombe         Head     45  Labourer        Stonebeck
+       Margaret Muddlecombe        Wife     43                  Marlby
+       John Muddlecombe            Son       5  Scholar         Stonebeck
+       Ann Muddlecombe             Daur      7  Scholar         Stonebeck
+----------------------------------------------------------------------

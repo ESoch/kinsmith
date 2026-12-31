@@ -1,0 +1,182 @@
+{
+ "people": [
+  {
+   "name": "Matthias Orrell",
+   "born": "about 1839",
+   "died": "1911, Kelsham, England"
+  },
+  {
+   "name": "Susannah Dace",
+   "born": "about 1841",
+   "died": "1909"
+  },
+  {
+   "name": "Edwin Orrell",
+   "born": "about 1880, Kelsham, England",
+   "died": "1952"
+  }
+ ],
+ "sources": [
+  {
+   "citation": "Kelsham parish register, marriages 1864, entry 15",
+   "page": "1864, 20 June. Matthias Orrell, 25, clockmaker, to Susannah Dace, 23, spinster."
+  },
+  {
+   "citation": "Kelsham trade directory, 1870, page 14",
+   "page": "Orrell, Matthias, clock and watch maker, 4 Tanner Row. Clocks cleaned within the week."
+  },
+  {
+   "citation": "Kelsham vestry minutes, 12 April 1877",
+   "page": "Agreed that Mr Orrell be paid three pounds a year to wind the tower clock and keep it in order, and that he have the key."
+  },
+  {
+   "citation": "Kelsham vestry minutes, 3 May 1895",
+   "page": "Mr Orrell reports that a jackdaw's nest had stopped the tower clock. Paid him 5s for clearing it."
+  },
+  {
+   "citation": "Will of Matthias Orrell, proved 1912",
+   "page": "To my son Edwin Orrell my regulator clock, which I made with my own hands in the winter of 1866, and my bench and tools."
+  },
+  {
+   "citation": "Kelsham parish register, burials 1911, entry 40",
+   "page": "1911, 8 December. Matthias Orrell, clockmaker, of Tanner Row, aged 72."
+  },
+  {
+   "citation": "Kelsham Horological Society newsletter, spring 1998, page 3",
+   "page": "The regulator that Matthias Orrell built in 1866 is now in the keeping of his granddaughter, Mrs Winifred Lasker of Ashcombe, who winds it every Sunday. It still loses less than a minute a week."
+  }
+ ],
+ "claims": [
+  {
+   "kind": "marriage",
+   "person": "P1",
+   "other": "P2",
+   "date": "20 June 1864",
+   "place": "Kelsham, England",
+   "rating": "confirmed",
+   "summary": "Matthias Orrell married Susannah Dace",
+   "why": "The entry names both",
+   "readings": [
+    {
+     "source": "S1",
+     "says": "Matthias Orrell, 25, clockmaker, to Susannah Dace, 23, spinster",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "occupation",
+   "date": "1870",
+   "place": "Kelsham, England",
+   "rating": "confirmed",
+   "summary": "Matthias Orrell made clocks at 4 Tanner Row",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S2",
+     "says": "Orrell, Matthias, clock and watch maker, 4 Tanner Row. Clocks cleaned within the week",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "occupation",
+   "date": "1877",
+   "place": "Kelsham, England",
+   "rating": "confirmed",
+   "summary": "Matthias Orrell had the care of the tower clock",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S3",
+     "says": "Mr Orrell be paid three pounds a year to wind the tower clock and keep it in order, and that he have the key",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "other",
+   "date": "1895",
+   "place": "Kelsham, England",
+   "rating": "confirmed",
+   "summary": "A jackdaw's nest stopped the tower clock",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S4",
+     "says": "a jackdaw's nest had stopped the tower clock. Paid him 5s for clearing it",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "parent",
+   "person": "P3",
+   "other": "P1",
+   "role": "father",
+   "rating": "confirmed",
+   "summary": "Matthias Orrell was the father of Edwin",
+   "why": "The will calls him my son",
+   "readings": [
+    {
+     "source": "S5",
+     "says": "To my son Edwin Orrell my regulator clock",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "other",
+   "date": "1866",
+   "place": "Kelsham, England",
+   "rating": "confirmed",
+   "summary": "Matthias Orrell made a regulator clock in 1866",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S5",
+     "says": "my regulator clock, which I made with my own hands in the winter of 1866",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S7",
+     "says": "The regulator that Matthias Orrell built in 1866 is now in the keeping of his granddaughter, Mrs Winifred Lasker of Ashcombe",
+     "where": "the entry",
+     "access": "testimony"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "burial",
+   "date": "8 December 1911",
+   "place": "Kelsham, England",
+   "rating": "confirmed",
+   "summary": "Matthias Orrell was buried in 1911",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S6",
+     "says": "Matthias Orrell, clockmaker, of Tanner Row, aged 72",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  }
+ ]
+}

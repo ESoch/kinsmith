@@ -1,0 +1,20 @@
+CENSUS 1861. Parish of Hexley
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 9
+----------------------------------------------------------------------
+ 25  Tanner Row
+       Francis Fallowmere          Head     30  Porter          Sandford
+       Emma Fallowmere             Wife     28                  Hexley
+       Martha Fallowmere           Daur     10  Scholar         Hexley
+       John Fallowmere             Son       0                  Hexley
+ 26  Gas Street
+       Peter Underbough            Head     25  Painter         Hexley
+       Agnes Underbough            Wife     21                  Coldharbour
+       John Underbough             Son       1                  Hexley
+       Harriet Underbough          Daur      5  Scholar         Hexley
+       Ann Underbough              Daur      2                  Hexley
+ 27  Gas Street
+       William Hollowbrim          Head     30  Platelayer      Coldharbour
+       Margaret Hollowbrim         Wife     28                  Hexley
+       Harriet Hollowbrim          Daur      1                  Hexley
+----------------------------------------------------------------------

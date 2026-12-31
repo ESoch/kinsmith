@@ -1,0 +1,16 @@
+CENSUS 1861. Parish of Hexley
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 5
+----------------------------------------------------------------------
+ 13  Gas Street
+       Daniel Kindlecombe          Head     29  Dealer          Hexley
+       Margaret Kindlecombe        Wife     24                  Coldharbour
+       Daniel Kindlecombe          Son       2                  Hexley
+ 14  Orchard Terrace
+       Robert Emberquist           Head     31  Warehouseman    Hexley
+       Mary Emberquist             Wife     25                  Coldharbour
+       Martha Emberquist           Daur      9  Scholar         Hexley
+ 15  Ferry Road
+       James Tumblewick            Head     33  Dealer          Coldharbour
+       Jane Tumblewick             Wife     27                  Hexley
+----------------------------------------------------------------------

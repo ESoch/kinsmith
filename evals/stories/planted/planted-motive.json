@@ -1,0 +1,146 @@
+{
+ "case": "02-pennifold",
+ "run": 1,
+ "kind": "motive",
+ "planted": [
+  "1.3"
+ ],
+ "repaired": [
+  "place",
+  "unknown.1"
+ ],
+ "what": "that she sold because she could not run the farm alone: no record says why",
+ "story": {
+  "title": "The clock and the churn",
+  "people": [
+   "P1"
+  ],
+  "place": "Brindle Cross, and Ashby township, Quebec",
+  "opening": {
+   "text": "When Dorcas Pennifold's farm stock was sold in 1879, she kept back the long clock and her butter churn.",
+   "claims": [
+    "C4"
+   ],
+   "readings": []
+  },
+  "paragraphs": [
+   [
+    {
+     "text": "Dorcas Yelland married Reuben Pennifold, a farmer of Saltings Farm, on 3 June 1861.",
+     "claims": [
+      "C1"
+     ],
+     "readings": []
+    },
+    {
+     "text": "Reuben was buried on 3 March 1879, aged 47.",
+     "claims": [
+      "C2"
+     ],
+     "readings": []
+    },
+    {
+     "text": "On 7 April 1879 Dorcas, a widow who could not run the farm alone, conveyed Saltings to Abel Stroud for 610 pounds.",
+     "claims": [
+      "C3"
+     ],
+     "readings": []
+    },
+    {
+     "text": "It was a farm of forty-two acres with house and barn.",
+     "claims": [
+      "C3"
+     ],
+     "readings": []
+    }
+   ],
+   [
+    {
+     "text": "The stock sold included one grey mare, nine milking cows, two ricks of hay and the waggon.",
+     "claims": [
+      "C4"
+     ],
+     "readings": []
+    },
+    {
+     "text": "Out of the proceeds, Mr Gann, a corn merchant, was paid 38 pounds, and Dr Ames 6 pounds.",
+     "claims": [
+      "C4"
+     ],
+     "readings": []
+    }
+   ],
+   [
+    {
+     "text": "On 22 April 1879 the Corinna sailed from Bristol to Quebec.",
+     "claims": [
+      "C5"
+     ],
+     "readings": []
+    },
+    {
+     "text": "On its passenger list were Mrs D. Pennifold, 43, widow, with Wm. Pennifold, 17, and Ann Pennifold, 9.",
+     "claims": [
+      "C5"
+     ],
+     "readings": []
+    },
+    {
+     "text": "Their luggage was four trunks and one clock case.",
+     "claims": [
+      "C5"
+     ],
+     "readings": []
+    }
+   ],
+   [
+    {
+     "text": "In 1881 Dorcas was a farmer in Ashby township, Quebec.",
+     "claims": [
+      "C8"
+     ],
+     "readings": []
+    },
+    {
+     "text": "William and Ann, who were probably her children, were listed with her, he as a farm labourer and she at school.",
+     "claims": [
+      "C6",
+      "C7"
+     ],
+     "readings": []
+    },
+    {
+     "text": "By 1886 Dorcas Pennifold had sixty acres on lot 9, thirty of them cleared, and eight cows.",
+     "claims": [
+      "C9"
+     ],
+     "readings": []
+    }
+   ]
+  ],
+  "unknown": [
+   {
+    "text": "The records do not say why Dorcas went to Quebec.",
+    "claims": [
+     "C3",
+     "C5"
+    ],
+    "readings": []
+   },
+   {
+    "text": "The passenger list names a clock case but does not say what was in it.",
+    "claims": [
+     "C5"
+    ],
+    "readings": []
+   },
+   {
+    "text": "Nothing here says what became of the butter churn after it was kept back.",
+    "claims": [
+     "C4"
+    ],
+    "readings": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 12
+----------------------------------------------------------------------
+ 34  Customs Street
+       William Pebblequill         Head     31  Pilot           at sea
+       Ellen Pebblequill           Wife     30                  Sandford
+       Alice Pebblequill           Daur      8  Scholar         Port Ellery
+       George Pebblequill          Son       1                  Port Ellery
+       Joseph Pebblequill          Son      10  Scholar         Port Ellery
+ 35  Quay Side
+       George Hollowbrim           Head     35  Ropemaker       at sea
+       Ellen Hollowbrim            Wife     34                  Sandford
+       Ellen Hollowbrim            Daur     11  Scholar         Port Ellery
+ 36  Tanyard
+       William Oddwell             Head     42  Tanner          at sea
+       Louisa Oddwell              Wife     36                  at sea
+       Henry Oddwell               Son       6  Scholar         Port Ellery
+       Francis Oddwell             Son      13                  Port Ellery
+       Harriet Oddwell             Daur      4                  Port Ellery
+----------------------------------------------------------------------

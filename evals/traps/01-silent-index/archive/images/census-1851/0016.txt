@@ -1,0 +1,20 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 15
+----------------------------------------------------------------------
+ 43  Chapel Green
+       Peter Gooseacre             Head     52  Nailmaker       Marlby
+       Ann Gooseacre               Wife     52                  Little Ambry
+       Edward Gooseacre            Son      11  Scholar         Little Ambry
+       Ellen Gooseacre             Daur     10  Scholar         Little Ambry
+       Thomas Gooseacre            Son       5  Scholar         Little Ambry
+ 44  Chapel Green
+       Charles Hazelmott           Head     42  Blacksmith      Coldharbour
+       Agnes Hazelmott             Wife     41                  Marlby
+       John Hazelmott              Son       8  Scholar         Little Ambry
+       Charles Hazelmott           Son       4                  Little Ambry
+       Peter Hazelmott             Son       3                  Little Ambry
+ 45  Sheep Street
+       Charles Cinderwhit          Head     49  Carter          Coldharbour
+       Martha Cinderwhit           Wife     46                  Little Ambry
+----------------------------------------------------------------------

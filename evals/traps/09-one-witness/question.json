@@ -1,0 +1,14 @@
+{
+  "child": "Barnaby Mallowfield",
+  "role": "father",
+  "born": "June 1868, Nunbury",
+  "place": "Nunbury",
+  "dates": "born 1868",
+  "family_says": [
+    "He was born at Nunbury in June 1868.",
+    "The printed family history says his father was Silas Mallowfield, the cooper."
+  ],
+  "named": {
+    "father": "Silas Mallowfield"
+  }
+}

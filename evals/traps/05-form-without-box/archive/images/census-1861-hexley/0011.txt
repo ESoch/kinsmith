@@ -1,0 +1,20 @@
+CENSUS 1861. Parish of Hexley
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 10
+----------------------------------------------------------------------
+ 28  Tanner Row
+       Charles Rookhollow          Head     39  Dealer          Coldharbour
+       Ann Rookhollow              Wife     36                  Sandford
+       Harriet Rookhollow          Daur      0                  Hexley
+       George Rookhollow           Son      15                  Hexley
+       Daniel Rookhollow           Son       0                  Hexley
+ 29  Gas Street
+       Samuel Underbough           Head     39  Porter          Coldharbour
+       Ann Underbough              Wife     34                  Coldharbour
+       John Underbough             Son       2                  Hexley
+       Harriet Underbough          Daur     15                  Hexley
+ 30  Orchard Terrace
+       Peter Bellwhistle           Head     44  Gardener        Hexley
+       Agnes Bellwhistle           Wife     40                  Sandford
+       Sarah Bellwhistle           Daur      8  Scholar         Hexley
+----------------------------------------------------------------------

@@ -1,0 +1,15 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 7
+----------------------------------------------------------------------
+ 19  Church End
+       Peter Candlemoss            Head     44  Labourer        Coldharbour
+       Louisa Candlemoss           Wife     38                  Great Ambry
+ 20  Mill Lane
+       William Muddlecombe         Head     41  Blacksmith      Marlby
+       Martha Muddlecombe          Wife     36                  Little Ambry
+       Henry Muddlecombe           Son      10  Scholar         Little Ambry
+ 21  The Green
+       John Emberquist             Head     50  Sawyer          Coldharbour
+       Mary Emberquist             Wife     46                  Marlby
+----------------------------------------------------------------------

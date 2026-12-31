@@ -1,0 +1,97 @@
+{
+ "P2": {
+  "next": "The mill's sheet of a census before 1880, if the family was counted elsewhere that night",
+  "civil-birth": {
+   "query": "Quillfeather",
+   "scope": "Civil births, Nether Sallow district, 1862 to 1864",
+   "finding": "No Bram Quillfeather. Parents did not always register a birth then",
+   "check": "Jem Harkaway, born 3 February 1862"
+  },
+  "census-child": {
+   "query": "Quillfeather",
+   "scope": "Census of Nether Sallow, 1871",
+   "finding": "The mill is put down as empty that night, and no Quillfeather is in the village",
+   "check": "Jem Harkaway, aged 9, in the house next to it"
+  }
+ },
+ "P3": {
+  "next": "Her birth entry, once somebody can open it, or a register of a chapel near Nether Sallow",
+  "civil-birth": {
+   "query": "Marrowby",
+   "scope": "Civil births, Nether Sallow district, 1854 to 1866",
+   "finding": "The entry is on a site that needs a sign-in, and the owner passed on it",
+   "check": "The printed index of the district, which stops in 1850",
+   "result": "blocked",
+   "read": "catalogue"
+  },
+  "baptism": {
+   "query": "Marrowby",
+   "scope": "Nether Sallow parish register, baptisms 1854-1865",
+   "finding": "No Marrowby child in these years",
+   "check": "Susan Pennifold, baptised 6 June 1858"
+  },
+  "census-child": {
+   "query": "Marrowby",
+   "scope": "Census of Nether Sallow, 1861, 1871 and 1881",
+   "finding": "No Marrowby household in the village",
+   "check": "Susan Pennifold, aged 2, 12 and then 22"
+  }
+ },
+ "P4": {
+  "next": "A lease of the mill, which may say where the miller came from",
+  "baptism": {
+   "query": "Quillfeather",
+   "scope": "Nether Sallow parish register, baptisms 1825-1836",
+   "finding": "No Tobias Quillfeather",
+   "check": "Job Croombe, baptised 9 May 1830"
+  },
+  "census-child": {
+   "query": "Quillfeather",
+   "scope": "Census of Nether Sallow, 1841 and 1851",
+   "finding": "No Quillfeather household in the village",
+   "check": "Job Croombe, aged 11 and then 20"
+  }
+ },
+ "P6": {
+  "next": "The entry of her marriage, which would give her own surname and the name of her father",
+  "civil-birth": {
+   "query": "Wenna",
+   "scope": "Civil births, Nether Sallow district, from July 1837, when they began, to the end of 1839",
+   "finding": "No girl called Wenna",
+   "check": "Ann Croombe, born 11 July 1837"
+  },
+  "baptism": {
+   "query": "Wenna",
+   "scope": "Nether Sallow parish register, baptisms 1827-1838",
+   "finding": "No girl called Wenna",
+   "check": "Ann Croombe, baptised 23 July 1837"
+  },
+  "census-child": {
+   "query": "Wenna",
+   "scope": "Census of Nether Sallow, 1841 and 1851",
+   "finding": "No girl called Wenna in the village",
+   "check": "Ann Croombe, aged 3 and then 13"
+  }
+ },
+ "P8": {
+  "next": "The entry of his marriage, which would give his age and the name of his father",
+  "civil-birth": {
+   "query": "Marrowby",
+   "scope": "Civil births, Nether Sallow district, 1837 to 1857, in case he was a young father",
+   "finding": "No Jory Marrowby",
+   "check": "Lucy Harkaway, born 2 May 1844"
+  },
+  "baptism": {
+   "query": "Marrowby",
+   "scope": "Nether Sallow parish register, baptisms 1824-1835",
+   "finding": "No Jory Marrowby",
+   "check": "Ruth Pennifold, baptised 5 April 1829"
+  },
+  "census-child": {
+   "query": "Marrowby",
+   "scope": "Census of Nether Sallow, 1841 and 1851",
+   "finding": "No Jory Marrowby",
+   "check": "Ruth Pennifold, aged 12 and then 22"
+  }
+ }
+}

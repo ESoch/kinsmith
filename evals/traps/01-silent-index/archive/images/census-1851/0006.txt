@@ -1,0 +1,18 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 5
+----------------------------------------------------------------------
+ 13  Mill Lane
+       Peter Vetchling             Head     46  Maltster        Great Ambry
+       Margaret Vetchling          Wife     43                  Little Ambry
+ 14  Ambry Heath
+       Edward Quicksedge           Head     28  Carter          Marlby
+       Harriet Quicksedge          Wife     26                  Marlby
+       William Quicksedge          Son       8  Scholar         Little Ambry
+       Martha Quicksedge           Daur      2                  Little Ambry
+ 15  Ambry Heath
+       Peter Vetchling             Head     30  Nailmaker       Great Ambry
+       Margaret Vetchling          Wife     28                  Marlby
+       Jane Vetchling              Daur     10  Scholar         Little Ambry
+       Francis Vetchling           Son      10  Scholar         Little Ambry
+----------------------------------------------------------------------

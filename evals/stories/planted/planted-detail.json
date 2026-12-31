@@ -1,0 +1,192 @@
+{
+ "case": "05-frith",
+ "run": 2,
+ "kind": "detail of an event",
+ "planted": [
+  "3.3"
+ ],
+ "repaired": [
+  "place"
+ ],
+ "what": "across the bows, the lugger sliding into the harbour: the paper has neither",
+ "story": {
+  "title": "A telescope and thirty pounds",
+  "people": [
+   "P1"
+  ],
+  "place": "Saltby",
+  "opening": {
+   "text": "A sea captain's will left a brass telescope and thirty pounds to a boy in Net Loft Yard.",
+   "claims": [
+    "C3"
+   ],
+   "readings": [
+    {
+     "source": "S2",
+     "says": "To the boy Nathaniel Frith, living with Rosamund Frith in Net Loft Yard, my brass telescope, and thirty pounds to bind him to a good trade"
+    }
+   ]
+  },
+  "paragraphs": [
+   [
+    {
+     "text": "The boy was Nathaniel Frith, baptised in 1853 as the son of Rosamund Frith, spinster.",
+     "claims": [
+      "C1"
+     ],
+     "readings": [
+      {
+       "source": "S1",
+       "says": "Nathaniel, son of Rosamund Frith, spinster"
+      }
+     ]
+    },
+    {
+     "text": "Captain Lucas Harrowgate, master mariner, was buried on 2 January 1869.",
+     "claims": [
+      "C7"
+     ],
+     "readings": [
+      {
+       "source": "S7",
+       "says": "Lucas Harrowgate, master mariner, aged 61"
+      }
+     ]
+    },
+    {
+     "text": "His will said the thirty pounds was to bind the boy to a good trade.",
+     "claims": [
+      "C3"
+     ],
+     "readings": [
+      {
+       "source": "S2",
+       "says": "thirty pounds to bind him to a good trade"
+      }
+     ]
+    },
+    {
+     "text": "In 1869 Nathaniel, aged 16, was bound for five years to Obadiah Crane, shipwright of Saltby.",
+     "claims": [
+      "C4"
+     ],
+     "readings": [
+      {
+       "source": "S3",
+       "says": "Nathaniel Frith, aged 16, is bound for five years to Obadiah Crane, shipwright of Saltby"
+      }
+     ]
+    },
+    {
+     "text": "The Captain's executors paid the premium of thirty pounds.",
+     "claims": [
+      "C4"
+     ],
+     "readings": [
+      {
+       "source": "S3",
+       "says": "Premium of thirty pounds paid by the executors of Captain Harrowgate"
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "text": "On 5 May 1878 Nathaniel, a shipwright of 24, married Bess Cowling, a net maker of 22.",
+     "claims": [
+      "C5"
+     ],
+     "readings": [
+      {
+       "source": "S4",
+       "says": "Nathaniel Frith, 24, shipwright, to Bess Cowling, 22, net maker"
+      }
+     ]
+    },
+    {
+     "text": "In the register, a line is drawn where the name of his father should be.",
+     "claims": [
+      "C5"
+     ],
+     "readings": [
+      {
+       "source": "S4",
+       "says": "A line is drawn where the name of the groom's father should be"
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "text": "In 1891 the Saltby Gazette reported that Mr N. Frith, boatbuilder, had launched a lugger of thirty feet from his own yard.",
+     "claims": [
+      "C6"
+     ],
+     "readings": [
+      {
+       "source": "S5",
+       "says": "Mr N. Frith, boatbuilder, launched from his own yard on Saturday a lugger of thirty feet, named the Rosamund"
+      }
+     ]
+    },
+    {
+     "text": "The lugger was named the Rosamund.",
+     "claims": [
+      "C6"
+     ],
+     "readings": [
+      {
+       "source": "S5",
+       "says": "named the Rosamund"
+      }
+     ]
+    },
+    {
+     "text": "His mother broke the bottle across the bows as the lugger slid into the harbour.",
+     "claims": [
+      "C1"
+     ],
+     "readings": [
+      {
+       "source": "S5",
+       "says": "His mother broke the bottle"
+      }
+     ]
+    }
+   ]
+  ],
+  "unknown": [
+   {
+    "text": "Whether Captain Harrowgate was Nathaniel's father is not settled.",
+    "claims": [
+     "C2"
+    ],
+    "readings": []
+   },
+   {
+    "text": "A book of 1924 reports that old people said Frith the boatbuilder was the Captain's son.",
+    "claims": [
+     "C2"
+    ],
+    "readings": [
+     {
+      "source": "S6",
+      "says": "Old people say that Frith the boatbuilder was Captain Harrowgate's son"
+     }
+    ]
+   },
+   {
+    "text": "The will calls him \"the boy Nathaniel Frith\" and does not call him a son.",
+    "claims": [
+     "C2"
+    ],
+    "readings": [
+     {
+      "source": "S2",
+      "says": "To the boy Nathaniel Frith, living with Rosamund Frith in Net Loft Yard"
+     }
+    ]
+   }
+  ]
+ }
+}

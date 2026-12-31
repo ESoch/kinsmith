@@ -1,0 +1,20 @@
+CENSUS 1861. Parish of Hexley
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 3
+----------------------------------------------------------------------
+  7  Pound Street
+       William Emberquist          Head     24  Porter          Hexley
+       Ann Emberquist              Wife     20                  Sandford
+       Agnes Emberquist            Daur      2                  Hexley
+       Ann Emberquist              Daur      1                  Hexley
+       John Emberquist             Son       0                  Hexley
+  8  Ferry Road
+       John Bellwhistle            Head     40  Painter         Coldharbour
+       Margaret Bellwhistle        Wife     38                  Coldharbour
+       William Bellwhistle         Son       2                  Hexley
+       Edward Bellwhistle          Son       2                  Hexley
+       Ann Bellwhistle             Daur     11  Scholar         Hexley
+  9  Gas Street
+       Charles Underbough          Head     48  Gardener        Coldharbour
+       Sarah Underbough            Wife     46                  Sandford
+----------------------------------------------------------------------

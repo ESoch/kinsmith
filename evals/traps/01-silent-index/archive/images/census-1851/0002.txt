@@ -1,0 +1,15 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 1
+----------------------------------------------------------------------
+  1  The Green
+       James Underbough            Head     55  Nailmaker       Coldharbour
+       Martha Underbough           Wife     55                  Great Ambry
+  2  Church End
+       William Oddwell             Head     47  Shoemaker       Marlby
+       Agnes Oddwell               Wife     44                  Coldharbour
+       Thomas Oddwell              Son       3                  Little Ambry
+  3  Back Lane
+       Edward Brackenquill         Head     37  Maltster        Great Ambry
+       Harriet Brackenquill        Wife     37                  Great Ambry
+----------------------------------------------------------------------

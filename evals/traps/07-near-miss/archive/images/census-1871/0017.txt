@@ -1,0 +1,19 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 16
+----------------------------------------------------------------------
+ 46  Netmenders' Yard
+       Thomas Larchmoor            Head     25  Ship's carpenterSandford
+       Fanny Larchmoor             Wife     22                  Marlby
+       Francis Larchmoor           Son       0                  Port Ellery
+       Louisa Larchmoor            Daur      1                  Port Ellery
+       Louisa Larchmoor            Daur      0                  Port Ellery
+ 47  Ropewalk
+       Thomas Quarrelbank          Head     29  Pilot           Sandford
+       Elizabeth Quarrelbank       Wife     28                  Marlby
+ 48  Netmenders' Yard
+       Charles Hazelmott           Head     46  Chandler        at sea
+       Ann Hazelmott               Wife     43                  at sea
+       Francis Hazelmott           Son      13                  Port Ellery
+       Edward Hazelmott            Son      11  Scholar         Port Ellery
+----------------------------------------------------------------------

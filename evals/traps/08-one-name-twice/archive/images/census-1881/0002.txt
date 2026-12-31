@@ -1,0 +1,22 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 1
+----------------------------------------------------------------------
+  1  Stonebeck Foot
+       James Sallowby              Head     26  Shepherd        Stonebeck
+       Martha Sallowby             Wife     23                  Stonebeck
+       Daniel Sallowby             Son       2                  Stonebeck
+       William Sallowby            Son       4                  Stonebeck
+       Fanny Sallowby              Daur      1                  Stonebeck
+  2  Stonebeck Foot
+       Peter Hazelmott             Head     29  Waller          Gill Head
+       Fanny Hazelmott             Wife     28                  Stonebeck
+       Agnes Hazelmott             Daur      6  Scholar         Stonebeck
+       Samuel Hazelmott            Son       6  Scholar         Stonebeck
+       Agnes Hazelmott             Daur      8  Scholar         Stonebeck
+  3  Stonebeck
+       George Copperquill          Head     54  Labourer        Marlby
+       Agnes Copperquill           Wife     50                  Marlby
+       Peter Copperquill           Son      14                  Stonebeck
+       Joseph Copperquill          Son       2                  Stonebeck
+----------------------------------------------------------------------

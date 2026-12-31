@@ -1,0 +1,18 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 7
+----------------------------------------------------------------------
+ 19  Ropewalk
+       Charles Quarrelbank         Head     25  Ship's carpenterPort Ellery
+       Sarah Quarrelbank           Wife     21                  Marlby
+ 20  Quay Side
+       Peter Bellwhistle           Head     29  Ropemaker       Marlby
+       Louisa Bellwhistle          Wife     24                  at sea
+       Edward Bellwhistle          Son       3                  Port Ellery
+       James Bellwhistle           Son       9  Scholar         Port Ellery
+ 21  Netmenders' Yard
+       John Aldersmoke             Head     48  Ropemaker       Port Ellery
+       Ann Aldersmoke              Wife     43                  Port Ellery
+       Samuel Aldersmoke           Son       3                  Port Ellery
+       Martha Aldersmoke           Daur     10  Scholar         Port Ellery
+----------------------------------------------------------------------

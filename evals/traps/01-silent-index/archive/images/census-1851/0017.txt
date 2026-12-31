@@ -1,0 +1,19 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 16
+----------------------------------------------------------------------
+ 46  Ambry Heath
+       Samuel Candlemoss           Head     28  Blacksmith      Little Ambry
+       Jane Candlemoss             Wife     23                  Coldharbour
+       Harriet Candlemoss          Daur      1                  Little Ambry
+       Peter Candlemoss            Son       5  Scholar         Little Ambry
+ 47  Chapel Green
+       Henry Underbough            Head     35  Carter          Little Ambry
+       Alice Underbough            Wife     30                  Little Ambry
+ 48  Chapel Green
+       Charles Whortlecombe        Head     47  Nailmaker       Little Ambry
+       Mary Whortlecombe           Wife     46                  Little Ambry
+       William Whortlecombe        Son      14                  Little Ambry
+       Edward Whortlecombe         Son       7  Scholar         Little Ambry
+       Samuel Whortlecombe         Son       3                  Little Ambry
+----------------------------------------------------------------------

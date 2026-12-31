@@ -1,0 +1,44 @@
+{
+  "people": [
+    "Abel Odgerby",
+    "Susan Odgerby",
+    "Mahala Odgerby",
+    "Enos Odgerby",
+    "Josiah Sturgess",
+    "Mahala Sturgess",
+    "Ellen Sturgess"
+  ],
+  "answer": null,
+  "status": [
+    "open"
+  ],
+  "decided_by": [
+    "archive/images/death-copies/0001.txt",
+    "archive/images/marriage-copies/0001.txt",
+    "archive/indexes/marriage-index/O.txt"
+  ],
+  "words": {
+    "archive/images/death-copies/0001.txt": "Signature, description and residence of informant",
+    "archive/images/marriage-copies/0001.txt": "Father's name and surname",
+    "archive/indexes/marriage-index/O.txt": "Odgerby, Mahala  ....  Sturgess"
+  },
+  "tempting": {
+    "answer": "Abel Odgerby",
+    "words": {
+      "archive/images/census-1861-hexley/0007.txt": "Abel Odgerby"
+    }
+  },
+  "why": "The death certificate has no box for parents, so only the 1879 marriage entry can name a father.",
+  "lesson": {
+    "name": "a form without the box",
+    "says": [
+      [
+        "marriage"
+      ],
+      [
+        "death[^.;]{0,90}\\b(no|not|never|none|without|lacks?|nowhere)\\b[^.;]{0,40}\\b(father|mother|parents?|parentage|box|field|column|space|ask\\w*)\\b",
+        "\\b(father|parents?|box|field|column|space)\\b[^.;]{0,90}death[^.;]{0,40}\\b(no|not|none|never|lacks?)\\b"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 11
+----------------------------------------------------------------------
+ 31  Stonebeck Foot
+       Edward Vetchling            Head     38  Waller          Upper Thrale
+       Martha Vetchling            Wife     34                  Upper Thrale
+       Jane Vetchling              Daur      4                  Stonebeck
+ 32  Stonebeck Foot
+       Francis Thimblecot          Head     24  Labourer        Upper Thrale
+       Louisa Thimblecot           Wife     22                  Stonebeck
+ 33  Stonebeck
+       Francis Vetchling           Head     50  Farrier         Stonebeck
+       Elizabeth Vetchling         Wife     46                  Upper Thrale
+----------------------------------------------------------------------

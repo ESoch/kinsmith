@@ -1,0 +1,115 @@
+{
+ "title": "Two men called Tobias",
+ "people": [
+  "P2",
+  "P4",
+  "P5"
+ ],
+ "place": "Nether Sallow",
+ "opening": {
+  "text": "The registers of Nether Sallow name two men called Tobias Quillfeather, and one of them was Bram's father.",
+  "claims": [
+   "C3"
+  ],
+  "readings": [
+   {
+    "source": "S5",
+    "says": "Tobias Quillfeather, carter, aged 40"
+   }
+  ]
+ },
+ "paragraphs": [
+  [
+   {
+    "text": "One was a carter, buried in January 1860 at the age of 40.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S5",
+      "says": "20 January. Tobias Quillfeather, carter, aged 40"
+     }
+    ]
+   },
+   {
+    "text": "Bram was born two years later, on 28 January 1862, the son of Tobias Quillfeather and Wenna.",
+    "claims": [
+     "C3",
+     "C12"
+    ],
+    "readings": [
+     {
+      "source": "S5",
+      "says": "20 January. Tobias Quillfeather, carter, aged 40"
+     }
+    ]
+   },
+   {
+    "text": "The entry of his baptism gives the family's home as “the mill”.",
+    "claims": [
+     "C3"
+    ],
+    "readings": []
+   }
+  ],
+  [
+   {
+    "text": "The other Tobias, the one at the mill, left a will that was proved in 1891.",
+    "claims": [
+     "C3"
+    ],
+    "readings": []
+   },
+   {
+    "text": "It leaves something “To my son Bram, shoemaker in Nether Sallow”.",
+    "claims": [
+     "C3"
+    ],
+    "readings": []
+   },
+   {
+    "text": "Two years before, at the baptism of his daughter Ada, Bram was called a shoemaker too.",
+    "claims": [
+     "C1",
+     "C3"
+    ],
+    "readings": []
+   }
+  ]
+ ],
+ "unknown": [
+  {
+   "text": "No record here says whether the two men were related.",
+   "claims": [
+    "C3",
+    "C4"
+   ],
+   "readings": []
+  },
+  {
+   "text": "Nor does one say why a son of the mill became a shoemaker.",
+   "claims": [
+    "C3"
+   ],
+   "readings": []
+  }
+ ],
+ "pictures": [
+  {
+   "source": "S15",
+   "kind": "place",
+   "after": 0,
+   "caption": {
+    "text": "A cart left in a river in the Valley of the Mole, 1855; nothing ties it to the carter who was buried in 1860.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S5",
+      "says": "Tobias Quillfeather, carter, aged 40"
+     }
+    ]
+   },
+   "credit": "Robert Howlett, 1855. The Metropolitan Museum of Art (CC0). Cropped.",
+   "words": "An empty wooden cart with two wheels stands tilted at the edge of a dark, still river, its shafts resting on the gravel and trees all round."
+  }
+ ]
+}

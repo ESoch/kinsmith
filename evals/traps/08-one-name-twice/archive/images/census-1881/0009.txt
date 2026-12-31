@@ -1,0 +1,18 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 8
+----------------------------------------------------------------------
+ 22  Stonebeck Foot
+       Francis Emberquist          Head     27  Farrier         Upper Thrale
+       Louisa Emberquist           Wife     23                  Marlby
+       Emma Emberquist             Daur      1                  Stonebeck
+ 23  Stonebeck
+       William Hazelmott           Head     28  Shepherd        Stonebeck
+       Fanny Hazelmott             Wife     25                  Marlby
+       Sarah Hazelmott             Daur      0                  Stonebeck
+       Edward Hazelmott            Son       7  Scholar         Stonebeck
+       Sarah Hazelmott             Daur      2                  Stonebeck
+ 24  Stonebeck Foot
+       William Larchmoor           Head     49  Labourer        Gill Head
+       Agnes Larchmoor             Wife     49                  Stonebeck
+----------------------------------------------------------------------

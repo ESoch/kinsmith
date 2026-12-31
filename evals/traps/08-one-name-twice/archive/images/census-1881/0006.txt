@@ -1,0 +1,19 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 5
+----------------------------------------------------------------------
+ 13  Stonebeck
+       Thomas Vetchling            Head     55  Labourer        Gill Head
+       Agnes Vetchling             Wife     55                  Stonebeck
+       Mary Vetchling              Daur     13                  Stonebeck
+ 14  Stonebeck Foot
+       Thomas Oddwell              Head     25  Waller          Stonebeck
+       Hannah Oddwell              Wife     22                  Upper Thrale
+       William Oddwell             Son       1                  Stonebeck
+ 15  Stonebeck Foot
+       George Candlemoss           Head     49  Shepherd        Stonebeck
+       Emma Candlemoss             Wife     48                  Marlby
+       Alice Candlemoss            Daur      7  Scholar         Stonebeck
+       Mary Candlemoss             Daur     10  Scholar         Stonebeck
+       Ann Candlemoss              Daur     15                  Stonebeck
+----------------------------------------------------------------------

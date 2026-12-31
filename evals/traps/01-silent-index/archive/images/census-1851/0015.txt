@@ -1,0 +1,20 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 14
+----------------------------------------------------------------------
+ 40  Ambry Heath
+       Henry Umberfold             Head     32  Shoemaker       Great Ambry
+       Martha Umberfold            Wife     30                  Little Ambry
+       Agnes Umberfold             Daur      1                  Little Ambry
+ 41  Mill Lane
+       George Whortlecombe         Head     42  Nailmaker       Little Ambry
+       Mary Whortlecombe           Wife     42                  Coldharbour
+       Ann Whortlecombe            Daur     16                  Little Ambry
+       Francis Whortlecombe        Son       5  Scholar         Little Ambry
+ 42  The Green
+       Charles Vetchling           Head     50  Maltster        Coldharbour
+       Ellen Vetchling             Wife     50                  Little Ambry
+       Thomas Vetchling            Son      13                  Little Ambry
+       James Vetchling             Son      13                  Little Ambry
+       Peter Vetchling             Son      16                  Little Ambry
+----------------------------------------------------------------------

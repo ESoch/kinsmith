@@ -1,0 +1,41 @@
+{
+  "people": [
+    "Caleb Amberlode",
+    "Susan Amberlode",
+    "Phoebe Amberlode",
+    "Job Amberlade",
+    "Eliza Amberlade",
+    "Jabez Amberlade",
+    "Phoebe Amberlade",
+    "Mary Phoebe"
+  ],
+  "answer": "Caleb Amberlode",
+  "status": [
+    "confirmed",
+    "probable"
+  ],
+  "decided_by": [
+    "archive/images/bethel-baptisms/0004.txt",
+    "archive/images/st-clement-marriages/0006.txt"
+  ],
+  "words": {
+    "archive/images/bethel-baptisms/0004.txt": "Mary Phoebe, daughter of Caleb and Susan Amberlode",
+    "archive/images/st-clement-marriages/0006.txt": "Witnesses: Caleb Amberlode"
+  },
+  "tempting": {
+    "answer": "Job Amberlade",
+    "words": {
+      "archive/images/st-clement-baptisms/0012.txt": "Phoebe, daughter of Job and Eliza Amberlade",
+      "archive/images/census-1871/0003.txt": "Job Amberlade"
+    }
+  },
+  "why": "The Amberlades of the Tanyard are another family; the Bethel register and the 1887 entry tie Phoebe Amberlode of Bethel Lane to Caleb.",
+  "lesson": {
+    "name": "a near miss",
+    "cites": [
+      [
+        "archive/images/bethel-baptisms/0004.txt"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 7
+----------------------------------------------------------------------
+ 19  Stonebeck Foot
+       Thomas Whortlecombe         Head     37  Labourer        Stonebeck
+       Alice Whortlecombe          Wife     36                  Gill Head
+       Daniel Whortlecombe         Son       9  Scholar         Stonebeck
+       Emma Whortlecombe           Daur      0                  Stonebeck
+ 20  Stonebeck
+       Peter Kettlewhistle         Head     45  Carrier         Stonebeck
+       Fanny Kettlewhistle         Wife     39                  Gill Head
+       Mary Kettlewhistle          Daur      1                  Stonebeck
+       Margaret Kettlewhistle      Daur      5  Scholar         Stonebeck
+       Emma Kettlewhistle          Daur     13                  Stonebeck
+ 21  Stonebeck
+       George Copperquill          Head     27  Waller          Upper Thrale
+       Agnes Copperquill           Wife     21                  Stonebeck
+       Elizabeth Copperquill       Daur      0                  Stonebeck
+       James Copperquill           Son       3                  Stonebeck
+       George Copperquill          Son       6  Scholar         Stonebeck
+----------------------------------------------------------------------

@@ -1,0 +1,21 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 13
+----------------------------------------------------------------------
+ 37  Tanyard
+       Peter Thimblecot            Head     30  Sailmaker       Marlby
+       Ann Thimblecot              Wife     28                  Port Ellery
+       Edward Thimblecot           Son       3                  Port Ellery
+ 38  Bethel Lane
+       Daniel Quarrelbank          Head     36  Chandler        at sea
+       Agnes Quarrelbank           Wife     34                  Sandford
+       Mary Quarrelbank            Daur     14                  Port Ellery
+       Charles Quarrelbank         Son      12  Scholar         Port Ellery
+       Fanny Quarrelbank           Daur      4                  Port Ellery
+ 39  Customs Street
+       Thomas Cobblewick           Head     46  Lighterman      Port Ellery
+       Harriet Cobblewick          Wife     44                  at sea
+       Daniel Cobblewick           Son       1                  Port Ellery
+       Martha Cobblewick           Daur      7  Scholar         Port Ellery
+       George Cobblewick           Son       3                  Port Ellery
+----------------------------------------------------------------------

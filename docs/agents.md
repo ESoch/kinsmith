@@ -1,0 +1,54 @@
+# Using it with Claude Code, Codex and other agents
+
+There is one program and one set of instructions. Nothing is written twice for different agents. Your family's folder holds the same four skills in the two places agents look:
+
+| | Claude Code | Codex | Any other agent |
+|---|---|---|---|
+| Main instructions | `CLAUDE.md`, which points to `AGENTS.md` | `AGENTS.md` | `AGENTS.md` |
+| Skills | `.claude/skills/` | `.agents/skills/` | the instructions name each file, so it can just read it |
+| A separate agent for each question and review | yes | yes | if it can start one. If not, it gives you a text to paste into a new session |
+| Keep going by itself | `/goal` | `/goal` | say "keep going" when it stops |
+| Reads page images from disk | yes | yes | check first |
+
+## What was tested
+
+On 30 December 2026, all on macOS:
+
+- **Claude Code 2.1:** whole runs on the open web, from the interview on, with Claude Opus 5.6, [the reviewer test](../evals/review/README.md) with the same model, and [the ten traps](../evals/traps/README.md) with Claude Sonnet 5.6.
+- **Stories:** a trial with real agents is not finished. Hold a story against its records before you share it.
+- **Codex CLI 0.180:** one question, on an invented family with its records on disk. Codex gave the research and the review to two separate agents, found the right father although the family's own book named another, and the folder passed `./kinsmith check`. It was not tried with the interview or with research on the web.
+- **Other agents:** not tried. On Linux the program's own tests pass, but no agent was run there.
+
+## Claude Code
+
+    cd ~/my-family && claude
+
+In a new family folder Claude Code may run the folder's own `./kinsmith` command without asking. That is the only thing it allows, and you can take it out in `.claude/settings.json`. It still asks before it makes a copy for relatives, exports the tree, or turns on a site you are signed in to. It also asks before it searches the web or opens a site. To let it work through the night, allow `WebSearch` and `WebFetch` for the folder too, with `/permissions`.
+
+### If a safety check stops an agent
+
+Claude's own safety check can stop an agent in the middle of family history work: [people have reported it](https://github.com/anthropics/claude-code/issues/117677) for ordinary research, marked `[bio]` (looked at 30 December 2026), though it did not happen in our runs. What is on disk stays: `./kinsmith next` names the agent that still holds a question and gives the `release` command that hands it back, and the next agent gets a copy of the work folder, so you lose what had not yet been written down. Claude Code's documentation says [when it re-runs a flagged request on another model](https://code.claude.com/docs/en/model-config#automatic-model-fallback) and when the request ends with a refusal, and `/model` chooses the model. To report a wrong stop, Anthropic's way is [`/feedback`](https://code.claude.com/docs/en/errors#report-an-error), which sends them the transcript, with any names you told the agent, living relatives too. If it offers to open a GitHub issue, that one is public: put no names in it.
+
+## Codex
+
+    cd ~/my-family && codex
+
+- It asks whether you trust the folder. Say yes: it is your own folder.
+- Codex keeps commands off the internet unless you agree, so it will ask before `./kinsmith save` fetches a page. To allow it for one session, start it with `codex -c sandbox_workspace_write.network_access=true`. That opens the internet to every command in the session, so leave it off if you would rather be asked.
+- Codex shows the agent only the names of skills. The instructions name the files, so nothing is lost.
+
+## A newer version
+
+**Got a newer version?** From its folder run `bin/kinsmith --case ~/my-family update`. Instructions you edited are left as they are.
+
+## Sites with a sign-in
+
+`./kinsmith lookup PERSON` writes ready-made searches for FamilySearch, Ancestry, Findmypast and MyHeritage. You open them in your own browser and save what you find. This works with every agent. The addresses follow public notes and are untested.
+
+If your agent has a browser tool, such as Claude in Chrome, you can let it read pages on one of these sites where you are signed in: `./kinsmith allow familysearch.org`. It is off until you do. **Keeping to each site's terms and conditions is your own responsibility.** Kinsmith never signs in for you, downloads in bulk or gets round a block, and MyHeritage cannot be turned on because its terms bar AI agents.
+
+## Another agent
+
+It needs to read files, run commands and look at images. Open the folder in it and say: "Read AGENTS.md, then let's start my family tree."
+
+If it cannot start a separate agent, it will hand you the reviewer's text. Paste that into a **new** session. A session that did the research must not review it, whatever name it uses.

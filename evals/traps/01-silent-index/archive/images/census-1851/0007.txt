@@ -1,0 +1,16 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 6
+----------------------------------------------------------------------
+ 16  Ambry Heath
+       George Quicksedge           Head     41  Hurdle maker    Little Ambry
+       Mary Quicksedge             Wife     41                  Little Ambry
+       John Quicksedge             Son      15                  Little Ambry
+ 17  Church End
+       George Vetchling            Head     53  Carter          Little Ambry
+       Martha Vetchling            Wife     49                  Coldharbour
+       Charles Vetchling           Son      10  Scholar         Little Ambry
+ 18  Chapel Green
+       Thomas Quarrelbank          Head     27  Maltster        Coldharbour
+       Agnes Quarrelbank           Wife     25                  Little Ambry
+----------------------------------------------------------------------

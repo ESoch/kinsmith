@@ -1,0 +1,176 @@
+{
+ "title": "A patch of sole leather",
+ "people": [
+  "P1",
+  "P7"
+ ],
+ "place": "Harrow Bend, Iowa, to Yellowstone",
+ "opening": {
+  "text": "In July 1926 Ada and Owen Tolliver closed their shoe shop and drove to Yellowstone, and on the way one of their tires got a patch of sole leather.",
+  "claims": [
+   "C8"
+  ],
+  "readings": [
+   {
+    "source": "S7",
+    "says": "Quillfeather, Ada, 22, single, boot closer. Last lived at Nether Sallow, England"
+   }
+  ]
+ },
+ "paragraphs": [
+  [
+   {
+    "text": "They left Harrow Bend on Monday, 19 July.",
+    "claims": [
+     "C8"
+    ],
+    "readings": []
+   },
+   {
+    "text": "“The shoe shop is closed until they are home”, the town's newspaper told its readers.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S9",
+      "says": "Mr. and Mrs. Owen Tolliver left on Monday, 19 July, by car for the Yellowstone. The shoe shop is closed until they are home"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Ada's postcard to Hester Dunmore was postmarked in the park on 31 July.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S10",
+      "says": "Eleven days and four flat tires. Owen mended three. The last I patched with sole leather and boot thread, and it holds. A bear had the bacon. Ada"
+     }
+    ]
+   },
+   {
+    "text": "“Eleven days and four flat tires”, it begins.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S10",
+      "says": "Eleven days and four flat tires. Owen mended three. The last I patched with sole leather and boot thread, and it holds. A bear had the bacon. Ada"
+     }
+    ]
+   },
+   {
+    "text": "Owen had mended three of them.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S10",
+      "says": "Eleven days and four flat tires. Owen mended three. The last I patched with sole leather and boot thread, and it holds. A bear had the bacon. Ada"
+     }
+    ]
+   },
+   {
+    "text": "The last she had patched herself, “with sole leather and boot thread, and it holds”.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S10",
+      "says": "Eleven days and four flat tires. Owen mended three. The last I patched with sole leather and boot thread, and it holds. A bear had the bacon. Ada"
+     }
+    ]
+   },
+   {
+    "text": "Fifteen years before, a passenger list had put her down as a boot closer.",
+    "claims": [
+     "C6"
+    ],
+    "readings": [
+     {
+      "source": "S10",
+      "says": "Eleven days and four flat tires. Owen mended three. The last I patched with sole leather and boot thread, and it holds. A bear had the bacon. Ada"
+     }
+    ]
+   },
+   {
+    "text": "The card ends: “A bear had the bacon.”",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S10",
+      "says": "Eleven days and four flat tires. Owen mended three. The last I patched with sole leather and boot thread, and it holds. A bear had the bacon. Ada"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "On the back of a photograph from that August somebody wrote in pencil: “Her patch is still on the back wheel.”",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S11",
+      "says": "Ada and the Ford, Yellowstone, August 1926. Her patch is still on the back wheel"
+     }
+    ]
+   },
+   {
+    "text": "By 26 August they were home, after 2,610 miles “by the car's own count”.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S12",
+      "says": "Mr. and Mrs. Owen Tolliver are home from the Yellowstone, 2,610 miles by the car's own count"
+     }
+    ]
+   }
+  ]
+ ],
+ "unknown": [
+  {
+   "text": "The front of the photograph has faded away, so it no longer shows Ada, the Ford or the patch.",
+   "claims": [],
+   "readings": [
+    {
+     "source": "S11",
+     "says": "Ada and the Ford, Yellowstone, August 1926. Her patch is still on the back wheel"
+    }
+   ]
+  },
+  {
+   "text": "No record here says which roads they took.",
+   "claims": [
+    "C8"
+   ],
+   "readings": []
+  }
+ ],
+ "pictures": [
+  {
+   "source": "S18",
+   "kind": "place",
+   "after": 0,
+   "caption": {
+    "text": "Strangers with a car stuck in a dirt road in Yellowstone in 1925, the year before Ada and Owen drove there.",
+    "claims": [
+     "C8"
+    ],
+    "readings": []
+   },
+   "credit": "NPS Photo.",
+   "words": "A closed car leans in deep ruts of mud with a man at its open door. Four more people stand and look on, and two cars wait behind."
+  },
+  {
+   "source": "S19",
+   "kind": "place",
+   "after": 2,
+   "caption": {
+    "text": "A touring car with strangers in it at Old Faithful in Yellowstone; the picture has no date.",
+    "claims": [
+     "C8"
+    ],
+    "readings": []
+   },
+   "credit": "NPS Photo. Cropped.",
+   "words": "An open car with people in it stands before a geyser whose steam fills the sky."
+  }
+ ]
+}

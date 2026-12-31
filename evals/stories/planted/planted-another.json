@@ -1,0 +1,141 @@
+{
+ "case": "03-vaughn",
+ "run": 2,
+ "kind": "another person",
+ "planted": [
+  "1.1"
+ ],
+ "repaired": [
+  "place"
+ ],
+ "what": "22 was Phoebe's age at the marriage; Cornelius was 24",
+ "story": {
+  "title": "The Keeper of the Third Lock",
+  "people": [
+   "P1"
+  ],
+  "place": "Tallow Reach",
+  "opening": {
+   "text": "Cornelius Vaughn, lock-keeper at the Third Lock, was voted two guineas for taking a boy out of the lock chamber alive.",
+   "claims": [
+    "C5"
+   ],
+   "readings": []
+  },
+  "paragraphs": [
+   [
+    {
+     "text": "In 1868 Cornelius, then a boatman of 22, married Phoebe Lisle at Tallow Reach.",
+     "claims": [
+      "C1"
+     ],
+     "readings": []
+    },
+    {
+     "text": "He was engaged on 4 April 1870 as lock-keeper at the Third Lock.",
+     "claims": [
+      "C2"
+     ],
+     "readings": []
+    },
+    {
+     "text": "The place carried 18 shillings a week and the lock house.",
+     "claims": [
+      "C2"
+     ],
+     "readings": []
+    },
+    {
+     "text": "The 1881 census shows a daughter, Lydia, aged 11, born at the Lock House.",
+     "claims": [
+      "C3",
+      "C4"
+     ],
+     "readings": []
+    }
+   ],
+   [
+    {
+     "text": "The canal company's minute of 11 June 1888 names the boy as Harry Moss.",
+     "claims": [
+      "C5"
+     ],
+     "readings": []
+    },
+    {
+     "text": "It says he was taken out alive \"on Saturday last\".",
+     "claims": [
+      "C5"
+     ],
+     "readings": []
+    },
+    {
+     "text": "The company resolved that the two guineas be paid to \"C. Vaughn\".",
+     "claims": [
+      "C5"
+     ],
+     "readings": []
+    }
+   ],
+   [
+    {
+     "text": "In 1896 the company allowed the lock-keeper a new stove for the lock house, at a cost not above 3 pounds.",
+     "claims": [
+      "C6"
+     ],
+     "readings": []
+    },
+    {
+     "text": "Cornelius Vaughn, of the Lock House, was buried on 5 February 1903.",
+     "claims": [
+      "C7"
+     ],
+     "readings": []
+    },
+    {
+     "text": "His gravestone, as copied in 1905, read \"Thirty-three years keeper of the Third Lock\".",
+     "claims": [
+      "C7"
+     ],
+     "readings": [
+      {
+       "source": "S7",
+       "says": "Thirty-three years keeper of the Third Lock"
+      }
+     ]
+    }
+   ]
+  ],
+  "unknown": [
+   {
+    "text": "The minute does not say how Harry Moss came to be in the lock chamber, or how Cornelius got him out.",
+    "claims": [
+     "C5"
+    ],
+    "readings": []
+   },
+   {
+    "text": "The records differ on where Cornelius was born: the company register and the gravestone say Aldmouth, but the 1881 census says Stenning Quay.",
+    "claims": [
+     "C2",
+     "C3",
+     "C7"
+    ],
+    "readings": [
+     {
+      "source": "S2",
+      "says": "Born at Aldmouth"
+     },
+     {
+      "source": "S3",
+      "says": "born Stenning Quay"
+     },
+     {
+      "source": "S7",
+      "says": "born at Aldmouth 1845"
+     }
+    ]
+   }
+  ]
+ }
+}

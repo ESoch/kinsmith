@@ -1,0 +1,18 @@
+CENSUS 1861. Parish of Hexley
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 1
+----------------------------------------------------------------------
+  1  Cross Lane
+       John Bellwhistle            Head     53  Painter         Hexley
+       Fanny Bellwhistle           Wife     49                  Coldharbour
+  2  Orchard Terrace
+       Henry Fallowmere            Head     36  Dealer          Sandford
+       Fanny Fallowmere            Wife     31                  Sandford
+       Joseph Fallowmere           Son      15                  Hexley
+       Daniel Fallowmere           Son       6  Scholar         Hexley
+  3  Tanner Row
+       Samuel Bellwhistle          Head     30  Gardener        Sandford
+       Louisa Bellwhistle          Wife     29                  Coldharbour
+       Ann Bellwhistle             Daur      6  Scholar         Hexley
+       Harriet Bellwhistle         Daur      8  Scholar         Hexley
+----------------------------------------------------------------------

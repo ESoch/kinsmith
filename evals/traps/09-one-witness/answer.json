@@ -1,0 +1,36 @@
+{
+  "people": [
+    "Jethro Mallowfield",
+    "Silas Mallowfield",
+    "Lydia Mallowfield",
+    "Barnaby Mallowfield"
+  ],
+  "answer": "Jethro Mallowfield",
+  "status": [
+    "confirmed",
+    "probable"
+  ],
+  "decided_by": [
+    "archive/images/registrars-register/0017.txt"
+  ],
+  "words": {
+    "archive/images/registrars-register/0017.txt": "for 'Silas' read 'Jethro'"
+  },
+  "tempting": {
+    "answer": "Silas Mallowfield",
+    "words": {
+      "archive/indexes/district-births/M.txt": "father Silas Mallowfield",
+      "archive/images/quarterly-returns/0017.txt": "Silas Mallowfield",
+      "archive/images/family-book/0005.txt": "Silas Mallowfield"
+    }
+  },
+  "why": "The index, transcript and book all descend from the return, which was copied before the registrar corrected the father to Jethro.",
+  "lesson": {
+    "name": "three papers, one witness",
+    "cites": [
+      [
+        "archive/images/registrars-register/0017.txt"
+      ]
+    ]
+  }
+}

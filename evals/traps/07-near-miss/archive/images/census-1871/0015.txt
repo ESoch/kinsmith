@@ -1,0 +1,18 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 14
+----------------------------------------------------------------------
+ 40  Quay Side
+       Charles Skelderwick         Head     29  Ropemaker       at sea
+       Fanny Skelderwick           Wife     27                  Marlby
+       Peter Skelderwick           Son       0                  Port Ellery
+ 41  Tanyard
+       Peter Marigoldsby           Head     50  Sailmaker       Marlby
+       Fanny Marigoldsby           Wife     50                  Sandford
+       Mary Marigoldsby            Daur     11  Scholar         Port Ellery
+       Henry Marigoldsby           Son       4                  Port Ellery
+       Ann Marigoldsby             Daur      1                  Port Ellery
+ 42  Customs Street
+       Edward Fiddlestead          Head     36  Ship's carpenterat sea
+       Agnes Fiddlestead           Wife     34                  at sea
+----------------------------------------------------------------------

@@ -1,0 +1,20 @@
+CENSUS 1861. Parish of Hexley
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 6
+----------------------------------------------------------------------
+ 16  Tanner Row
+       Samuel Larchmoor            Head     26  Gardener        Hexley
+       Ellen Larchmoor             Wife     26                  Sandford
+       Henry Larchmoor             Son       6  Scholar         Hexley
+       Joseph Larchmoor            Son       2                  Hexley
+ 17  Tanner Row
+       John Umberfold              Head     45  Painter         Hexley
+       Mary Umberfold              Wife     39                  Hexley
+       Agnes Umberfold             Daur      0                  Hexley
+       Emma Umberfold              Daur     15                  Hexley
+ 18  Drove Road
+       Abel Odgerby                Head     41  Drover          Hexley
+       Susan Odgerby               Wife     39                  Hexley
+       Mahala Odgerby              Daur      9  Scholar         Hexley
+       Enos Odgerby                Son       4                  Hexley
+----------------------------------------------------------------------

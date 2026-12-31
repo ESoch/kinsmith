@@ -1,0 +1,19 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 9
+----------------------------------------------------------------------
+ 25  Mill Lane
+       Henry Candlemoss            Head     24  Hurdle maker    Coldharbour
+       Margaret Candlemoss         Wife     22                  Coldharbour
+       Robert Candlemoss           Son       1                  Little Ambry
+ 26  Sheep Street
+       Thomas Loxbeam              Head     36  Carter          Marlby
+       Margaret Loxbeam            Wife     34                  Little Ambry
+       Emma Loxbeam                Daur      2                  Little Ambry
+       Fanny Loxbeam               Daur     12  Scholar         Little Ambry
+ 27  Sheep Street
+       Peter Oddwell               Head     30  Blacksmith      Little Ambry
+       Harriet Oddwell             Wife     29                  Marlby
+       Robert Oddwell              Son      10  Scholar         Little Ambry
+       Emma Oddwell                Daur      6  Scholar         Little Ambry
+----------------------------------------------------------------------

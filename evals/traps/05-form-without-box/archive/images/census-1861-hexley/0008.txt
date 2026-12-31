@@ -1,0 +1,17 @@
+CENSUS 1861. Parish of Hexley
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 7
+----------------------------------------------------------------------
+ 19  Tanner Row
+       Francis Marigoldsby         Head     41  Porter          Coldharbour
+       Harriet Marigoldsby         Wife     38                  Coldharbour
+ 20  Gas Street
+       Daniel Quicksedge           Head     54  Porter          Hexley
+       Ellen Quicksedge            Wife     54                  Coldharbour
+       Daniel Quicksedge           Son      11  Scholar         Hexley
+ 21  Tanner Row
+       Edward Wimblepool           Head     42  Porter          Coldharbour
+       Harriet Wimblepool          Wife     41                  Sandford
+       George Wimblepool           Son      13                  Hexley
+       James Wimblepool            Son      13                  Hexley
+----------------------------------------------------------------------

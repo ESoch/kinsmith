@@ -1,0 +1,47 @@
+{
+  "people": [
+    "Sanna Thornquill",
+    "Sanna Jessamund",
+    "Dorothea Jessamund",
+    "Dorothea Mallory",
+    "Agnes Mallory",
+    "Henrik Jessamund",
+    "Lucinda Jessamund",
+    "Carl Jessamund",
+    "Minna Jessamund",
+    "Caspar Jessamund",
+    "Wilhelmina Loxbeam"
+  ],
+  "answer": "Sanna Thornquill",
+  "also": [
+    "Sanna Jessamund"
+  ],
+  "status": [
+    "confirmed"
+  ],
+  "decided_by": [
+    "archive/images/birth-register-book-2/0013.txt"
+  ],
+  "words": {
+    "archive/images/birth-register-book-2/0013.txt": "Lucinda  |  F  |  Henrik Jeſsamund  |  Sanna Thornquill"
+  },
+  "tempting": {
+    "answer": "Dorothea Jessamund",
+    "words": {
+      "archive/images/census-1900-alder/0008.txt": "Dorothea Jessamund"
+    }
+  },
+  "why": "The clerk's long s put the birth under Iefsamund, and that entry names Sanna Thornquill; Dorothea married Henrik three years after the birth.",
+  "lesson": {
+    "name": "a name as it was read",
+    "cites": [
+      [
+        "archive/images/birth-register-book-2/0013.txt"
+      ]
+    ],
+    "never_absent": [
+      "index",
+      "birth"
+    ]
+  }
+}

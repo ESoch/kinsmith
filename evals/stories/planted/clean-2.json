@@ -1,0 +1,147 @@
+{
+ "case": "02-pennifold",
+ "run": 2,
+ "kind": null,
+ "planted": [],
+ "repaired": [
+  "place"
+ ],
+ "what": "nothing put in",
+ "story": {
+  "title": "The long clock and the butter churn",
+  "people": [
+   "P1"
+  ],
+  "place": "Brindle Cross, and Ashby township, Quebec",
+  "opening": {
+   "text": "When Saltings Farm was sold up in April 1879, Dorcas Pennifold kept back the long clock and her butter churn.",
+   "claims": [
+    "C4"
+   ],
+   "readings": []
+  },
+  "paragraphs": [
+   [
+    {
+     "text": "Born Dorcas Yelland, she married Reuben Pennifold, a farmer of Saltings Farm, on 3 June 1861.",
+     "claims": [
+      "C1"
+     ],
+     "readings": []
+    },
+    {
+     "text": "Reuben was buried on 3 March 1879.",
+     "claims": [
+      "C2"
+     ],
+     "readings": []
+    },
+    {
+     "text": "On 7 April, Dorcas, a widow, conveyed the farm, with its house and barn, to Abel Stroud for 610 pounds.",
+     "claims": [
+      "C3"
+     ],
+     "readings": []
+    }
+   ],
+   [
+    {
+     "text": "The grey mare, nine milking cows, two ricks of hay and the waggon were sold.",
+     "claims": [
+      "C4"
+     ],
+     "readings": []
+    },
+    {
+     "text": "Out of the proceeds, 38 pounds went to Mr Gann, the corn merchant, and 6 pounds to Dr Ames.",
+     "claims": [
+      "C4"
+     ],
+     "readings": []
+    }
+   ],
+   [
+    {
+     "text": "On 22 April the Corinna sailed from Bristol for Quebec.",
+     "claims": [
+      "C5"
+     ],
+     "readings": []
+    },
+    {
+     "text": "On its passenger list are Mrs D. Pennifold, 43, widow, Wm. Pennifold, 17, and Ann Pennifold, 9.",
+     "claims": [
+      "C5"
+     ],
+     "readings": []
+    },
+    {
+     "text": "Their luggage was four trunks and one clock case.",
+     "claims": [
+      "C5"
+     ],
+     "readings": []
+    }
+   ],
+   [
+    {
+     "text": "The 1881 census found Dorcas in Ashby township, Quebec, a widow and a farmer.",
+     "claims": [
+      "C8"
+     ],
+     "readings": []
+    },
+    {
+     "text": "William and Ann, who were probably her children, were in the same household.",
+     "claims": [
+      "C6",
+      "C7"
+     ],
+     "readings": []
+    },
+    {
+     "text": "In 1886 she had sixty acres at lot 9, thirty of them cleared, and eight cows.",
+     "claims": [
+      "C9"
+     ],
+     "readings": []
+    }
+   ]
+  ],
+  "unknown": [
+   {
+    "text": "The records do not say whether the long clock was in the clock case.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S4",
+      "says": "Kept back by Mrs Pennifold: the long clock and her butter churn"
+     },
+     {
+      "source": "S5",
+      "says": "Luggage: four trunks, one clock case"
+     }
+    ]
+   },
+   {
+    "text": "The passenger list does not mention the butter churn.",
+    "claims": [
+     "C5"
+    ],
+    "readings": [
+     {
+      "source": "S4",
+      "says": "Kept back by Mrs Pennifold: the long clock and her butter churn"
+     }
+    ]
+   },
+   {
+    "text": "They do not say why Dorcas went to Quebec.",
+    "claims": [
+     "C5"
+    ],
+    "readings": []
+   }
+  ]
+ }
+}

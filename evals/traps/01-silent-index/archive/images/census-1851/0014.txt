@@ -1,0 +1,18 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 13
+----------------------------------------------------------------------
+ 37  Back Lane
+       John Emberquist             Head     49  Hurdle maker    Coldharbour
+       Emma Emberquist             Wife     46                  Great Ambry
+ 38  Back Lane
+       Robert Umberfold            Head     24  Carter          Little Ambry
+       Louisa Umberfold            Wife     20                  Marlby
+       Elizabeth Umberfold         Daur      1                  Little Ambry
+ 39  Mill Lane
+       John Gooseacre              Head     29  Carter          Marlby
+       Elizabeth Gooseacre         Wife     26                  Coldharbour
+       George Gooseacre            Son       7  Scholar         Little Ambry
+       John Gooseacre              Son       1                  Little Ambry
+       Daniel Gooseacre            Son       2                  Little Ambry
+----------------------------------------------------------------------

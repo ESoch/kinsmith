@@ -1,0 +1,17 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 11
+----------------------------------------------------------------------
+ 31  Chapel Green
+       Isaac Gorsewillow           Head     29  Nailmaker       Coldharbour
+       Ruth Gorsewillow            Wife     27                  Little Ambry
+       Eliza Gorsewillow           Daur      2                  Little Ambry
+ 32  The Green
+       Peter Wimblepool            Head     35  Hurdle maker    Coldharbour
+       Fanny Wimblepool            Wife     30                  Marlby
+       Martha Wimblepool           Daur     12  Scholar         Little Ambry
+       Ann Wimblepool              Daur      6  Scholar         Little Ambry
+ 33  Sheep Street
+       George Gooseacre            Head     34  Maltster        Marlby
+       Agnes Gooseacre             Wife     29                  Marlby
+----------------------------------------------------------------------

@@ -1,0 +1,10 @@
+REGISTER OF DEATHS. Colony of Port Amity
+Died | Name | Age | District | Remarks
+                                                                Page 1
+----------------------------------------------------------------------
+No. 1. 28 Feb 1867 | Daniel Brackenquill | age 24 years | Amity West | dysentery
+No. 2. 7 Mar 1867 | Emma Fiddlestead | age 46 years | Cape Sorrel | fever
+No. 3. 9 Mar 1867 | Agnes Fallowmere | age 53 years | Fig Tree Flat | dysentery
+No. 4. 11 Apr 1867 | Fanny Aldersmoke | age 67 years | Tern Inlet | consumption
+No. 5. 17 Apr 1867 | Edward Russetlow | age 29 years | Tern Inlet | consumption
+----------------------------------------------------------------------

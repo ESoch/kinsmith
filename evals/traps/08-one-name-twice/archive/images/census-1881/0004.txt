@@ -1,0 +1,19 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 3
+----------------------------------------------------------------------
+  7  Stonebeck Foot
+       William Thimblecot          Head     49  Shepherd        Marlby
+       Margaret Thimblecot         Wife     46                  Gill Head
+  8  Stonebeck Foot
+       William Emberquist          Head     24  Carrier         Upper Thrale
+       Margaret Emberquist         Wife     20                  Gill Head
+       Ann Emberquist              Daur      3                  Stonebeck
+       Robert Emberquist           Son       2                  Stonebeck
+       Charles Emberquist          Son       3                  Stonebeck
+  9  Stonebeck
+       Francis Candlemoss          Head     41  Farrier         Gill Head
+       Fanny Candlemoss            Wife     41                  Stonebeck
+       Robert Candlemoss           Son      16                  Stonebeck
+       Joseph Candlemoss           Son      16                  Stonebeck
+----------------------------------------------------------------------

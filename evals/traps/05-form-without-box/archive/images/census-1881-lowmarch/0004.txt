@@ -1,0 +1,20 @@
+CENSUS 1881. Lowmarch town
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 3
+----------------------------------------------------------------------
+  7  Gas Street
+       William Rookhollow          Head     47  Dealer          Lowmarch
+       Fanny Rookhollow            Wife     41                  Lowmarch
+       Elizabeth Rookhollow        Daur     17                  Lowmarch
+       Thomas Rookhollow           Son       6  Scholar         Lowmarch
+       Fanny Rookhollow            Daur     17                  Lowmarch
+  8  Pound Street
+       George Quicksedge           Head     31  Painter         Lowmarch
+       Fanny Quicksedge            Wife     27                  Lowmarch
+       John Quicksedge             Son       6  Scholar         Lowmarch
+       Alice Quicksedge            Daur      7  Scholar         Lowmarch
+       Margaret Quicksedge         Daur      5  Scholar         Lowmarch
+  9  Tanner Row
+       Daniel Pebblequill          Head     43  Dealer          Hexley
+       Harriet Pebblequill         Wife     37                  Sandford
+----------------------------------------------------------------------

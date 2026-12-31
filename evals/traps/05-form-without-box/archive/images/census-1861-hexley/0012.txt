@@ -1,0 +1,17 @@
+CENSUS 1861. Parish of Hexley
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 11
+----------------------------------------------------------------------
+ 31  Gas Street
+       Thomas Glimmerton           Head     31  Porter          Sandford
+       Sarah Glimmerton            Wife     25                  Coldharbour
+ 32  Pound Street
+       Joseph Pebblequill          Head     24  Porter          Coldharbour
+       Mary Pebblequill            Wife     23                  Sandford
+ 33  Pound Street
+       Samuel Quicksedge           Head     55  Warehouseman    Sandford
+       Emma Quicksedge             Wife     52                  Hexley
+       Samuel Quicksedge           Son      13                  Hexley
+       James Quicksedge            Son       9  Scholar         Hexley
+       Samuel Quicksedge           Son       7  Scholar         Hexley
+----------------------------------------------------------------------

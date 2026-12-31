@@ -1,0 +1,18 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 15
+----------------------------------------------------------------------
+ 43  Quay Side
+       John Rushlight              Head     54  Lighterman      Sandford
+       Ann Rushlight               Wife     49                  Sandford
+       Thomas Rushlight            Son       6  Scholar         Port Ellery
+ 44  Quay Side
+       James Rushlight             Head     55  Ropemaker       Marlby
+       Fanny Rushlight             Wife     52                  Port Ellery
+       Samuel Rushlight            Son       8  Scholar         Port Ellery
+       Jane Rushlight              Daur      1                  Port Ellery
+       Harriet Rushlight           Daur      6  Scholar         Port Ellery
+ 45  Bethel Lane
+       Peter Gooseacre             Head     33  Lighterman      Port Ellery
+       Alice Gooseacre             Wife     33                  Port Ellery
+----------------------------------------------------------------------

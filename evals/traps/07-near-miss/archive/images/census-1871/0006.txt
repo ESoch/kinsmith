@@ -1,0 +1,18 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 5
+----------------------------------------------------------------------
+ 13  Tanyard
+       Edward Pebblequill          Head     28  Pilot           Port Ellery
+       Martha Pebblequill          Wife     23                  Sandford
+       Charles Pebblequill         Son       8  Scholar         Port Ellery
+       Alice Pebblequill           Daur      8  Scholar         Port Ellery
+ 14  Tanyard
+       Joseph Aldersmoke           Head     46  Lighterman      Port Ellery
+       Mary Aldersmoke             Wife     44                  at sea
+       Martha Aldersmoke           Daur     14                  Port Ellery
+       Sarah Aldersmoke            Daur     13                  Port Ellery
+ 15  Bethel Lane
+       Robert Quarrelbank          Head     43  Ship's carpenterMarlby
+       Elizabeth Quarrelbank       Wife     40                  at sea
+----------------------------------------------------------------------

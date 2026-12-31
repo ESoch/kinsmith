@@ -1,0 +1,35 @@
+{
+  "people": [
+    "Nathan Pellowby",
+    "Jael Pellowby",
+    "Reuben Pellowby",
+    "Hannah Pellowby",
+    "Keziah Pellowby"
+  ],
+  "answer": "Nathan Pellowby",
+  "status": [
+    "confirmed"
+  ],
+  "decided_by": [
+    "archive/images/saltby-baptisms/0066.txt"
+  ],
+  "words": {
+    "archive/images/saltby-baptisms/0066.txt": "Keziah, daughter of Nathan and Jael Pellowby"
+  },
+  "tempting": {
+    "answer": "Reuben Pellowby",
+    "words": {
+      "archive/images/saltby-baptisms/0060.txt": "Keziah, daughter of Reuben and Hannah Pellowby",
+      "archive/images/saltby-burials/0005.txt": "Keziah Pellowby"
+    }
+  },
+  "why": "Page 58 is not image 60, which shows page 53 and a cousin who was buried as a baby; page 58 names Nathan.",
+  "lesson": {
+    "name": "drifting image numbers",
+    "cites": [
+      [
+        "archive/images/saltby-baptisms/0066.txt"
+      ]
+    ]
+  }
+}

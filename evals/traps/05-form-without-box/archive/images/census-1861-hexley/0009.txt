@@ -1,0 +1,17 @@
+CENSUS 1861. Parish of Hexley
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 8
+----------------------------------------------------------------------
+ 22  Pound Street
+       George Kettlewhistle        Head     51  Gardener        Hexley
+       Margaret Kettlewhistle      Wife     45                  Coldharbour
+ 23  Ferry Road
+       George Underbough           Head     55  Painter         Sandford
+       Emma Underbough             Wife     51                  Sandford
+ 24  Ferry Road
+       Samuel Hollowbrim           Head     41  Porter          Sandford
+       Fanny Hollowbrim            Wife     41                  Coldharbour
+       Elizabeth Hollowbrim        Daur     12  Scholar         Hexley
+       Sarah Hollowbrim            Daur      0                  Hexley
+       Ellen Hollowbrim            Daur      9  Scholar         Hexley
+----------------------------------------------------------------------

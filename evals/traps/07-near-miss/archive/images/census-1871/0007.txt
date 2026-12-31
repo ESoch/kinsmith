@@ -1,0 +1,16 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 6
+----------------------------------------------------------------------
+ 16  Ropewalk
+       James Gooseacre             Head     32  Ship's carpenterPort Ellery
+       Louisa Gooseacre            Wife     32                  Marlby
+       Thomas Gooseacre            Son       0                  Port Ellery
+ 17  Ropewalk
+       George Quarrelbank          Head     28  Sailmaker       at sea
+       Elizabeth Quarrelbank       Wife     26                  at sea
+       Sarah Quarrelbank           Daur      2                  Port Ellery
+ 18  Bethel Lane
+       James Larchmoor             Head     41  Sailmaker       Sandford
+       Ellen Larchmoor             Wife     39                  at sea
+----------------------------------------------------------------------

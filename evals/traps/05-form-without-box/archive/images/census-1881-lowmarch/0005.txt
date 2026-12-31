@@ -1,0 +1,19 @@
+CENSUS 1881. Lowmarch town
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 4
+----------------------------------------------------------------------
+ 10  7 Gas Street
+       Josiah Sturgess             Head     26  Platelayer      Sandford
+       Mahala Sturgess             Wife     23  Laundress       Lowmarch
+       Ellen Sturgess              Daur      1                  Lowmarch
+ 11  Orchard Terrace
+       Henry Kettlewhistle         Head     43  Painter         Hexley
+       Margaret Kettlewhistle      Wife     39                  Lowmarch
+       Edward Kettlewhistle        Son      17                  Lowmarch
+ 12  Gas Street
+       Joseph Rookhollow           Head     33  Dealer          Lowmarch
+       Jane Rookhollow             Wife     29                  Coldharbour
+       Elizabeth Rookhollow        Daur      9  Scholar         Lowmarch
+       Sarah Rookhollow            Daur      1                  Lowmarch
+       Jane Rookhollow             Daur      9  Scholar         Lowmarch
+----------------------------------------------------------------------

@@ -1,0 +1,19 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 9
+----------------------------------------------------------------------
+ 25  Stonebeck Foot
+       George Vetchling            Head     35  Waller          Stonebeck
+       Martha Vetchling            Wife     29                  Stonebeck
+       Louisa Vetchling            Daur     15                  Stonebeck
+       Edward Vetchling            Son       5  Scholar         Stonebeck
+       Emma Vetchling              Daur      1                  Stonebeck
+ 26  Stonebeck
+       Joseph Russetlow            Head     52  Farrier         Gill Head
+       Mary Russetlow              Wife     52                  Marlby
+       Emma Russetlow              Daur     17                  Stonebeck
+ 27  Stonebeck
+       Robert Vetchling            Head     43  Labourer        Upper Thrale
+       Martha Vetchling            Wife     41                  Stonebeck
+       Thomas Vetchling            Son       4                  Stonebeck
+----------------------------------------------------------------------

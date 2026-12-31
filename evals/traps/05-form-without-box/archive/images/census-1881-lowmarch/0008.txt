@@ -1,0 +1,22 @@
+CENSUS 1881. Lowmarch town
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 7
+----------------------------------------------------------------------
+ 19  Tanner Row
+       George Glimmerton           Head     37  Gardener        Hexley
+       Sarah Glimmerton            Wife     35                  Lowmarch
+       James Glimmerton            Son      10  Scholar         Lowmarch
+       Alice Glimmerton            Daur      2                  Lowmarch
+ 20  Tanner Row
+       Samuel Quarrelbank          Head     42  Gardener        Lowmarch
+       Agnes Quarrelbank           Wife     42                  Coldharbour
+       Emma Quarrelbank            Daur     17                  Lowmarch
+       Martha Quarrelbank          Daur     15                  Lowmarch
+       Emma Quarrelbank            Daur     16                  Lowmarch
+ 21  Cross Lane
+       Henry Underbough            Head     29  Porter          Lowmarch
+       Ann Underbough              Wife     26                  Lowmarch
+       Louisa Underbough           Daur      8  Scholar         Lowmarch
+       Alice Underbough            Daur      0                  Lowmarch
+       Elizabeth Underbough        Daur      9  Scholar         Lowmarch
+----------------------------------------------------------------------

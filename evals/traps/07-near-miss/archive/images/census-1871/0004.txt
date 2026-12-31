@@ -1,0 +1,16 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 3
+----------------------------------------------------------------------
+  7  Bethel Lane
+       Peter Oddwell               Head     45  Sailmaker       at sea
+       Alice Oddwell               Wife     43                  Port Ellery
+  8  Tanyard
+       Joseph Vetchling            Head     31  Chandler        Port Ellery
+       Elizabeth Vetchling         Wife     30                  Marlby
+       Agnes Vetchling             Daur      2                  Port Ellery
+       Louisa Vetchling            Daur      2                  Port Ellery
+  9  Bethel Lane
+       Peter Cinderwhit            Head     55  Lighterman      Port Ellery
+       Harriet Cinderwhit          Wife     55                  at sea
+----------------------------------------------------------------------

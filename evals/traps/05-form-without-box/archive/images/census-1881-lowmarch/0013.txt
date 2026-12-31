@@ -1,0 +1,21 @@
+CENSUS 1881. Lowmarch town
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 12
+----------------------------------------------------------------------
+ 34  Orchard Terrace
+       John Thimblecot             Head     32  Dealer          Lowmarch
+       Elizabeth Thimblecot        Wife     27                  Coldharbour
+       Jane Thimblecot             Daur      5  Scholar         Lowmarch
+ 35  Orchard Terrace
+       Peter Pebblequill           Head     53  Porter          Coldharbour
+       Fanny Pebblequill           Wife     49                  Lowmarch
+       Francis Pebblequill         Son       8  Scholar         Lowmarch
+       Peter Pebblequill           Son       3                  Lowmarch
+       Jane Pebblequill            Daur     13                  Lowmarch
+ 36  Pound Street
+       Peter Rookhollow            Head     24  Gardener        Lowmarch
+       Fanny Rookhollow            Wife     20                  Hexley
+       Henry Rookhollow            Son       0                  Lowmarch
+       Charles Rookhollow          Son       3                  Lowmarch
+       Francis Rookhollow          Son       3                  Lowmarch
+----------------------------------------------------------------------

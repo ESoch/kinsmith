@@ -1,0 +1,18 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 2
+----------------------------------------------------------------------
+  4  Stonebeck Foot
+       Francis Kindlecombe         Head     35  Waller          Stonebeck
+       Ann Kindlecombe             Wife     32                  Stonebeck
+       Jane Kindlecombe            Daur      8  Scholar         Stonebeck
+       Joseph Kindlecombe          Son       9  Scholar         Stonebeck
+       Margaret Kindlecombe        Daur      5  Scholar         Stonebeck
+  5  Stonebeck Foot
+       George Thimblecot           Head     49  Shepherd        Gill Head
+       Mary Thimblecot             Wife     45                  Upper Thrale
+       Henry Thimblecot            Son      16                  Stonebeck
+  6  Stonebeck
+       Thomas Glimmerton           Head     34  Shepherd        Gill Head
+       Louisa Glimmerton           Wife     29                  Upper Thrale
+----------------------------------------------------------------------

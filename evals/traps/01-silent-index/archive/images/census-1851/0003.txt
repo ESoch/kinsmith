@@ -1,0 +1,20 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 2
+----------------------------------------------------------------------
+  4  Back Lane
+       George Vetchling            Head     28  Maltster        Little Ambry
+       Ann Vetchling               Wife     27                  Little Ambry
+       Mary Vetchling              Daur      4                  Little Ambry
+       John Vetchling              Son       0                  Little Ambry
+  5  Back Lane
+       Henry Loxbeam               Head     41  Nailmaker       Marlby
+       Martha Loxbeam              Wife     39                  Little Ambry
+       Daniel Loxbeam              Son       2                  Little Ambry
+  6  The Green
+       Daniel Quarrelbank          Head     30  Labourer        Marlby
+       Agnes Quarrelbank           Wife     30                  Great Ambry
+       Elizabeth Quarrelbank       Daur      6  Scholar         Little Ambry
+       Charles Quarrelbank         Son       8  Scholar         Little Ambry
+       Emma Quarrelbank            Daur      5  Scholar         Little Ambry
+----------------------------------------------------------------------

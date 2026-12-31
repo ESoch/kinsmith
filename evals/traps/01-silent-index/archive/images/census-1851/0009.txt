@@ -1,0 +1,19 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 8
+----------------------------------------------------------------------
+ 22  The Green
+       Francis Glimmerton          Head     31  Carter          Little Ambry
+       Elizabeth Glimmerton        Wife     28                  Marlby
+       Louisa Glimmerton           Daur      5  Scholar         Little Ambry
+       Fanny Glimmerton            Daur      6  Scholar         Little Ambry
+ 23  Sheep Street
+       Peter Wimblepool            Head     48  Carter          Little Ambry
+       Sarah Wimblepool            Wife     47                  Little Ambry
+       Thomas Wimblepool           Son       3                  Little Ambry
+       Robert Wimblepool           Son      17                  Little Ambry
+ 24  Mill Lane
+       Thomas Hazelmott            Head     50  Maltster        Little Ambry
+       Ann Hazelmott               Wife     50                  Little Ambry
+       Joseph Hazelmott            Son      15                  Little Ambry
+----------------------------------------------------------------------

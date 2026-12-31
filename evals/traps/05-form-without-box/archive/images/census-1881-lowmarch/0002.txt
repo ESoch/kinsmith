@@ -1,0 +1,19 @@
+CENSUS 1881. Lowmarch town
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 1
+----------------------------------------------------------------------
+  1  Gas Street
+       George Emberquist           Head     54  Painter         Lowmarch
+       Harriet Emberquist          Wife     52                  Lowmarch
+       Harriet Emberquist          Daur      2                  Lowmarch
+       Jane Emberquist             Daur     14                  Lowmarch
+  2  Tanner Row
+       Samuel Quicksedge           Head     55  Dealer          Lowmarch
+       Mary Quicksedge             Wife     51                  Lowmarch
+       George Quicksedge           Son       8  Scholar         Lowmarch
+       Mary Quicksedge             Daur     16                  Lowmarch
+  3  Tanner Row
+       William Underbough          Head     30  Gardener        Lowmarch
+       Ann Underbough              Wife     25                  Hexley
+       Jane Underbough             Daur      2                  Lowmarch
+----------------------------------------------------------------------

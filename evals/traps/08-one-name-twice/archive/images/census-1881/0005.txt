@@ -1,0 +1,20 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 4
+----------------------------------------------------------------------
+ 10  Stonebeck Foot
+       James Russetlow             Head     31  Shepherd        Stonebeck
+       Ann Russetlow               Wife     30                  Gill Head
+       Alice Russetlow             Daur     10  Scholar         Stonebeck
+       Agnes Russetlow             Daur      9  Scholar         Stonebeck
+ 11  Stonebeck Foot
+       Samuel Whortlecombe         Head     45  Farrier         Stonebeck
+       Elizabeth Whortlecombe      Wife     44                  Stonebeck
+       Margaret Whortlecombe       Daur     17                  Stonebeck
+       Sarah Whortlecombe          Daur     13                  Stonebeck
+ 12  Stonebeck Foot
+       Joseph Muddlecombe          Head     55  Waller          Stonebeck
+       Agnes Muddlecombe           Wife     54                  Marlby
+       John Muddlecombe            Son      15                  Stonebeck
+       James Muddlecombe           Son       0                  Stonebeck
+----------------------------------------------------------------------

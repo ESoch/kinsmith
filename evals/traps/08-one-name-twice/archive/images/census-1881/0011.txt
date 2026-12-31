@@ -1,0 +1,17 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 10
+----------------------------------------------------------------------
+ 28  Stonebeck
+       William Cinderwhit          Head     25  Lead miner      Upper Thrale
+       Margaret Cinderwhit         Wife     25                  Marlby
+       Fanny Cinderwhit            Daur      4                  Stonebeck
+ 29  Stonebeck
+       John Muddlecombe            Head     39  Labourer        Stonebeck
+       Alice Muddlecombe           Wife     33                  Stonebeck
+       Francis Muddlecombe         Son       8  Scholar         Stonebeck
+ 30  Stonebeck
+       Francis Cinderwhit          Head     37  Waller          Gill Head
+       Martha Cinderwhit           Wife     37                  Stonebeck
+       Edward Cinderwhit           Son       9  Scholar         Stonebeck
+----------------------------------------------------------------------

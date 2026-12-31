@@ -1,0 +1,18 @@
+CENSUS 1881. Lowmarch town
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 8
+----------------------------------------------------------------------
+ 22  Ferry Road
+       Henry Rookhollow            Head     32  Gardener        Lowmarch
+       Harriet Rookhollow          Wife     30                  Coldharbour
+       George Rookhollow           Son       9  Scholar         Lowmarch
+ 23  Tanner Row
+       Joseph Fallowmere           Head     44  Gardener        Coldharbour
+       Alice Fallowmere            Wife     39                  Coldharbour
+       Martha Fallowmere           Daur      2                  Lowmarch
+       George Fallowmere           Son      10  Scholar         Lowmarch
+ 24  Cross Lane
+       Thomas Thimblecot           Head     37  Gardener        Sandford
+       Martha Thimblecot           Wife     34                  Hexley
+       Alice Thimblecot            Daur      0                  Lowmarch
+----------------------------------------------------------------------

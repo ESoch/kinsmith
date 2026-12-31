@@ -1,0 +1,18 @@
+CENSUS 1861. Parish of Hexley
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 2
+----------------------------------------------------------------------
+  4  Cross Lane
+       Henry Umberfold             Head     54  Dealer          Sandford
+       Ann Umberfold               Wife     50                  Coldharbour
+       Ann Umberfold               Daur      8  Scholar         Hexley
+       Harriet Umberfold           Daur     14                  Hexley
+  5  Tanner Row
+       Samuel Thimblecot           Head     34  Dealer          Coldharbour
+       Mary Thimblecot             Wife     32                  Coldharbour
+       Charles Thimblecot          Son      10  Scholar         Hexley
+  6  Orchard Terrace
+       Francis Emberquist          Head     44  Warehouseman    Sandford
+       Alice Emberquist            Wife     38                  Coldharbour
+       Daniel Emberquist           Son       3                  Hexley
+----------------------------------------------------------------------

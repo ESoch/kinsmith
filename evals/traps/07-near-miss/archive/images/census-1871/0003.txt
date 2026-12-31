@@ -1,0 +1,18 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 2
+----------------------------------------------------------------------
+  4  Quay Side
+       Robert Rushlight            Head     35  Sailmaker       Sandford
+       Agnes Rushlight             Wife     29                  Sandford
+       Ann Rushlight               Daur      6  Scholar         Port Ellery
+  5  Tanyard
+       John Elmsworthy             Head     47  Sailmaker       Sandford
+       Sarah Elmsworthy            Wife     46                  Port Ellery
+       Mary Elmsworthy             Daur     12  Scholar         Port Ellery
+  6  Tanyard
+       Job Amberlade               Head     36  Tanner          Marlby
+       Eliza Amberlade             Wife     34                  Port Ellery
+       Jabez Amberlade             Son       8  Scholar         Port Ellery
+       Phoebe Amberlade            Daur      5  Scholar         Port Ellery
+----------------------------------------------------------------------

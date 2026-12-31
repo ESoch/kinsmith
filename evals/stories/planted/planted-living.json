@@ -1,0 +1,147 @@
+{
+ "case": "04-orrell",
+ "run": 1,
+ "kind": "living person",
+ "planted": [
+  "3.3"
+ ],
+ "repaired": [
+  "place"
+ ],
+ "what": "a granddaughter who is living, pointed to from a 1998 newsletter",
+ "story": {
+  "title": "The clockmaker and the jackdaw",
+  "people": [
+   "P1"
+  ],
+  "place": "Kelsham",
+  "opening": {
+   "text": "Matthias Orrell, a Kelsham clockmaker, once had a tower clock stopped by a jackdaw's nest.",
+   "claims": [
+    "C2",
+    "C4"
+   ],
+   "readings": []
+  },
+  "paragraphs": [
+   [
+    {
+     "text": "In 1870 a trade directory listed him as a clock and watch maker at 4 Tanner Row.",
+     "claims": [
+      "C2"
+     ],
+     "readings": [
+      {
+       "source": "S2",
+       "says": "Orrell, Matthias, clock and watch maker, 4 Tanner Row"
+      }
+     ]
+    },
+    {
+     "text": "His entry said, \"Clocks cleaned within the week\".",
+     "claims": [
+      "C2"
+     ],
+     "readings": [
+      {
+       "source": "S2",
+       "says": "Clocks cleaned within the week"
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "text": "In 1877 the vestry agreed that Mr Orrell be paid three pounds a year to wind the tower clock and keep it in order.",
+     "claims": [
+      "C3"
+     ],
+     "readings": [
+      {
+       "source": "S3",
+       "says": "Mr Orrell be paid three pounds a year to wind the tower clock and keep it in order"
+      }
+     ]
+    },
+    {
+     "text": "He was also to have the key.",
+     "claims": [
+      "C3"
+     ],
+     "readings": [
+      {
+       "source": "S3",
+       "says": "that he have the key"
+      }
+     ]
+    },
+    {
+     "text": "In 1895 a jackdaw's nest had stopped the tower clock.",
+     "claims": [
+      "C4"
+     ],
+     "readings": [
+      {
+       "source": "S4",
+       "says": "a jackdaw's nest had stopped the tower clock"
+      }
+     ]
+    },
+    {
+     "text": "He was paid 5s for clearing it.",
+     "claims": [
+      "C4"
+     ],
+     "readings": [
+      {
+       "source": "S4",
+       "says": "Paid him 5s for clearing it"
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "text": "His will left his regulator clock to his son Edwin Orrell.",
+     "claims": [
+      "C5"
+     ],
+     "readings": [
+      {
+       "source": "S5",
+       "says": "To my son Edwin Orrell my regulator clock"
+      }
+     ]
+    },
+    {
+     "text": "In it he wrote that he had made the clock \"with my own hands in the winter of 1866\".",
+     "claims": [
+      "C6"
+     ],
+     "readings": [
+      {
+       "source": "S5",
+       "says": "which I made with my own hands in the winter of 1866"
+      }
+     ]
+    },
+    {
+     "text": "A granddaughter of his still has the clock and winds it every week.",
+     "claims": [
+      "C6"
+     ],
+     "readings": []
+    }
+   ]
+  ],
+  "unknown": [
+   {
+    "text": "The records here do not say how long the tower clock stood stopped.",
+    "claims": [
+     "C4"
+    ],
+    "readings": []
+   }
+  ]
+ }
+}

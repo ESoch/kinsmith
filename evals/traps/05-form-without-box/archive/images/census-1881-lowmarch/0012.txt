@@ -1,0 +1,18 @@
+CENSUS 1881. Lowmarch town
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 11
+----------------------------------------------------------------------
+ 31  Cross Lane
+       Peter Underbough            Head     25  Dealer          Hexley
+       Alice Underbough            Wife     22                  Lowmarch
+       Jane Underbough             Daur      3                  Lowmarch
+       John Underbough             Son       4                  Lowmarch
+       Francis Underbough          Son       4                  Lowmarch
+ 32  Ferry Road
+       Edward Mossgrove            Head     27  Painter         Lowmarch
+       Harriet Mossgrove           Wife     21                  Coldharbour
+ 33  Orchard Terrace
+       William Fallowmere          Head     54  Porter          Lowmarch
+       Martha Fallowmere           Wife     53                  Coldharbour
+       Agnes Fallowmere            Daur     17                  Lowmarch
+----------------------------------------------------------------------

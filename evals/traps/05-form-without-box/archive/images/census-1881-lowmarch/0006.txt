@@ -1,0 +1,17 @@
+CENSUS 1881. Lowmarch town
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 5
+----------------------------------------------------------------------
+ 13  Pound Street
+       Henry Sallowby              Head     47  Painter         Sandford
+       Agnes Sallowby              Wife     42                  Lowmarch
+       Ellen Sallowby              Daur     11  Scholar         Lowmarch
+ 14  Cross Lane
+       Edward Lanternby            Head     41  Warehouseman    Lowmarch
+       Mary Lanternby              Wife     38                  Coldharbour
+       James Lanternby             Son       1                  Lowmarch
+ 15  Tanner Row
+       Joseph Tumblewick           Head     27  Platelayer      Lowmarch
+       Jane Tumblewick             Wife     26                  Lowmarch
+       Alice Tumblewick            Daur      3                  Lowmarch
+----------------------------------------------------------------------

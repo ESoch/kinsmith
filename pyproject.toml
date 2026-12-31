@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kinsmith"
+description = "A private family history case for AI agents, where every link shows its proof."
+readme = "README.md"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE", "ADDITIONAL-PERMISSION.md", "LICENSE-Commissioner.txt"]
+requires-python = ">=3.9"
+dependencies = []
+dynamic = ["version"]
+
+[project.scripts]
+kinsmith = "kinsmith.cli:main"
+
+[tool.hatch.version]
+path = "kinsmith/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["kinsmith"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["SIM905"] # a list of words reads best as one string

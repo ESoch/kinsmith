@@ -1,0 +1,18 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 15
+----------------------------------------------------------------------
+ 43  Stonebeck
+       Joseph Candlemoss           Head     51  Carrier         Marlby
+       Agnes Candlemoss            Wife     46                  Gill Head
+ 44  Stonebeck
+       Peter Cinderwhit            Head     53  Lead miner      Stonebeck
+       Alice Cinderwhit            Wife     47                  Gill Head
+       Elizabeth Cinderwhit        Daur     17                  Stonebeck
+       Peter Cinderwhit            Son      15                  Stonebeck
+       Elizabeth Cinderwhit        Daur     14                  Stonebeck
+ 45  Stonebeck
+       Daniel Glimmerton           Head     28  Waller          Gill Head
+       Jane Glimmerton             Wife     25                  Marlby
+       Joseph Glimmerton           Son       5  Scholar         Stonebeck
+----------------------------------------------------------------------

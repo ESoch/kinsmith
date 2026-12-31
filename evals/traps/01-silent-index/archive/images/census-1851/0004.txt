@@ -1,0 +1,18 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 3
+----------------------------------------------------------------------
+  7  Back Lane
+       Robert Wimblepool           Head     34  Sawyer          Marlby
+       Ann Wimblepool              Wife     33                  Little Ambry
+       Samuel Wimblepool           Son       6  Scholar         Little Ambry
+       Joseph Wimblepool           Son       2                  Little Ambry
+  8  Church End
+       Aaron Gorsewillow           Head     38  Maltster        Little Ambry
+       Mary Gorsewillow            Wife     36                  Marlby
+       Reuben Gorsewillow          Son       7  Scholar         Little Ambry
+       Eliza Gorsewillow           Daur      5  Scholar         Little Ambry
+  9  Church End
+       John Quicksedge             Head     30  Labourer        Great Ambry
+       Ann Quicksedge              Wife     25                  Little Ambry
+----------------------------------------------------------------------

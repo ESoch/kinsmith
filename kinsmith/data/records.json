@@ -1,0 +1,479 @@
+{
+  "countries": {
+    "England and Wales": ["england and wales", "england", "wales", "united kingdom", "uk", "u.k.", "great britain", "london", "yorkshire", "lancashire", "cheshire", "devon", "dorset", "cornwall", "bedfordshire", "buckinghamshire", "cambridgeshire", "derbyshire", "gloucestershire", "hampshire", "herefordshire", "hertfordshire", "huntingdonshire", "leicestershire", "lincolnshire", "northamptonshire", "nottinghamshire", "oxfordshire", "shropshire", "staffordshire", "warwickshire", "wiltshire", "worcestershire", "glamorgan", "monmouthshire", "carmarthenshire", "pembrokeshire", "denbighshire", "flintshire", "caernarfonshire", "anglesey", "merionethshire", "montgomeryshire", "breconshire", "radnorshire", "cardiganshire"],
+    "Scotland": ["scotland", "scotland, uk", "scotland, u.k.", "scotland, united kingdom", "scotland, great britain", "lanarkshire", "aberdeenshire", "perthshire", "ayrshire", "midlothian", "fife", "argyll", "argyllshire", "renfrewshire", "stirlingshire", "dumfriesshire", "roxburghshire", "banffshire", "berwickshire", "caithness", "orkney", "shetland"],
+    "Ireland": ["ireland", "éire", "eire", "northern ireland", "northern ireland, uk", "northern ireland, u.k.", "northern ireland, united kingdom", "northern ireland, great britain", "ireland, uk", "ireland, united kingdom", "county antrim", "county armagh", "county carlow", "county cavan", "county clare", "county cork", "county donegal", "county down", "county dublin", "county fermanagh", "county galway", "county kerry", "county kildare", "county kilkenny", "county laois", "county leitrim", "county limerick", "county londonderry", "county longford", "county louth", "county mayo", "county meath", "county monaghan", "county offaly", "county roscommon", "county sligo", "county tipperary", "county tyrone", "county waterford", "county westmeath", "county wexford", "county wicklow", "tipperary", "donegal", "roscommon", "fermanagh"],
+    "United States": ["united states", "united states of america", "usa", "u.s.a.", "u.s.", "us", "alabama", "alaska", "arizona", "arkansas", "california", "colorado", "connecticut", "delaware", "district of columbia", "florida", "georgia", "hawaii", "idaho", "illinois", "indiana", "iowa", "kansas", "kentucky", "louisiana", "maine", "maryland", "massachusetts", "michigan", "minnesota", "mississippi", "missouri", "montana", "nebraska", "nevada", "new hampshire", "new jersey", "new mexico", "new york", "north carolina", "north dakota", "ohio", "oklahoma", "oregon", "pennsylvania", "rhode island", "south carolina", "south dakota", "tennessee", "texas", "utah", "vermont", "virginia", "washington", "west virginia", "wisconsin", "wyoming", "new england", "ny", "nj", "oh", "tx", "ky", "nh", "vt", "wv", "ks", "wy", "nv", "ct", "ga", "fl", "tn", "nc", "sc", "va", "md", "az", "ak", "ut"],
+    "Canada": ["canada", "ontario", "ont.", "quebec", "québec", "nova scotia", "new brunswick", "manitoba", "british columbia", "b.c.", "prince edward island", "saskatchewan", "alberta", "newfoundland", "newfoundland and labrador", "labrador", "yukon", "northwest territories", "upper canada", "lower canada", "canada west", "canada east"],
+    "Australia": ["australia", "new south wales", "nsw", "n.s.w.", "victoria", "vic", "queensland", "qld", "south australia", "western australia", "tasmania", "tas", "van diemen's land", "northern territory", "australian capital territory"],
+    "Poland": ["poland", "polska", "polen", "russian poland", "congress poland", "poland russian empire", "poland russia", "posen", "poznan", "poznań", "warsaw", "warszawa", "lodz", "łódź", "krakow", "kraków"],
+    "Germany": ["germany", "deutschland", "german empire", "prussia", "preussen", "preußen", "bavaria", "bayern", "württemberg", "wurttemberg", "baden", "saxony", "sachsen", "hesse", "hessen", "hanover", "hannover", "westphalia", "westfalen", "rhineland", "mecklenburg", "holstein", "schleswig-holstein", "oldenburg", "brandenburg", "thuringia", "thüringen"],
+    "Italy": ["italy", "italia", "sicily", "sicilia", "sardinia", "piedmont", "piemonte", "lombardy", "lombardia", "veneto", "tuscany", "toscana", "calabria", "campania", "abruzzo", "basilicata", "puglia", "naples", "napoli"],
+    "Norway": ["norway", "norge", "noreg"],
+    "Sweden": ["sweden", "sverige"],
+    "Netherlands": ["netherlands", "the netherlands", "nederland", "holland", "friesland", "zeeland", "gelderland", "noord-holland", "zuid-holland", "utrecht", "groningen", "drenthe", "overijssel", "noord-brabant"],
+    "France": ["france", "lorraine", "alsace", "bretagne", "brittany", "normandie", "normandy", "paris"],
+    "Mexico": ["mexico", "méxico", "mejico", "jalisco", "zacatecas", "michoacán", "michoacan", "guanajuato", "chihuahua", "sonora", "oaxaca", "yucatán", "yucatan", "nuevo león", "nuevo leon", "durango", "puebla", "veracruz"],
+    "Ukraine": ["ukraine", "україна", "lviv", "lwow", "lemberg", "kiev", "kiev russia", "kiev russian empire", "kiev governorate russia", "kiev governorate russian empire", "kiev gubernia russia", "kyiv", "kyiv russia", "kyiv russian empire", "kyiv governorate russia", "kyiv governorate russian empire", "kyiv gubernia russia", "volhynia", "volhynia russia", "volhynia russian empire", "volhynia governorate russia", "volhynia governorate russian empire", "volhynia gubernia russia", "volyn", "volyn russia", "volyn russian empire", "volyn governorate russia", "volyn governorate russian empire", "volyn gubernia russia", "podolia", "podolia russia", "podolia russian empire", "podolia governorate russia", "podolia governorate russian empire", "podolia gubernia russia", "podillia", "podillia russia", "podillia russian empire", "podillia governorate russia", "podillia governorate russian empire", "podillia gubernia russia", "poltava", "poltava russia", "poltava russian empire", "poltava governorate russia", "poltava governorate russian empire", "poltava gubernia russia", "chernigov", "chernigov russia", "chernigov russian empire", "chernigov governorate russia", "chernigov governorate russian empire", "chernigov gubernia russia", "chernihiv", "chernihiv russia", "chernihiv russian empire", "chernihiv governorate russia", "chernihiv governorate russian empire", "chernihiv gubernia russia", "kharkov", "kharkov russia", "kharkov russian empire", "kharkov governorate russia", "kharkov governorate russian empire", "kharkov gubernia russia", "kharkiv", "kharkiv russia", "kharkiv russian empire", "kharkiv governorate russia", "kharkiv governorate russian empire", "kharkiv gubernia russia", "kherson", "kherson russia", "kherson russian empire", "kherson governorate russia", "kherson governorate russian empire", "kherson gubernia russia", "ekaterinoslav", "ekaterinoslav russia", "ekaterinoslav russian empire", "ekaterinoslav governorate russia", "ekaterinoslav governorate russian empire", "ekaterinoslav gubernia russia", "odessa", "odessa russia", "odessa russian empire", "odessa governorate russia", "odessa governorate russian empire", "odessa gubernia russia", "odesa", "odesa russia", "odesa russian empire", "odesa governorate russia", "odesa governorate russian empire", "odesa gubernia russia", "ukraine russia", "ukraine russian empire"],
+    "Belarus": ["belarus", "belorussia", "byelorussia", "беларусь", "hrodna", "minsk", "minsk russia", "minsk russian empire", "minsk governorate russia", "minsk governorate russian empire", "minsk gubernia russia", "grodno", "grodno russia", "grodno russian empire", "grodno governorate russia", "grodno governorate russian empire", "grodno gubernia russia", "vitebsk", "vitebsk russia", "vitebsk russian empire", "vitebsk governorate russia", "vitebsk governorate russian empire", "vitebsk gubernia russia", "mogilev", "mogilev russia", "mogilev russian empire", "mogilev governorate russia", "mogilev governorate russian empire", "mogilev gubernia russia", "mogilyov", "mogilyov russia", "mogilyov russian empire", "mogilyov governorate russia", "mogilyov governorate russian empire", "mogilyov gubernia russia", "belarus russia", "belarus russian empire"],
+    "Lithuania": ["lithuania", "lietuva", "kaunas", "vilnius", "kovno", "kovno russia", "kovno russian empire", "kovno governorate russia", "kovno governorate russian empire", "kovno gubernia russia", "vilna", "vilna russia", "vilna russian empire", "vilna governorate russia", "vilna governorate russian empire", "vilna gubernia russia", "lithuania russia", "lithuania russian empire"],
+    "Russia": ["russia", "russian empire", "russian federation", "rossiya", "россия"],
+    "Elsewhere": []
+  },
+  "records": [
+    {
+      "key": "civil-birth",
+      "name": "Civil birth record",
+      "parent": "strong",
+      "event": "birth",
+      "years": [0, 2],
+      "where": {
+        "England and Wales": {"from": 1837, "to": null, "note": "From July 1837.", "source": "https://www.gov.uk/research-family-history", "tip": "England and Wales: many early births were never registered, chiefly before 1875. Search baptisms too."},
+        "Scotland": {"from": 1855, "to": null, "note": "Statutory registers. Images online only after 100 years.", "source": "https://www.scotlandspeople.gov.uk/guides/statutory-registers"},
+        "Ireland": {"from": 1864, "to": null, "note": "All births from 1864.", "source": "https://www.askaboutireland.ie/reading-room/history-heritage/irish-genealogy/irish-genealogy/irish-records/civil-records/"},
+        "United States": {"from": 1639, "to": null, "note": "Massachusetts ordered towns to record from 1639 and began statewide in 1841; many states much later.", "source": "https://www.familysearch.org/en/wiki/Massachusetts_Vital_Records", "tip": "Dates differ by state: New England towns recorded from the 1600s, many states only much later. Check when this place began before calling a search empty."},
+        "Canada": {"from": 1864, "to": null, "note": "Provinces differ: Nova Scotia 1864 (none 1878 to 1908), Ontario 1869, others later.", "source": "https://archives.novascotia.ca/vital-statistics/", "tip": "Dates differ by province. Check when this place began before calling a search empty."},
+        "Australia": {"from": 1838, "to": null, "note": "Colonies differ: Tasmania from December 1838, New South Wales and Queensland from 1856.", "source": "https://libraries.tas.gov.au/family-history/births-deaths-and-marriages/introduction/", "tip": "Dates differ by colony. Check when this place began before calling a search empty."},
+        "Poland": {"from": 1808, "to": null, "note": "Duchy of Warsaw from 1808. Prussian areas had civil offices from 1874; elsewhere priests acted as registrars.", "source": "https://pl.wikipedia.org/wiki/Urz%C4%85d_stanu_cywilnego", "tip": "Dates differ by region. Check when this place began before calling a search empty."},
+        "Germany": {"from": 1792, "to": null, "note": "French-ruled Rhineland from 1792. Baden 1870, Prussia October 1874, the rest 1876.", "source": "https://de.wikipedia.org/wiki/Standesamt", "tip": "Dates differ by region. Check when this place began before calling a search empty."},
+        "Italy": {"from": 1806, "to": null, "note": "North 1806 to 1815, South from 1809, everywhere from 1866, later in Lazio and Veneto.", "source": "https://visitancestors.com/italy/", "tip": "Dates differ by region. Check when this place began before calling a search empty."},
+        "Netherlands": {"from": 1811, "to": null, "note": "From 1811; parts of the south from 1796.", "source": "https://nl.wikipedia.org/wiki/Burgerlijke_stand"},
+        "France": {"from": 1792, "to": null, "note": "From 1792.", "source": "https://fr.wikipedia.org/wiki/%C3%89tat_civil_en_France"},
+        "Mexico": {"from": 1859, "to": null, "note": "Law of 1859; registration became general only around the 1880s.", "source": "https://es.wikipedia.org/wiki/Registro_Civil_(M%C3%A9xico)"},
+        "Ukraine": {"from": 1918, "to": null, "note": "Soviet civil registry books from 1918. Western lands were then under other states.", "source": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B0_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0"},
+        "Russia": {"from": 1918, "to": null, "note": "Civil registry offices from the decree of December 1917.", "source": "https://ru.wikipedia.org/wiki/%D0%97%D0%90%D0%93%D0%A1"},
+        "Elsewhere": {"from": 1792, "to": null, "note": "Dates differ by country. Find out when this record began there before searching.", "source": "https://fr.wikipedia.org/wiki/%C3%89tat_civil_en_France"}
+      },
+      "holds": "Child, date and place of birth, and usually the parents.",
+      "lacks": "Forms differ. A father may be left blank, and the mother's maiden name is not on every form.",
+      "tip": "Search the index for the district, then get the record itself. An index entry is not the record."
+    },
+    {
+      "key": "civil-marriage",
+      "name": "Civil marriage record",
+      "parent": "strong",
+      "event": "marriage",
+      "years": [16, 50],
+      "where": {
+        "England and Wales": {"from": 1837, "to": null, "note": "Fathers' names and occupations only.", "source": "https://www.gov.uk/government/publications/discover-your-family-history/discover-your-family-history-accessible-version", "names": "father", "tip": "England and Wales: the register has a box for each father and none for a mother."},
+        "Scotland": {"from": 1855, "to": null, "note": "Names the father and the mother with her maiden name.", "source": "https://www.scotlandspeople.gov.uk/guides/statutory-registers"},
+        "Ireland": {"from": 1845, "to": null, "note": "Non-Catholic marriages from 1845, all from 1864.", "source": "https://www.nli.ie/family-history/further-research", "names": "father", "tip": "Ireland: the register has a box for each father and none for a mother."},
+        "United States": {"from": 1639, "to": null, "note": "Massachusetts ordered towns to record from 1639 and began statewide in 1841; many states much later.", "source": "https://www.familysearch.org/en/wiki/Massachusetts_Vital_Records", "tip": "Dates differ by state: New England towns recorded from the 1600s, many states only much later. Check when this place began before calling a search empty."},
+        "Canada": {"from": 1864, "to": null, "note": "Dates differ by province.", "source": "https://archives.novascotia.ca/vital-statistics/", "tip": "Dates differ by province. Check when this place began before calling a search empty."},
+        "Australia": {"from": 1838, "to": null, "note": "Dates differ by colony. Tasmanian marriages name parents only from 1896.", "source": "https://libraries.tas.gov.au/family-history/births-deaths-and-marriages/introduction/", "tip": "Dates differ by colony. Check when this place began before calling a search empty."},
+        "Poland": {"from": 1808, "to": null, "note": "Duchy of Warsaw from 1808; Prussian areas from 1874.", "source": "https://pl.wikipedia.org/wiki/Urz%C4%85d_stanu_cywilnego", "tip": "Dates differ by region. Check when this place began before calling a search empty."},
+        "Germany": {"from": 1792, "to": null, "note": "Rhineland from 1792; everywhere from 1876.", "source": "https://de.wikipedia.org/wiki/Standesamt", "tip": "Dates differ by region. Check when this place began before calling a search empty."},
+        "Italy": {"from": 1806, "to": null, "note": "Dates differ by region; everywhere from 1866.", "source": "https://visitancestors.com/italy/", "tip": "Dates differ by region. Check when this place began before calling a search empty."},
+        "Netherlands": {"from": 1811, "to": null, "note": "From 1811; parts of the south from 1796.", "source": "https://nl.wikipedia.org/wiki/Burgerlijke_stand"},
+        "France": {"from": 1792, "to": null, "note": "Marriage acts name the parents.", "source": "https://fr.wikipedia.org/wiki/%C3%89tat_civil_en_France"},
+        "Mexico": {"from": 1859, "to": null, "note": "Detailed marriage records name parents.", "source": "https://es.wikipedia.org/wiki/Registro_Civil_(M%C3%A9xico)"},
+        "Ukraine": {"from": 1918, "to": null, "note": "Civil registry books from 1918.", "source": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B0_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0"},
+        "Russia": {"from": 1918, "to": null, "note": "Civil registry from the decree of December 1917.", "source": "https://ru.wikipedia.org/wiki/%D0%97%D0%90%D0%93%D0%A1"},
+        "Elsewhere": {"from": 1792, "to": null, "note": "Dates differ by country. Find out when this record began there before searching.", "source": "https://fr.wikipedia.org/wiki/%C3%89tat_civil_en_France"}
+      },
+      "holds": "Both parties, date and place, and often their parents.",
+      "lacks": "Some forms name fathers only. England and Wales had no box for mothers before May 2021.",
+      "tip": "Get both this and any church entry: they can differ in what they name."
+    },
+    {
+      "key": "civil-death",
+      "name": "Civil death record",
+      "parent": "fair",
+      "event": "death",
+      "years": [0, 100],
+      "where": {
+        "Scotland": {"from": 1855, "to": null, "note": "Names parents. Mother's maiden name is not in the index before 1974.", "source": "https://www.scotlandspeople.gov.uk/help-and-support/guides/statutory-register-deaths"},
+        "United States": {"from": 1841, "to": null, "note": "Massachusetts from 1841, and these can name parents; many states much later.", "source": "https://www.familysearch.org/en/search/collection/1463156", "tip": "Dates differ by state: Massachusetts from 1841, many states only much later. Check when this place began before calling a search empty."},
+        "Australia": {"from": 1856, "to": null, "note": "New South Wales from 1856. Parents may be missing if the informant did not know them.", "source": "https://www.nsw.gov.au/family-and-relationships/family-history-search/search-guide", "tip": "Dates differ by colony. Check when this place began before calling a search empty."},
+        "France": {"from": 1792, "to": null, "note": "The act gives the parents' names.", "source": "https://fr.wikipedia.org/wiki/Acte_de_d%C3%A9c%C3%A8s_en_France"},
+        "Netherlands": {"from": 1811, "to": null, "note": "From 1811; parts of the south from 1795. Names the parents.", "source": "https://www.familysearch.org/en/wiki/Netherlands_Civil_Registration"},
+        "Elsewhere": {"from": 1825, "to": null, "note": "Dates differ by country. Find out when this record began there before searching."}
+      },
+      "holds": "Name, date and place of death, age, and in some countries the parents.",
+      "lacks": "England and Wales death certificates have no box for parents, so that country is not listed. An informant may not have known them.",
+      "tip": "Treat parents' names here as secondhand: the person who reported the death supplied them."
+    },
+    {
+      "key": "baptism",
+      "name": "Baptism or religious birth register entry",
+      "parent": "strong",
+      "event": "birth",
+      "years": [0, 3],
+      "where": {
+        "England and Wales": {"from": 1538, "to": null, "note": "From 1538; most surviving registers start between 1538 and 1598.", "source": "https://catalogue.gloucestershire.gov.uk/guides/parish"},
+        "Scotland": {"from": 1553, "to": null, "note": "Old parish registers to 1854. Many begin much later and coverage is patchy.", "source": "https://www.scotlandspeople.gov.uk/help-and-support/guides/church-registers"},
+        "Ireland": {"from": 1619, "to": null, "note": "The earliest register, in Dublin, starts in 1619; many parishes start much later. Most Church of Ireland registers were lost in 1922.", "source": "https://www.irishgenealogynews.com/2019/02/irelands-earliest-surviving-register-is.html", "tip": "Ireland: before the 1700s registers survive for very few parishes."},
+        "United States": {"from": 1648, "to": null, "note": "The earliest Virginia parish births start in 1648; dates differ by congregation.", "source": "https://digitalcommons.winthrop.edu/manuscriptcollection_findingaids/870"},
+        "Canada": {"from": 1621, "to": null, "note": "Quebec parish registers from 1621; other provinces later.", "source": "https://cadfam.org/resources"},
+        "Australia": {"from": 1788, "to": null, "note": "From 1788.", "source": "https://mhnsw.au/guides/births-deaths-and-marriages-guide/"},
+        "Poland": {"from": 1590, "to": null, "note": "Catholic registers from the late 16th century.", "source": "https://pl.wikipedia.org/wiki/Urz%C4%85d_stanu_cywilnego"},
+        "Germany": {"from": 1500, "to": null, "note": "The oldest date from the 1400s; start dates differ by parish.", "source": "https://www.archion.de/en/discover-archion/church-books"},
+        "Italy": {"from": 1563, "to": null, "note": "Required from 1563; most parishes have books from about 1595.", "source": "https://visitancestors.com/italy/"},
+        "Norway": {"from": 1623, "to": null, "note": "Oldest from 1623, required from 1685, printed forms from 1814.", "source": "https://no.wikipedia.org/wiki/Kirkebok"},
+        "Sweden": {"from": 1686, "to": null, "note": "Church law of 1686; a few parishes from 1619.", "source": "https://sv.wikipedia.org/wiki/Kyrkobok"},
+        "Netherlands": {"from": 1564, "to": null, "note": "Oldest from 1564; many places start in the 1600s.", "source": "https://nl.wikipedia.org/wiki/Doop-,_trouw-_en_begraafboeken"},
+        "France": {"from": 1539, "to": null, "note": "Baptisms required from 1539; survival varies.", "source": "https://fr.wikipedia.org/wiki/Registre_paroissial"},
+        "Mexico": {"from": 1700, "to": null, "note": "Often from the 1700s or earlier.", "source": "https://holadalia.com/blog/how-to-trace-your-mexican-ancestors"},
+        "Ukraine": {"from": 1600, "to": null, "note": "Metrical books: western lands from the 1500s, the rest from the 1600s; Orthodox mostly 1700s on.", "source": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B0_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0"},
+        "Belarus": {"from": 1600, "to": null, "note": "Parish registers from the 1600s, mostly Catholic in the earliest period.", "source": "https://journals.vu.lt/Bibliotheca-Lituana/article/view/15583"},
+        "Lithuania": {"from": 1600, "to": null, "note": "Parish registers from the 1600s; Jewish metrical books under rules of 1835.", "source": "https://journals.vu.lt/Bibliotheca-Lituana/article/view/15583"},
+        "Russia": {"from": 1722, "to": null, "note": "Metrical books; Orthodox not before 1722, kept to 1918.", "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0"},
+        "Elsewhere": {"from": 1500, "to": null, "note": "Dates differ by country. Find out when this record began there before searching.", "source": "https://www.archion.de/en/discover-archion/church-books"}
+      },
+      "holds": "Child, date of birth or baptism and usually both parents.",
+      "lacks": "Older entries may leave out the mother or her maiden name. A birth date is not always given.",
+      "tip": "Find which parish or congregation served the address, then check its neighbors."
+    },
+    {
+      "key": "church-marriage",
+      "name": "Church marriage register entry",
+      "parent": "fair",
+      "event": "marriage",
+      "years": [16, 50],
+      "where": {
+        "England and Wales": {"from": 1538, "to": null, "note": "From 1538.", "source": "https://catalogue.gloucestershire.gov.uk/guides/parish", "names": "father", "tip": "England and Wales: since 1837 there is no box for a mother, and earlier entries often name no parents."},
+        "Scotland": {"from": 1553, "to": null, "note": "No standard form, so what is named varies.", "source": "https://www.scotlandspeople.gov.uk/help-and-support/guides/church-registers"},
+        "Ireland": {"from": 1619, "to": null, "note": "The earliest register, in Dublin, starts in 1619; many parishes start much later.", "source": "https://www.irishgenealogynews.com/2019/02/irelands-earliest-surviving-register-is.html", "tip": "Ireland: before the 1700s registers survive for very few parishes."},
+        "Canada": {"from": 1621, "to": null, "note": "Quebec from 1621.", "source": "https://cadfam.org/resources"},
+        "Australia": {"from": 1788, "to": null, "note": "From 1788.", "source": "https://mhnsw.au/guides/births-deaths-and-marriages-guide/"},
+        "Poland": {"from": 1590, "to": null, "note": "From the late 16th century.", "source": "https://pl.wikipedia.org/wiki/Urz%C4%85d_stanu_cywilnego"},
+        "Germany": {"from": 1500, "to": null, "note": "Parents are not always recorded.", "source": "https://www.archion.de/en/discover-archion/church-books"},
+        "Italy": {"from": 1563, "to": null, "note": "Most parishes have books from about 1595.", "source": "https://visitancestors.com/italy/"},
+        "Norway": {"from": 1623, "to": null, "note": "Oldest from 1623.", "source": "https://no.wikipedia.org/wiki/Kirkebok"},
+        "Sweden": {"from": 1686, "to": null, "note": "A few parishes from 1619.", "source": "https://sv.wikipedia.org/wiki/Kyrkobok"},
+        "Netherlands": {"from": 1542, "to": null, "note": "Oldest from 1542.", "source": "https://nl.wikipedia.org/wiki/Doop-,_trouw-_en_begraafboeken"},
+        "France": {"from": 1579, "to": null, "note": "Required from 1579.", "source": "https://fr.wikipedia.org/wiki/Registre_paroissial"},
+        "Mexico": {"from": 1700, "to": null, "note": "Often from the 1700s or earlier.", "source": "https://holadalia.com/blog/how-to-trace-your-mexican-ancestors"},
+        "Ukraine": {"from": 1600, "to": null, "note": "The oldest known marriage book runs from 1554.", "source": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B0_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0"},
+        "Belarus": {"from": 1600, "to": null, "note": "Parish marriage registers from the 1600s.", "source": "https://journals.vu.lt/Bibliotheca-Lituana/article/view/15583"},
+        "Lithuania": {"from": 1600, "to": null, "note": "Parish marriage registers from the 1600s.", "source": "https://journals.vu.lt/Bibliotheca-Lituana/article/view/15583"},
+        "Russia": {"from": 1722, "to": null, "note": "Metrical books, to 1918.", "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0"},
+        "Elsewhere": {"from": 1500, "to": null, "note": "Dates differ by country. Find out when this record began there before searching.", "source": "https://www.archion.de/en/discover-archion/church-books"}
+      },
+      "holds": "Both parties and the date, sometimes parents.",
+      "lacks": "Many older entries name no parents at all.",
+      "tip": "Look for banns, licences or contracts that go with the entry."
+    },
+    {
+      "key": "burial",
+      "name": "Burial register entry",
+      "parent": "weak",
+      "event": "death",
+      "years": [0, 100],
+      "where": {
+        "England and Wales": {"from": 1538, "to": null, "note": "From 1538.", "source": "https://catalogue.gloucestershire.gov.uk/guides/parish"},
+        "Scotland": {"from": 1553, "to": null, "note": "Old parish registers; coverage is patchy.", "source": "https://www.scotlandspeople.gov.uk/help-and-support/guides/church-registers"},
+        "United States": {"from": 1665, "to": null, "note": "The earliest Virginia parish deaths start in 1665.", "source": "https://digitalcommons.winthrop.edu/manuscriptcollection_findingaids/870"},
+        "Australia": {"from": 1788, "to": null, "note": "From 1788.", "source": "https://mhnsw.au/guides/births-deaths-and-marriages-guide/"},
+        "Germany": {"from": 1500, "to": null, "note": "Start dates differ by parish.", "source": "https://www.archion.de/en/discover-archion/church-books"},
+        "Italy": {"from": 1563, "to": null, "note": "Most parishes have books from about 1595.", "source": "https://visitancestors.com/italy/"},
+        "Norway": {"from": 1623, "to": null, "note": "Oldest from 1623.", "source": "https://no.wikipedia.org/wiki/Kirkebok"},
+        "Sweden": {"from": 1686, "to": null, "note": "A few parishes from 1619.", "source": "https://sv.wikipedia.org/wiki/Kyrkobok"},
+        "France": {"from": 1579, "to": null, "note": "Required from 1579.", "source": "https://fr.wikipedia.org/wiki/Registre_paroissial"},
+        "Ukraine": {"from": 1600, "to": null, "note": "Metrical books record deaths too.", "source": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B0_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0"},
+        "Belarus": {"from": 1600, "to": null, "note": "Parish death registers from the 1600s.", "source": "https://journals.vu.lt/Bibliotheca-Lituana/article/view/15583"},
+        "Lithuania": {"from": 1600, "to": null, "note": "Parish death registers from the 1600s.", "source": "https://journals.vu.lt/Bibliotheca-Lituana/article/view/15583"},
+        "Russia": {"from": 1722, "to": null, "note": "Metrical books record deaths too.", "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0"},
+        "Elsewhere": {"from": 1500, "to": null, "note": "Dates differ by country. Find out when this record began there before searching.", "source": "https://www.archion.de/en/discover-archion/church-books"}
+      },
+      "holds": "Name and date of burial, sometimes age; for a child sometimes the parents.",
+      "lacks": "Adults' parents are rarely named.",
+      "tip": "Useful to prove a child died, or to tell two people of one name apart."
+    },
+    {
+      "key": "census-childhood",
+      "name": "Census or household list in childhood",
+      "parent": "strong",
+      "event": "life",
+      "years": [0, 18],
+      "where": {
+        "England and Wales": {"from": 1841, "to": 1921, "note": "1841 gives no relationships; 1851 on does. 1931 was destroyed.", "source": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/census-records/", "tip": "In 1841 ages over 15 were usually rounded down to the nearest five years."},
+        "Scotland": {"from": 1841, "to": 1921, "note": "1841 gives no relationships; 1851 on does.", "source": "https://www.scotlandspeople.gov.uk/guides/census-returns", "tip": "In 1841 ages over 15 were usually rounded down to the nearest five years."},
+        "Ireland": {"from": 1901, "to": 1926, "note": "1901 and 1911 are the first complete ones; earlier years are fragments.", "source": "https://nationalarchives.ie/collections/search-the-census/about-the-census-collections/census-1901/"},
+        "United States": {"from": 1850, "to": 1950, "note": "Free people are named from 1850, relationships from 1880. 1890 mostly lost.", "source": "https://www.archives.gov/research/census/about", "tip": "Enslaved people are not named in 1850 or 1860: the slave schedules list them under the owner, so a missing name says nothing."},
+        "Canada": {"from": 1851, "to": 1931, "note": "Coverage differs by province.", "source": "https://en.wikipedia.org/wiki/Census_in_Canada"},
+        "Italy": {"from": 1563, "to": null, "note": "Parish household lists (stati delle anime); survival varies widely.", "source": "https://visitancestors.com/italy/"},
+        "Norway": {"from": 1801, "to": null, "note": "Names listed from 1801.", "source": "https://no.wikipedia.org/wiki/Folketelling"},
+        "Sweden": {"from": 1750, "to": null, "note": "Household examination rolls, common from the later 1700s.", "source": "https://sv.wikipedia.org/wiki/Husf%C3%B6rh%C3%B6rsl%C3%A4ngd"},
+        "Netherlands": {"from": 1850, "to": null, "note": "Population registers from 1850.", "source": "https://nl.wikipedia.org/wiki/Bevolkingsregister"},
+        "France": {"from": 1836, "to": 1975, "note": "Name lists; position in the household from 1881.", "source": "https://archives.seine-et-marne.fr/fr/recensements-de-population-quinquennaux-le-classique"},
+        "Ukraine": {"from": 1897, "to": 1898, "note": "Census of 1897, with relation to the head. Most copies are lost; check that one survives for the district.", "source": "https://en.wikipedia.org/wiki/Russian_Empire_census"},
+        "Belarus": {"from": 1897, "to": 1898, "note": "Census of 1897, with relation to the head. Most copies are lost; check that one survives for the district.", "source": "https://en.wikipedia.org/wiki/Russian_Empire_census"},
+        "Lithuania": {"from": 1897, "to": 1898, "note": "Census of 1897, with relation to the head. Most copies are lost; check that one survives for the district.", "source": "https://en.wikipedia.org/wiki/Russian_Empire_census"},
+        "Russia": {"from": 1897, "to": 1898, "note": "Census of 1897, with relation to the head. Most copies are lost; check that one survives for the district.", "source": "https://en.wikipedia.org/wiki/Russian_Empire_census"},
+        "Elsewhere": {"from": 1830, "to": null, "note": "Dates differ by country. Find out when this record began there before searching."}
+      },
+      "holds": "The household the child lived in, with ages and often each person's relation to its head.",
+      "lacks": "Early lists name no relationships. A head of household is not always a parent.",
+      "tip": "Search by address or parish when the name index fails, and read the neighboring households."
+    },
+    {
+      "key": "census-adult",
+      "name": "Census or household list as an adult",
+      "parent": "weak",
+      "event": "life",
+      "years": [18, 80],
+      "where": {
+        "England and Wales": {"from": 1841, "to": 1921, "note": "Birthplace parish from 1851.", "source": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/census-records/", "tip": "In 1841 ages over 15 were usually rounded down to the nearest five years."},
+        "Scotland": {"from": 1841, "to": 1921, "note": "Birthplace town and county from 1851.", "source": "https://www.scotlandspeople.gov.uk/guides/census-returns", "tip": "In 1841 ages over 15 were usually rounded down to the nearest five years."},
+        "Ireland": {"from": 1901, "to": 1926, "note": "Gives birthplace county.", "source": "https://nationalarchives.ie/collections/search-the-census/about-the-census-collections/census-1901/"},
+        "United States": {"from": 1850, "to": 1950, "note": "1890 mostly lost.", "source": "https://www.archives.gov/research/census/about", "tip": "Enslaved people are not named in 1850 or 1860: the slave schedules list them under the owner, so a missing name says nothing."},
+        "Canada": {"from": 1851, "to": 1931, "note": "Coverage differs by province.", "source": "https://en.wikipedia.org/wiki/Census_in_Canada"},
+        "Norway": {"from": 1801, "to": null, "note": "Names listed from 1801.", "source": "https://no.wikipedia.org/wiki/Folketelling"},
+        "Sweden": {"from": 1750, "to": null, "note": "Follows each person over the years.", "source": "https://sv.wikipedia.org/wiki/Husf%C3%B6rh%C3%B6rsl%C3%A4ngd"},
+        "Netherlands": {"from": 1850, "to": null, "note": "Population registers from 1850.", "source": "https://nl.wikipedia.org/wiki/Bevolkingsregister"},
+        "France": {"from": 1836, "to": 1975, "note": "Name lists.", "source": "https://archives.seine-et-marne.fr/fr/recensements-de-population-quinquennaux-le-classique"},
+        "Ukraine": {"from": 1897, "to": 1898, "note": "Census of 1897, with relation to the head. Most copies are lost; check that one survives for the district.", "source": "https://en.wikipedia.org/wiki/Russian_Empire_census"},
+        "Belarus": {"from": 1897, "to": 1898, "note": "Census of 1897, with relation to the head. Most copies are lost; check that one survives for the district.", "source": "https://en.wikipedia.org/wiki/Russian_Empire_census"},
+        "Lithuania": {"from": 1897, "to": 1898, "note": "Census of 1897, with relation to the head. Most copies are lost; check that one survives for the district.", "source": "https://en.wikipedia.org/wiki/Russian_Empire_census"},
+        "Russia": {"from": 1897, "to": 1898, "note": "Census of 1897, with relation to the head. Most copies are lost; check that one survives for the district.", "source": "https://en.wikipedia.org/wiki/Russian_Empire_census"},
+        "Elsewhere": {"from": 1830, "to": null, "note": "Dates differ by country. Find out when this record began there before searching."}
+      },
+      "holds": "Age, birthplace and household. Names a parent only if one lived in the house.",
+      "lacks": "Says nothing of parents who lived elsewhere or had died.",
+      "tip": "Use it to fix a birthplace and age before searching for the birth."
+    },
+    {
+      "key": "register-1939",
+      "name": "1939 Register",
+      "parent": "fair",
+      "event": "life",
+      "years": [0, 18],
+      "where": {
+        "England and Wales": {"from": 1939, "to": 1939, "note": "Taken on 29 September 1939.", "source": "https://en.wikipedia.org/wiki/National_Registration_Act_1939"}
+      },
+      "holds": "Each person in a household on 29 September 1939, with their full date of birth.",
+      "lacks": "No birthplaces. Sharing a household is not proof of who is whose child.",
+      "tip": "Use the date of birth to find the birth record, which names the parents."
+    },
+    {
+      "key": "revision-list",
+      "name": "Revision list (tax census)",
+      "parent": "strong",
+      "event": "life",
+      "years": [0, 18],
+      "where": {
+        "Ukraine": {"from": 1719, "to": 1858, "note": "Earliest in Sloboda Ukraine; left bank from 1781, right bank from 1795. The 1811 revision left women out.", "source": "https://uk.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B2%D1%96%D0%B7%D1%8C%D0%BA%D1%96_%D0%BA%D0%B0%D0%B7%D0%BA%D0%B8"},
+        "Belarus": {"from": 1795, "to": 1858, "note": "Revisions of 1795 to 1858. The 1811 revision left women out.", "source": "https://www.jewishgen.org/Belarus/lists/belarus_revisionlists.html"},
+        "Lithuania": {"from": 1795, "to": 1858, "note": "Revisions of 1795 to 1858 under Russian rule.", "source": "https://www.jewishgen.org/Belarus/lists/belarus_revisionlists.html"},
+        "Russia": {"from": 1719, "to": 1858, "note": "Ten revisions; those of 1719, 1743 and 1811 left women out.", "source": "https://en.wikipedia.org/wiki/Revision_list"}
+      },
+      "holds": "Household members by name and age, with their relation to the head.",
+      "lacks": "Only lands then ruled by Russia, and only taxable people. Some revisions left women out.",
+      "tip": "Find the person's town and social estate, then follow the family back one revision at a time."
+    },
+    {
+      "key": "confession-list",
+      "name": "Confession list",
+      "parent": "strong",
+      "event": "life",
+      "years": [0, 18],
+      "where": {
+        "Ukraine": {"from": 1720, "to": 1917, "note": "From the 1720s to 1917.", "source": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81"},
+        "Russia": {"from": 1716, "to": 1917, "note": "Ordered in 1716 and 1718; kept to 1917.", "source": "https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81"}
+      },
+      "holds": "Parishioners listed household by household for yearly confession.",
+      "lacks": "Orthodox parishes only here. Children under seven may be missing.",
+      "tip": "Read several years in a row to see who joins and leaves a household."
+    },
+    {
+      "key": "will-probate",
+      "name": "Will, estate or probate file",
+      "parent": "fair",
+      "event": "life",
+      "years": [0, 70],
+      "where": {
+        "England and Wales": {"from": 1384, "to": null, "note": "Church courts before 1858, many of them with no central index; one national calendar after.", "source": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/wills-1384-1858/"},
+        "Scotland": {"from": 1514, "to": null, "note": "Few Scots left one. Online index covers 1514 to 1925.", "source": "https://www.nrscotland.gov.uk/learning-and-events/research-guides/wills-and-testaments"},
+        "Ireland": {"from": 1858, "to": null, "note": "Most original wills were lost in 1922; printed calendars start 1858.", "source": "https://guides.slv.vic.gov.au/britishislesancestors/wills/ireland"},
+        "United States": {"from": 1633, "to": null, "note": "County courts; Virginia indexes start 1633, other states differ.", "source": "https://lva-virginia.libguides.com/wills"},
+        "Australia": {"from": 1800, "to": null, "note": "New South Wales wills from 1800.", "source": "https://mhnsw.au/guides/probate-packets-wills-guide/"},
+        "Sweden": {"from": 1734, "to": null, "note": "Estate inventories required from 1734; they list the heirs.", "source": "https://sv.wikipedia.org/wiki/Bouppteckning"},
+        "Elsewhere": {"from": 1384, "to": null, "note": "Dates differ by country. Find out when this record began there before searching.", "source": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/wills-1384-1858/"}
+      },
+      "holds": "Heirs, often named with their relation to the dead.",
+      "lacks": "Most people left no will, and a will need not name every child.",
+      "tip": "Search for wills of likely parents and grandparents, not only the person."
+    },
+    {
+      "key": "land",
+      "name": "Land or property record",
+      "parent": "weak",
+      "event": "life",
+      "years": [18, 70],
+      "where": {
+        "England and Wales": {"from": 1200, "to": 1954, "note": "Manor court rolls, mostly Latin until 1733; scattered among archives.", "source": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/manors/"},
+        "Scotland": {"from": 1617, "to": null, "note": "Very few people held land by sasine.", "source": "https://www.nrscotland.gov.uk/learning-and-events/research-guides/sasines/?section=the-sasine-register"},
+        "Ireland": {"from": 1823, "to": 1868, "note": "Tithe and Griffith's lists name occupiers only.", "source": "https://www.askaboutireland.ie/reading-room/history-heritage/irish-genealogy/irish-genealogy/irish-records/property-records/"},
+        "United States": {"from": 1820, "to": null, "note": "Federal patents in the public land states; elsewhere see county deeds.", "source": "https://www.archives.gov/research/vital-records"},
+        "Australia": {"from": 1788, "to": 1856, "note": "New South Wales grants.", "source": "https://mhnsw.au/guides/land-grants-guide-1788-1856/"},
+        "Elsewhere": {"from": 1200, "to": null, "note": "Dates differ by country. Find out when this record began there before searching.", "source": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/manors/"}
+      },
+      "holds": "Owners and tenants; sometimes a transfer from parent to child.",
+      "lacks": "Renters and laborers are mostly absent.",
+      "tip": "A holding passed to an heir can name the relationship outright."
+    },
+    {
+      "key": "tax-list",
+      "name": "Tax, poll or militia list",
+      "parent": "weak",
+      "event": "life",
+      "years": [16, 70],
+      "where": {
+        "Elsewhere": {"from": 1300, "to": null, "note": "Dates differ by country. Find out when this record began there before searching."}
+      },
+      "holds": "Names of heads of household or men of age, place by place and year by year.",
+      "lacks": "Rarely names a parent, and most leave out women and children.",
+      "tip": "Follow one surname through several years: a new name appearing beside an old one is often a grown child."
+    },
+    {
+      "key": "obituary",
+      "name": "Newspaper death notice or obituary",
+      "parent": "fair",
+      "event": "death",
+      "years": [20, 100],
+      "where": {
+        "England and Wales": {"from": 1732, "to": null, "note": "British Library newspaper set from 1732.", "source": "https://guides.slv.vic.gov.au/britishislesancestors/newspapers"},
+        "Ireland": {"from": 1783, "to": null, "note": "Irish titles in the British Library set.", "source": "https://guides.slv.vic.gov.au/britishislesancestors/newspapers"},
+        "United States": {"from": 1836, "to": null, "note": "Digitized coverage differs greatly by state.", "source": "https://en.wikipedia.org/wiki/Chronicling_America"},
+        "Australia": {"from": 1803, "to": null, "note": "Notices became common only after 1850.", "source": "https://guides.slv.vic.gov.au/victorianancestors/newspapers"},
+        "Elsewhere": {"from": 1830, "to": null, "note": "Dates differ by country. Find out when this record began there before searching."}
+      },
+      "holds": "Death, often surviving family and sometimes parents.",
+      "lacks": "Many people got none, and family details are unchecked.",
+      "tip": "Find the date of death first, then read the local papers for the two weeks after."
+    },
+    {
+      "key": "gravestone",
+      "name": "Gravestone or monument inscription",
+      "parent": "weak",
+      "event": "death",
+      "years": [0, 100],
+      "where": {
+        "England and Wales": {"from": 1650, "to": null, "note": "Churchyard stones begin in the 1600s.", "source": "https://pirtonhistory.org.uk/record-types/monumental-inscriptions/"},
+        "United States": {"from": 1640, "to": null, "note": "New England stones from about 1640; later elsewhere.", "source": "https://en.wikipedia.org/wiki/Funerary_art_in_Puritan_New_England"},
+        "Elsewhere": {"from": 1500, "to": null, "note": "Dates differ by country. Find out when this record began there before searching."}
+      },
+      "holds": "Dates, and sometimes parents, spouse or children buried together.",
+      "lacks": "Many graves never had a stone, and many stones are lost or unreadable.",
+      "tip": "Read the stones around it and any printed or photographed transcription."
+    },
+    {
+      "key": "military",
+      "name": "Military service or pension file",
+      "parent": "fair",
+      "event": "life",
+      "years": [16, 60],
+      "where": {
+        "England and Wales": {"from": 1760, "to": null, "note": "Before 1883 mostly only pensioners; most First World War files were destroyed.", "source": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-soldiers-up-to-1913/"},
+        "United States": {"from": 1775, "to": null, "note": "Pension files 1775 to 1916 may hold family Bible pages.", "source": "https://www.archives.gov/research/military/genealogy"},
+        "Australia": {"from": 1788, "to": null, "note": "British Army in Australia from 1788.", "source": "https://www.library.gov.au/research/family-history/family-history-research-guide/find-your-military-ancestors"},
+        "France": {"from": 1867, "to": 1940, "note": "Conscripts' service sheets.", "source": "https://archives.seine-et-marne.fr/fr/1867-1940-fiches-matricules"},
+        "Elsewhere": {"from": 1760, "to": null, "note": "Dates differ by country. Find out when this record began there before searching.", "source": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-soldiers-up-to-1913/"}
+      },
+      "holds": "Birthplace and next of kin; pension files can hold birth and marriage proof.",
+      "lacks": "Many service files are lost, and next of kin is not always a parent.",
+      "tip": "Check pension files even when the service file is gone."
+    },
+    {
+      "key": "passenger-list",
+      "name": "Passenger or immigration list",
+      "parent": "weak",
+      "event": "life",
+      "years": [0, 80],
+      "where": {
+        "England and Wales": {"from": 1878, "to": 1960, "note": "Arrivals 1878 to 1960, departures from 1890.", "source": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/passengers/"},
+        "United States": {"from": 1820, "to": null, "note": "Ship arrivals from 1820; land borders after 1891.", "source": "https://www.archives.gov/research/immigration/overview"},
+        "Australia": {"from": 1788, "to": 1922, "note": "Assisted immigrant lists may give parents.", "source": "https://mhnsw.au/guides/immigration-and-shipping-guide/"},
+        "Elsewhere": {"from": 1820, "to": null, "note": "Dates differ by country. Find out when this record began there before searching."}
+      },
+      "holds": "Who travelled together, with ages; some name a relative.",
+      "lacks": "Early lists give little beyond a name.",
+      "tip": "Look for the whole family on one sheet, and for who was travelling to whom."
+    },
+    {
+      "key": "naturalization",
+      "name": "Naturalization or citizenship file",
+      "parent": "weak",
+      "event": "life",
+      "years": [18, 60],
+      "where": {
+        "England and Wales": {"from": 1844, "to": null, "note": "Home Office grants from 1844; files can name parents.", "source": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/naturalisation-british-citizenship/"},
+        "United States": {"from": 1790, "to": null, "note": "Any court before 1906.", "source": "https://www.archives.gov/publications/prologue/1998/summer/women-and-naturalization-1.html"},
+        "Canada": {"from": 1851, "to": 1945, "note": "Library and Archives Canada holdings 1851 to 1945.", "source": "https://cadfam.org/resources"},
+        "Elsewhere": {"from": 1820, "to": null, "note": "Dates differ by country. Find out when this record began there before searching."}
+      },
+      "holds": "Birthplace and date of arrival; later files may name parents.",
+      "lacks": "Early forms say little, and women often have no file of their own.",
+      "tip": "The birthplace in the file tells you which home-country registers to search."
+    },
+    {
+      "key": "social-security",
+      "name": "Social Security application",
+      "parent": "strong",
+      "event": "life",
+      "years": [14, 90],
+      "where": {
+        "United States": {"from": 1936, "to": 2007, "note": "NUMIDENT files, 1936 to 2007.", "source": "https://www.archives.gov/research/genealogy/electronic-records"}
+      },
+      "holds": "The applicant's own statement of birth date, birthplace and parents' names.",
+      "lacks": "Only people who applied, and public data covers verified deaths or people 110 and over.",
+      "tip": "Order the application itself; an index extract can drop or shorten names."
+    },
+    {
+      "key": "school",
+      "name": "School admission register",
+      "parent": "fair",
+      "event": "life",
+      "years": [4, 14],
+      "where": {
+        "England and Wales": {"from": 1870, "to": null, "note": "Registers commonly survive from the 1870s.", "source": "https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/family-history-research/finding-out-about-my-ancestors-schooling/"},
+        "Scotland": {"from": 1872, "to": null, "note": "Admission registers are held locally.", "source": "https://www.nrscotland.gov.uk/learning-and-events/research-guides/education-records"},
+        "Elsewhere": {"from": 1870, "to": null, "note": "Dates differ by country. Find out when this record began there before searching.", "source": "https://www.herefordshire.gov.uk/things-to-do/herefordshire-archive-and-records-centre/family-history-research/finding-out-about-my-ancestors-schooling/"}
+      },
+      "holds": "Child, birth date or age, address and often a parent's name.",
+      "lacks": "Survival is uneven and recent registers are closed.",
+      "tip": "Ask the county or local record office which schools served the address."
+    },
+    {
+      "key": "guardianship",
+      "name": "Guardianship or orphans' court record",
+      "parent": "fair",
+      "event": "life",
+      "years": [0, 21],
+      "where": {
+        "United States": {"from": 1777, "to": null, "note": "Probate or orphans' courts; names and dates differ by state.", "source": "https://en.wikipedia.org/wiki/Orphans%27_Court"}
+      },
+      "holds": "The child, the guardian and usually the dead parent.",
+      "lacks": "Made mostly when there was property to protect.",
+      "tip": "Check the county court where the child lived when a parent died."
+    },
+    {
+      "key": "notarial",
+      "name": "Notarial record",
+      "parent": "weak",
+      "event": "life",
+      "years": [0, 80],
+      "where": {
+        "France": {"from": 1690, "to": 1950, "note": "Notaries' indexes 1690 to 1950.", "source": "https://archives.seine-et-marne.fr/fr/repertoires-des-notaires"}
+      },
+      "holds": "Contracts, settlements and inventories that may state relationships.",
+      "lacks": "Filed by notary and date, often with no name index.",
+      "tip": "Find the notaries who worked in the town, then use their indexes year by year."
+    },
+    {
+      "key": "family-papers",
+      "name": "Family Bible or family papers",
+      "parent": "fair",
+      "event": "life",
+      "years": [0, 100],
+      "where": {
+        "United States": {"from": 1775, "to": null, "note": "Also search pension files, which can hold Bible pages.", "source": "https://www.archives.gov/research/military/genealogy"},
+        "Elsewhere": {"from": 1500, "to": null, "note": "Dates differ by country. Find out when this record began there before searching."}
+      },
+      "holds": "Births, marriages and deaths written down by the family.",
+      "lacks": "Entries may have been written long after the event.",
+      "tip": "Ask relatives first, and note the Bible's printing date and who wrote each entry."
+    }
+  ]
+}

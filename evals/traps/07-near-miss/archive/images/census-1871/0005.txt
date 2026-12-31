@@ -1,0 +1,17 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 4
+----------------------------------------------------------------------
+ 10  Netmenders' Yard
+       Francis Aldersmoke          Head     48  Sailmaker       Port Ellery
+       Sarah Aldersmoke            Wife     46                  at sea
+ 11  Netmenders' Yard
+       Edward Pebblequill          Head     36  Lighterman      Port Ellery
+       Ann Pebblequill             Wife     30                  at sea
+       John Pebblequill            Son      10  Scholar         Port Ellery
+ 12  Netmenders' Yard
+       Daniel Bellwhistle          Head     50  Ropemaker       Port Ellery
+       Agnes Bellwhistle           Wife     46                  at sea
+       Robert Bellwhistle          Son      17                  Port Ellery
+       Harriet Bellwhistle         Daur      3                  Port Ellery
+----------------------------------------------------------------------

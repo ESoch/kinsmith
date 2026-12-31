@@ -1,0 +1,44 @@
+{
+  "sites": [
+    {
+      "host": "archive.org",
+      "name": "Internet Archive",
+      "access": "open",
+      "countries": ["anywhere"],
+      "holds": "Printed registers, directories and local histories",
+      "tip": "Search by place and year",
+      "checked": "2026-12-29",
+      "source": "https://archive.org/"
+    },
+    {
+      "host": "records.example",
+      "name": "Example Records",
+      "access": "account",
+      "countries": ["England", "US"],
+      "holds": "Indexes",
+      "tip": "Sign in first",
+      "checked": "2026-12-29",
+      "source": "https://records.example/terms"
+    },
+    {
+      "host": "open.records.example",
+      "name": "Example Open Shelf",
+      "access": "open",
+      "countries": ["England"],
+      "holds": "Free books",
+      "tip": "No sign-in",
+      "checked": "2026-12-29",
+      "source": "https://open.records.example/terms"
+    },
+    {
+      "host": "noagents.example",
+      "name": "Example Keep Out",
+      "access": "no-agents",
+      "countries": ["Norway"],
+      "holds": "Scans",
+      "tip": "Open it yourself",
+      "checked": "2026-12-29",
+      "source": "https://noagents.example/terms"
+    }
+  ]
+}

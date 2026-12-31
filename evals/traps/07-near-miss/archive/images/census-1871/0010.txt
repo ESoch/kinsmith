@@ -1,0 +1,17 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 9
+----------------------------------------------------------------------
+ 25  Bethel Lane
+       Peter Cinderwhit            Head     46  Tanner          Port Ellery
+       Margaret Cinderwhit         Wife     40                  Sandford
+       George Cinderwhit           Son       3                  Port Ellery
+       Peter Cinderwhit            Son       9  Scholar         Port Ellery
+ 26  3 Bethel Lane
+       Caleb Amberlode             Head     30  Sailmaker       Sandford
+       Susan Amberlode             Wife     29                  Port Ellery
+       Phoebe Amberlode            Daur      4                  Port Ellery
+ 27  Netmenders' Yard
+       Robert Rushlight            Head     42  Ship's carpenterPort Ellery
+       Alice Rushlight             Wife     40                  Marlby
+----------------------------------------------------------------------

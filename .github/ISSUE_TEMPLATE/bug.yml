@@ -1,0 +1,46 @@
+name: Something went wrong
+description: Report a fault without sending anything about your family
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste names, records or screenshots of your family. Repeat the problem in the demo family if you can.
+
+        A security problem does not belong in a public issue. Report it at https://github.com/ESoch/kinsmith/security/advisories/new
+  - type: textarea
+    id: report
+    attributes:
+      label: Output of ./kinsmith report
+      description: Run it in your family's folder. It prints versions and counts. Read it before you paste it.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Which agent and its version
+      placeholder: "such as: Claude Code 2.1.0, or: none, the demo"
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Which model
+      placeholder: "or: none, the demo"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: Use invented names. Leave out your own family.
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: Use invented names. Leave out your own family.
+    validations:
+      required: true

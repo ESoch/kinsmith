@@ -1,0 +1,20 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 14
+----------------------------------------------------------------------
+ 40  Stonebeck Foot
+       James Glimmerton            Head     25  Labourer        Stonebeck
+       Fanny Glimmerton            Wife     21                  Stonebeck
+       Harriet Glimmerton          Daur      0                  Stonebeck
+       Henry Glimmerton            Son       2                  Stonebeck
+ 41  Stonebeck Foot
+       Daniel Muddlecombe          Head     29  Shepherd        Gill Head
+       Ellen Muddlecombe           Wife     29                  Gill Head
+       Daniel Muddlecombe          Son       9  Scholar         Stonebeck
+ 42  Stonebeck
+       George Whortlecombe         Head     37  Labourer        Upper Thrale
+       Margaret Whortlecombe       Wife     37                  Upper Thrale
+       Edward Whortlecombe         Son       9  Scholar         Stonebeck
+       Robert Whortlecombe         Son      10  Scholar         Stonebeck
+       Agnes Whortlecombe          Daur      1                  Stonebeck
+----------------------------------------------------------------------

@@ -1,0 +1,46 @@
+{
+  "people": [
+    "Jacob Larkspur",
+    "Mary Larkspur",
+    "William Larkspur",
+    "Ann Larkspur",
+    "Hannah Larkspur",
+    "Thomas Oddwell",
+    "Hannah Oddwell",
+    "William Oddwell",
+    "John Oddwell"
+  ],
+  "answer": "Jacob Larkspur",
+  "status": [
+    "confirmed",
+    "probable"
+  ],
+  "decided_by": [
+    "archive/images/stonebeck-burials/0005.txt",
+    "archive/images/upper-thrale-baptisms/0006.txt",
+    "archive/images/census-1881/0006.txt"
+  ],
+  "words": {
+    "archive/images/stonebeck-burials/0005.txt": "Hannah Larkspur. Abode: Stonebeck Foot. Age: 3 years",
+    "archive/images/upper-thrale-baptisms/0006.txt": "Hannah, daughter of Jacob and Mary Larkspur",
+    "archive/images/census-1881/0006.txt": "Hannah Oddwell"
+  },
+  "tempting": {
+    "answer": "William Larkspur",
+    "words": {
+      "archive/images/stonebeck-baptisms/0006.txt": "Hannah, daughter of William and Ann Larkspur"
+    }
+  },
+  "why": "William's Hannah was buried at three, and the woman who married in 1879 gave Upper Thrale as her birthplace, where Jacob's Hannah was baptised.",
+  "lesson": {
+    "name": "two people of one name",
+    "cites": [
+      [
+        "archive/images/stonebeck-burials/0005.txt"
+      ],
+      [
+        "archive/images/upper-thrale-baptisms/0006.txt"
+      ]
+    ]
+  }
+}

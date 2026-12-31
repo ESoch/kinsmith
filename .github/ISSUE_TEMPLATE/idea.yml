@@ -1,0 +1,20 @@
+name: An idea, or a record that is wrong or missing
+description: A kind of record, a country, a start year, or something Kinsmith should do
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste names, records or screenshots of your family.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is wrong or missing
+      description: For a record or a year, say the country.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where it can be checked
+      description: A page from an archive, a law or a library. Leave empty for an idea about the program.

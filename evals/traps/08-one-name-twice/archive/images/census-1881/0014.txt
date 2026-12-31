@@ -1,0 +1,17 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 13
+----------------------------------------------------------------------
+ 37  Stonebeck Foot
+       Peter Vetchling             Head     26  Carrier         Upper Thrale
+       Margaret Vetchling          Wife     23                  Stonebeck
+       Jane Vetchling              Daur      4                  Stonebeck
+ 38  Stonebeck Foot
+       Francis Cinderwhit          Head     53  Lead miner      Gill Head
+       Alice Cinderwhit            Wife     53                  Marlby
+ 39  Stonebeck
+       Samuel Candlemoss           Head     29  Lead miner      Stonebeck
+       Martha Candlemoss           Wife     28                  Stonebeck
+       Henry Candlemoss            Son       2                  Stonebeck
+       William Candlemoss          Son       5  Scholar         Stonebeck
+----------------------------------------------------------------------

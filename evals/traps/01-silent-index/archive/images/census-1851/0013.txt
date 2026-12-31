@@ -1,0 +1,17 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 12
+----------------------------------------------------------------------
+ 34  Sheep Street
+       Francis Brackenquill        Head     27  Carter          Little Ambry
+       Martha Brackenquill         Wife     27                  Coldharbour
+       Charles Brackenquill        Son       2                  Little Ambry
+ 35  The Green
+       George Oddwell              Head     49  Hurdle maker    Great Ambry
+       Harriet Oddwell             Wife     46                  Little Ambry
+       Ellen Oddwell               Daur     11  Scholar         Little Ambry
+ 36  Sheep Street
+       John Umberfold              Head     42  Sawyer          Great Ambry
+       Margaret Umberfold          Wife     41                  Coldharbour
+       Emma Umberfold              Daur      9  Scholar         Little Ambry
+----------------------------------------------------------------------

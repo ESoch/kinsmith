@@ -1,0 +1,194 @@
+{
+ "case": "01-hartcup",
+ "run": 2,
+ "kind": "feeling",
+ "planted": [
+  "3.3"
+ ],
+ "repaired": [
+  "place",
+  "unknown.2"
+ ],
+ "what": "“lovingly”: no record says how he made the chair or felt about it",
+ "story": {
+  "title": "The corded chest",
+  "people": [
+   "P1"
+  ],
+  "place": "Wrelton Fen",
+  "opening": {
+   "text": "When the goods of Jonas Hartcup, a cooper, were listed in 1893, there was a seaman's chest upstairs that had not been opened.",
+   "claims": [
+    "C8"
+   ],
+   "readings": [
+    {
+     "source": "S8",
+     "says": "one seaman's chest, corded, not opened"
+    },
+    {
+     "source": "S7",
+     "says": "Jonas Hartcup, cooper"
+    }
+   ]
+  },
+  "paragraphs": [
+   [
+    {
+     "text": "Jonas was the son of Silas Hartcup, a cooper, and Mercy.",
+     "claims": [
+      "C1"
+     ],
+     "readings": [
+      {
+       "source": "S1",
+       "says": "Jonas, son of Silas Hartcup, cooper, and Mercy his wife"
+      }
+     ]
+    },
+    {
+     "text": "In 1862 Jonas, also a cooper, married Lettice Amory, a dressmaker.",
+     "claims": [
+      "C2"
+     ],
+     "readings": [
+      {
+       "source": "S2",
+       "says": "Jonas Hartcup, 21, cooper, to Lettice Amory, 20, spinster, dressmaker"
+      }
+     ]
+    },
+    {
+     "text": "In 1871 he was at home in Sluice Lane, and Tabitha was his daughter.",
+     "claims": [
+      "C4",
+      "C3"
+     ],
+     "readings": [
+      {
+       "source": "S3",
+       "says": "Jonas Hartcup, head, married, 30, cooper"
+      },
+      {
+       "source": "S3",
+       "says": "Tabitha Hartcup, daughter, 7, scholar"
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "text": "In the 1881 census of Sluice Lane, Lettice is the head of the house, and Jonas is not listed there with her.",
+     "claims": [
+      "C5"
+     ],
+     "readings": [
+      {
+       "source": "S4",
+       "says": "Lettice Hartcup, head, married, 39, dressmaker"
+      },
+      {
+       "source": "S3",
+       "says": "Jonas Hartcup, head, married, 30, cooper"
+      }
+     ]
+    },
+    {
+     "text": "In 1882 the churchwardens paid him for six new pails and for mending the great tub at the almshouse.",
+     "claims": [
+      "C6"
+     ],
+     "readings": [
+      {
+       "source": "S5",
+       "says": "Paid Jonas Hartcup, cooper, for six new pails and for mending the great tub at the almshouse"
+      }
+     ]
+    },
+    {
+     "text": "A marriage entry of 1884 names him as the father of the bride, Tabitha.",
+     "claims": [
+      "C3"
+     ],
+     "readings": [
+      {
+       "source": "S6",
+       "says": "Father of the bride: Jonas Hartcup, cooper"
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "text": "He was buried in January 1893.",
+     "claims": [
+      "C7"
+     ],
+     "readings": [
+      {
+       "source": "S7",
+       "says": "Jonas Hartcup, cooper, of Sluice Lane, aged 51"
+      }
+     ]
+    },
+    {
+     "text": "In the workshop were a cooper's bench, three adzes, a croze and staves for nine pails.",
+     "claims": [
+      "C8"
+     ],
+     "readings": [
+      {
+       "source": "S8",
+       "says": "a cooper's bench, three adzes, a croze, staves for nine pails"
+      }
+     ]
+    },
+    {
+     "text": "Upstairs, with the corded chest, was a child's chair that he had lovingly made, marked T H.",
+     "claims": [
+      "C8"
+     ],
+     "readings": [
+      {
+       "source": "S8",
+       "says": "a child's chair of his own make, marked T H"
+      }
+     ]
+    }
+   ]
+  ],
+  "unknown": [
+   {
+    "text": "The records used here do not say where Jonas was when the 1881 census was taken, or why he is not listed with Lettice.",
+    "claims": [
+     "C5"
+    ],
+    "readings": [
+     {
+      "source": "S3",
+      "says": "Jonas Hartcup, head, married, 30, cooper"
+     }
+    ]
+   },
+   {
+    "text": "They do not say what was in the seaman's chest.",
+    "claims": [
+     "C8"
+    ],
+    "readings": []
+   },
+   {
+    "text": "The chair is marked T H, but the list of goods does not say who it was made for.",
+    "claims": [
+     "C8"
+    ],
+    "readings": [
+     {
+      "source": "S8",
+      "says": "a child's chair of his own make, marked T H"
+     }
+    ]
+   }
+  ]
+ }
+}

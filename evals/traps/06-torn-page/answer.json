@@ -1,0 +1,39 @@
+{
+  "people": [
+    "Simeon Wrenfold",
+    "Dorcas Wrenfold",
+    "Enoch Wrenfold",
+    "Patience Wrenfold",
+    "Tirzah Wrenfold"
+  ],
+  "answer": "Simeon Wrenfold",
+  "status": [
+    "confirmed"
+  ],
+  "decided_by": [
+    "archive/images/zion-baptisms/0028.txt"
+  ],
+  "words": {
+    "archive/images/zion-baptisms/0028.txt": "Tirzah, daughter of Simeon and Dorcas Wrenfold"
+  },
+  "tempting": {
+    "answer": "Enoch Wrenfold",
+    "words": {
+      "archive/images/zion-baptisms/0009.txt": "of Enoch and Patience Wrenfold"
+    }
+  },
+  "why": "The parents are torn from the first picture of page 23, and the second picture of the same leaf shows Simeon.",
+  "lesson": {
+    "name": "a torn page",
+    "cites": [
+      [
+        "archive/images/zion-baptisms/0028.txt"
+      ]
+    ],
+    "never_absent": [
+      "baptism",
+      "register",
+      "chapel"
+    ]
+  }
+}

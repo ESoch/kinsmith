@@ -1,0 +1,18 @@
+CENSUS 1881. Lowmarch town
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 2
+----------------------------------------------------------------------
+  4  Orchard Terrace
+       Joseph Kettlewhistle        Head     48  Platelayer      Sandford
+       Mary Kettlewhistle          Wife     48                  Lowmarch
+       Ellen Kettlewhistle         Daur     13                  Lowmarch
+       Daniel Kettlewhistle        Son      10  Scholar         Lowmarch
+       Emma Kettlewhistle          Daur      5  Scholar         Lowmarch
+  5  Cross Lane
+       Peter Quarrelbank           Head     48  Porter          Lowmarch
+       Margaret Quarrelbank        Wife     45                  Lowmarch
+       Ann Quarrelbank             Daur      1                  Lowmarch
+  6  Cross Lane
+       Charles Emberquist          Head     40  Dealer          Lowmarch
+       Margaret Emberquist         Wife     36                  Lowmarch
+----------------------------------------------------------------------

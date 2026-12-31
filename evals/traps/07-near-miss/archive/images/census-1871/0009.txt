@@ -1,0 +1,21 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 8
+----------------------------------------------------------------------
+ 22  Bethel Lane
+       Daniel Gooseacre            Head     55  Ropemaker       Sandford
+       Fanny Gooseacre             Wife     51                  Port Ellery
+       Joseph Gooseacre            Son      16                  Port Ellery
+       Joseph Gooseacre            Son       3                  Port Ellery
+ 23  Bethel Lane
+       Henry Hollowbrim            Head     55  Ship's carpenterSandford
+       Ellen Hollowbrim            Wife     52                  Port Ellery
+       Edward Hollowbrim           Son       4                  Port Ellery
+       Peter Hollowbrim            Son       9  Scholar         Port Ellery
+       James Hollowbrim            Son      13                  Port Ellery
+ 24  Customs Street
+       William Rushlight           Head     37  Tanner          Marlby
+       Elizabeth Rushlight         Wife     35                  Port Ellery
+       Alice Rushlight             Daur     10  Scholar         Port Ellery
+       Emma Rushlight              Daur      7  Scholar         Port Ellery
+----------------------------------------------------------------------

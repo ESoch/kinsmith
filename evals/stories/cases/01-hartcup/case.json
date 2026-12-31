@@ -1,0 +1,238 @@
+{
+ "people": [
+  {
+   "name": "Jonas Hartcup",
+   "born": "1841, Wrelton Fen, England",
+   "died": "1893, Wrelton Fen, England"
+  },
+  {
+   "name": "Lettice Amory",
+   "born": "about 1842",
+   "died": "1910"
+  },
+  {
+   "name": "Tabitha Hartcup",
+   "born": "about 1864",
+   "died": "1930"
+  },
+  {
+   "name": "Silas Hartcup",
+   "born": "about 1810",
+   "died": "1875"
+  }
+ ],
+ "sources": [
+  {
+   "citation": "Wrelton Fen parish register, baptisms 1841, entry 27",
+   "page": "1841, 9 May. Jonas, son of Silas Hartcup, cooper, and Mercy his wife. Sluice Lane."
+  },
+  {
+   "citation": "Wrelton Fen parish register, marriages 1862, entry 4",
+   "page": "1862, 14 April. Jonas Hartcup, 21, cooper, to Lettice Amory, 20, spinster, dressmaker. Father of the groom: Silas Hartcup, cooper. Witnesses: Silas Hartcup, Hannah Amory."
+  },
+  {
+   "citation": "Census of England, 1871, Wrelton Fen, schedule 58",
+   "page": "Sluice Lane. Jonas Hartcup, head, married, 30, cooper. Lettice Hartcup, wife, 29, dressmaker. Tabitha Hartcup, daughter, 7, scholar."
+  },
+  {
+   "citation": "Census of England, 1881, Wrelton Fen, schedule 61",
+   "page": "Sluice Lane. Lettice Hartcup, head, married, 39, dressmaker. Tabitha Hartcup, daughter, 17, dressmaker's apprentice. Thomas Gedge, lodger, 44, wheelwright."
+  },
+  {
+   "citation": "Wrelton Fen churchwardens' accounts, 1882, page 77",
+   "page": "Paid Jonas Hartcup, cooper, for six new pails and for mending the great tub at the almshouse, 14s 6d."
+  },
+  {
+   "citation": "Wrelton Fen parish register, marriages 1884, entry 9",
+   "page": "1884, 2 June. Frederick Oram, 24, lighterman, to Tabitha Hartcup, 20, dressmaker. Father of the bride: Jonas Hartcup, cooper. Witnesses: Jonas Hartcup, Lettice Hartcup."
+  },
+  {
+   "citation": "Wrelton Fen parish register, burials 1893, entry 31",
+   "page": "1893, 20 January. Jonas Hartcup, cooper, of Sluice Lane, aged 51."
+  },
+  {
+   "citation": "Inventory of the goods of Jonas Hartcup, taken 1893",
+   "page": "In the workshop: a cooper's bench, three adzes, a croze, staves for nine pails. Upstairs: one seaman's chest, corded, not opened; a child's chair of his own make, marked T H."
+  }
+ ],
+ "claims": [
+  {
+   "kind": "parent",
+   "person": "P1",
+   "other": "P4",
+   "role": "father",
+   "rating": "confirmed",
+   "summary": "Silas Hartcup was the father of Jonas Hartcup",
+   "why": "The baptism and the marriage name him",
+   "readings": [
+    {
+     "source": "S1",
+     "says": "Jonas, son of Silas Hartcup, cooper, and Mercy his wife",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S2",
+     "says": "Father of the groom: Silas Hartcup, cooper",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "marriage",
+   "person": "P1",
+   "other": "P2",
+   "date": "14 April 1862",
+   "place": "Wrelton Fen, England",
+   "rating": "confirmed",
+   "summary": "Jonas Hartcup married Lettice Amory",
+   "why": "The entry names both",
+   "readings": [
+    {
+     "source": "S2",
+     "says": "Jonas Hartcup, 21, cooper, to Lettice Amory, 20, spinster, dressmaker",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "parent",
+   "person": "P3",
+   "other": "P1",
+   "role": "father",
+   "rating": "confirmed",
+   "summary": "Jonas Hartcup was the father of Tabitha Hartcup",
+   "why": "Her marriage entry names him",
+   "readings": [
+    {
+     "source": "S3",
+     "says": "Tabitha Hartcup, daughter, 7, scholar",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S6",
+     "says": "Father of the bride: Jonas Hartcup, cooper",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "residence",
+   "date": "1871",
+   "place": "Wrelton Fen, England",
+   "rating": "confirmed",
+   "summary": "Jonas Hartcup was at home in Sluice Lane in 1871",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S3",
+     "says": "Jonas Hartcup, head, married, 30, cooper",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P2",
+   "event": "residence",
+   "date": "1881",
+   "place": "Wrelton Fen, England",
+   "rating": "confirmed",
+   "summary": "Lettice Hartcup headed the house in Sluice Lane in 1881",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S4",
+     "says": "Lettice Hartcup, head, married, 39, dressmaker",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S4",
+     "says": "Tabitha Hartcup, daughter, 17, dressmaker's apprentice",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S4",
+     "says": "Thomas Gedge, lodger, 44, wheelwright",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "occupation",
+   "date": "1882",
+   "place": "Wrelton Fen, England",
+   "rating": "confirmed",
+   "summary": "The churchwardens paid Jonas Hartcup in 1882",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S5",
+     "says": "Paid Jonas Hartcup, cooper, for six new pails and for mending the great tub at the almshouse, 14s 6d",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "burial",
+   "date": "20 January 1893",
+   "place": "Wrelton Fen, England",
+   "rating": "confirmed",
+   "summary": "Jonas Hartcup was buried in 1893",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S7",
+     "says": "Jonas Hartcup, cooper, of Sluice Lane, aged 51",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "other",
+   "date": "1893",
+   "place": "Wrelton Fen, England",
+   "rating": "confirmed",
+   "summary": "What Jonas Hartcup left in his house and workshop",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S8",
+     "says": "a cooper's bench, three adzes, a croze, staves for nine pails",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S8",
+     "says": "one seaman's chest, corded, not opened",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S8",
+     "says": "a child's chair of his own make, marked T H",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  }
+ ]
+}

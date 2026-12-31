@@ -1,0 +1,15 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 11
+----------------------------------------------------------------------
+ 31  Netmenders' Yard
+       Francis Larchmoor           Head     48  Lighterman      Port Ellery
+       Louisa Larchmoor            Wife     46                  Port Ellery
+ 32  Tanyard
+       Robert Aldersmoke           Head     49  Ropemaker       Port Ellery
+       Elizabeth Aldersmoke        Wife     46                  Sandford
+       Mary Aldersmoke             Daur      8  Scholar         Port Ellery
+ 33  Bethel Lane
+       Edward Marigoldsby          Head     26  Tanner          Port Ellery
+       Fanny Marigoldsby           Wife     23                  Port Ellery
+----------------------------------------------------------------------

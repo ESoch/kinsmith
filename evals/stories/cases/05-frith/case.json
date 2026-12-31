@@ -1,0 +1,204 @@
+{
+ "people": [
+  {
+   "name": "Nathaniel Frith",
+   "born": "1853, Saltby, England",
+   "died": "1921"
+  },
+  {
+   "name": "Rosamund Frith",
+   "born": "about 1830",
+   "died": "1899"
+  },
+  {
+   "name": "Lucas Harrowgate",
+   "born": "about 1808",
+   "died": "1869, Saltby, England"
+  },
+  {
+   "name": "Bess Cowling",
+   "born": "about 1856",
+   "died": "1928"
+  }
+ ],
+ "sources": [
+  {
+   "citation": "Saltby parish register, baptisms 1853, entry 62",
+   "page": "1853, 17 August. Nathaniel, son of Rosamund Frith, spinster. Abode: Net Loft Yard."
+  },
+  {
+   "citation": "Will of Lucas Harrowgate, master mariner, proved 1869",
+   "page": "To the boy Nathaniel Frith, living with Rosamund Frith in Net Loft Yard, my brass telescope, and thirty pounds to bind him to a good trade."
+  },
+  {
+   "citation": "Indenture of apprenticeship, 1869",
+   "page": "Nathaniel Frith, aged 16, is bound for five years to Obadiah Crane, shipwright of Saltby. Premium of thirty pounds paid by the executors of Captain Harrowgate."
+  },
+  {
+   "citation": "Saltby parish register, marriages 1878, entry 6",
+   "page": "1878, 5 May. Nathaniel Frith, 24, shipwright, to Bess Cowling, 22, net maker. A line is drawn where the name of the groom's father should be."
+  },
+  {
+   "citation": "Saltby Gazette, 6 June 1891",
+   "page": "Mr N. Frith, boatbuilder, launched from his own yard on Saturday a lugger of thirty feet, named the Rosamund. His mother broke the bottle."
+  },
+  {
+   "citation": "A. Pennell, Saltby and its Harbour, 1924, page 88",
+   "page": "Old people say that Frith the boatbuilder was Captain Harrowgate's son, and that the Captain's telescope hung over his bench."
+  },
+  {
+   "citation": "Saltby parish register, burials 1869, entry 2",
+   "page": "1869, 2 January. Lucas Harrowgate, master mariner, aged 61."
+  }
+ ],
+ "claims": [
+  {
+   "kind": "parent",
+   "person": "P1",
+   "other": "P2",
+   "role": "mother",
+   "rating": "confirmed",
+   "summary": "Rosamund Frith was the mother of Nathaniel",
+   "why": "His baptism names her",
+   "readings": [
+    {
+     "source": "S1",
+     "says": "Nathaniel, son of Rosamund Frith, spinster",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S5",
+     "says": "His mother broke the bottle",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "parent",
+   "person": "P1",
+   "other": "P3",
+   "role": "father",
+   "rating": "uncertain",
+   "summary": "Captain Lucas Harrowgate may have been the father of Nathaniel",
+   "why": "The will calls him only the boy, and the history gives hearsay written long after",
+   "readings": [
+    {
+     "source": "S2",
+     "says": "To the boy Nathaniel Frith, living with Rosamund Frith in Net Loft Yard",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S6",
+     "says": "Old people say that Frith the boatbuilder was Captain Harrowgate's son",
+     "where": "the entry",
+     "access": "testimony"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "other",
+   "date": "1869",
+   "place": "Saltby, England",
+   "rating": "confirmed",
+   "summary": "Captain Harrowgate left Nathaniel a telescope and thirty pounds",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S2",
+     "says": "To the boy Nathaniel Frith, living with Rosamund Frith in Net Loft Yard, my brass telescope, and thirty pounds to bind him to a good trade",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "occupation",
+   "date": "1869",
+   "place": "Saltby, England",
+   "rating": "confirmed",
+   "summary": "Nathaniel Frith was bound to a shipwright",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S3",
+     "says": "Nathaniel Frith, aged 16, is bound for five years to Obadiah Crane, shipwright of Saltby",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S3",
+     "says": "Premium of thirty pounds paid by the executors of Captain Harrowgate",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "marriage",
+   "person": "P1",
+   "other": "P4",
+   "date": "5 May 1878",
+   "place": "Saltby, England",
+   "rating": "confirmed",
+   "summary": "Nathaniel Frith married Bess Cowling",
+   "why": "The entry names both",
+   "readings": [
+    {
+     "source": "S4",
+     "says": "Nathaniel Frith, 24, shipwright, to Bess Cowling, 22, net maker",
+     "where": "the entry",
+     "access": "original"
+    },
+    {
+     "source": "S4",
+     "says": "A line is drawn where the name of the groom's father should be",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P1",
+   "event": "other",
+   "date": "1891",
+   "place": "Saltby, England",
+   "rating": "confirmed",
+   "summary": "Nathaniel Frith launched a lugger named the Rosamund",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S5",
+     "says": "Mr N. Frith, boatbuilder, launched from his own yard on Saturday a lugger of thirty feet, named the Rosamund",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "person": "P3",
+   "event": "burial",
+   "date": "2 January 1869",
+   "place": "Saltby, England",
+   "rating": "confirmed",
+   "summary": "Captain Harrowgate was buried in 1869",
+   "why": "The words are in the record",
+   "readings": [
+    {
+     "source": "S7",
+     "says": "Lucas Harrowgate, master mariner, aged 61",
+     "where": "the entry",
+     "access": "original"
+    }
+   ]
+  }
+ ]
+}

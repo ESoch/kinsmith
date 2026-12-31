@@ -1,0 +1,800 @@
+{
+  "format": 1,
+  "title": "The Quillfeathers of Nether Sallow",
+  "root": "P1",
+  "people": [
+    {
+      "id": "P1",
+      "name": "Ada Quillfeather",
+      "born": "1889, Nether Sallow, England",
+      "aliases": [
+        "Ada Tolliver"
+      ],
+      "life": "deceased"
+    },
+    {
+      "id": "P2",
+      "name": "Bram Quillfeather",
+      "born": "1862, Nether Sallow, England",
+      "aliases": [],
+      "life": "deceased"
+    },
+    {
+      "id": "P3",
+      "name": "Odile Marrowby",
+      "aliases": [
+        "Odile Quillfeather"
+      ],
+      "life": "deceased"
+    },
+    {
+      "id": "P4",
+      "name": "Tobias Quillfeather of the mill",
+      "born": "about 1830",
+      "aliases": [],
+      "life": "deceased"
+    },
+    {
+      "id": "P5",
+      "name": "Tobias Quillfeather, carter",
+      "born": "about 1820",
+      "aliases": [],
+      "life": "deceased"
+    },
+    {
+      "id": "P6",
+      "name": "Wenna Quillfeather",
+      "aliases": [],
+      "life": "deceased"
+    },
+    {
+      "id": "P7",
+      "name": "Owen Tolliver",
+      "born": "about 1884",
+      "aliases": [],
+      "life": "deceased"
+    },
+    {
+      "id": "P8",
+      "name": "Jory Marrowby",
+      "aliases": [],
+      "life": "deceased"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "Nether Sallow parish register, baptisms 1889, entry 14",
+      "file": "documents/baptism-1889.txt",
+      "sha256": "ccbf619e9a64339e8f47eb81cfc4b3c71fbd1f7ffd59ba207147a0d170226e27"
+    },
+    {
+      "id": "S2",
+      "citation": "Printed index to the Nether Sallow registers, 1905, p. 31",
+      "copy_of": "S1",
+      "file": "documents/index-1905.txt",
+      "sha256": "0a0e674d0912559a2196ee82b4a86dad4c684afde069bce114398a050e91d3f7"
+    },
+    {
+      "id": "S3",
+      "citation": "Nether Sallow parish register, baptisms 1862, entry 5",
+      "file": "documents/baptism-1862.txt",
+      "sha256": "6ebaedbed69f53586d5a4dac9d55d3dc2a291355258dbbfe59be0047bc1922b3"
+    },
+    {
+      "id": "S4",
+      "citation": "Will of Tobias Quillfeather of the mill, proved 1891",
+      "file": "documents/will-1891.txt",
+      "sha256": "d6555f4e71aeb043c1dffaceb1c55a516c9f054c4d02f5bab0d9c448d3354e1c"
+    },
+    {
+      "id": "S5",
+      "citation": "Nether Sallow parish register, burials 1860, entry 2",
+      "file": "documents/burial-1860.txt",
+      "sha256": "7a56a1b93ad8124072b71b49454fa6fae62b791cc0fc7c855ad3bc0075f2a1be"
+    },
+    {
+      "id": "S6",
+      "citation": "Passenger list of the Thornmere, Liverpool to New York, 29 April 1911, sheet 2",
+      "file": "documents/list-april-1911.txt",
+      "sha256": "09c452b704d7ee449a192f2ba408e391aa91ca5241d1046b1eee95855d414cbb"
+    },
+    {
+      "id": "S7",
+      "citation": "Passenger list of the Aldermere, Liverpool to New York, 6 May 1911, sheet 4",
+      "file": "documents/list-may-1911.txt",
+      "sha256": "1eee8ec12d30eafa819b285ac814bda73a253c87259eac329d081664af54efcd"
+    },
+    {
+      "id": "S8",
+      "citation": "Civil marriage register of Harrow Bend, Iowa, 1914, entry 22",
+      "file": "documents/marriage-1914.txt",
+      "sha256": "8e4784c87eea8934c34805527a82361769c5b1a44542f00a3cf9def12067a3ba"
+    },
+    {
+      "id": "S9",
+      "citation": "Harrow Bend Courier (newspaper), Iowa, 22 July 1926, p. 5",
+      "file": "documents/courier-july-1926.txt",
+      "sha256": "c2f2420a07b4bafaa5ad661fce5005400b25caeca049756a5a36eb988f1ed5ac"
+    },
+    {
+      "id": "S10",
+      "citation": "Picture postcard from Ada to Hester Dunmore, postmarked Yellowstone Park, 31 July 1926",
+      "file": "documents/postcard-1926.txt",
+      "sha256": "613d7652c482d10f7a3aead556a8ffb2e4e6987c1fe4d73fdce39237e62350fd"
+    },
+    {
+      "id": "S11",
+      "citation": "Back of a photograph, written on in pencil, August 1926. The front has faded away",
+      "file": "documents/photo-1926.txt",
+      "sha256": "45b0a440e91426f3f2b27a54deaed84aeee7bffd732b1a5da252fc3a5944b699"
+    },
+    {
+      "id": "S12",
+      "citation": "Harrow Bend Courier (newspaper), Iowa, 26 August 1926, p. 5",
+      "file": "documents/courier-august-1926.txt",
+      "sha256": "0b9bd5fe22be2b349fdeef026c75fc2beda12166092fc2316182ebebc91dd9a9"
+    },
+    {
+      "id": "S13",
+      "citation": "Day book of J. Fennimore, jeweler, Harrow Bend, Iowa, 1931, p. 40",
+      "file": "documents/jeweler-1931.txt",
+      "sha256": "dac291447ce0efa279dd474ba9ea44f96e15b006c021091c55748488a30d7110"
+    },
+    {
+      "id": "S14",
+      "citation": "Harrow Bend Courier (newspaper), Iowa, 9 October 1958, p. 2",
+      "file": "documents/courier-1958.txt",
+      "sha256": "d77ec74ba84a276e18e076f809dbbbc256ff6ed40f02244ace0465a160021d00"
+    },
+    {
+      "id": "S15",
+      "citation": "In the Valley of the Mole, by Robert Howlett, 1855. The Metropolitan Museum of Art, public domain (CC0). Cropped",
+      "url": "https://www.metmuseum.org/art/collection/search/265905",
+      "file": "documents/cart-1855.jpg",
+      "sha256": "c374d58e4407c9a0b474f6a6568a38a2806a4b2eaad9dd40f996d0a909201180"
+    },
+    {
+      "id": "S16",
+      "citation": "White Star S.S. Olympic guided in by tugboats, New York, 21 June 1911, by the Detroit Publishing Co. Library of Congress, LC-DIG-det-4a27498, no known restrictions on publication. Cropped",
+      "url": "https://www.loc.gov/pictures/item/2016797108/",
+      "file": "documents/olympic-1911.jpg",
+      "sha256": "2ec3005271ae544d2c09fb79699da27c8132a58d0a4d9d6b71ee335701830392"
+    },
+    {
+      "id": "S17",
+      "citation": "Night in Luna Park, Coney Island, New York, about 1905, by the Detroit Publishing Co. Library of Congress, LC-DIG-det-4a12429, no known restrictions on publication. Cropped",
+      "url": "https://www.loc.gov/pictures/item/2016799885/",
+      "file": "documents/luna-park-1905.jpg",
+      "sha256": "5dbb8c6d710dc132cca24f4209c1ea0c9324b77571e6d6970d81ecc77772c794"
+    },
+    {
+      "id": "S18",
+      "citation": "Automobile stuck in a dirt road, Yellowstone, 1925. NPS Photo, National Park Service, Yellowstone slide file 02845, public domain",
+      "url": "https://www.nps.gov/features/yell/slidefile/history/1919_1945/transportation/Page.htm",
+      "file": "documents/mud-1925.jpg",
+      "sha256": "3055bad26947890550cd6c153d6d7f95c7a3b14e013f93b6a6c6dd6e191b7112"
+    },
+    {
+      "id": "S19",
+      "citation": "Early visitors in a car at Old Faithful Geyser, Yellowstone, no date. NPS Photo, National Park Service, Yellowstone slide file 16350, public domain. Cropped",
+      "url": "https://www.nps.gov/features/yell/slidefile/history/1919_1945/visitoractivities/Page.htm",
+      "file": "documents/geyser.jpg",
+      "sha256": "ebf38adc932b56970d1eccc2db090d383be605a0e3667e0fe58ec1c2b9a26a25"
+    },
+    {
+      "id": "S20",
+      "citation": "Picture postcard of Luna Park, Coney Island, by night, from Ada to Bram Quillfeather, postmarked New York, 15 May 1911",
+      "file": "documents/postcard-1911.txt",
+      "sha256": "8688bde9362e26f719867fe35aa6fd425f9d44686267da0c456275cf64efc94c"
+    },
+    {
+      "id": "S21",
+      "citation": "Civil marriage register of Harrow Bend, Iowa, 1893, entry 4",
+      "file": "documents/marriage-1893.txt",
+      "sha256": "bb1efd70b9e469de454f29335e9db6df37d4a6d0e6a6fc8019148c682d7a6fef"
+    },
+    {
+      "id": "S22",
+      "citation": "Nether Sallow parish register, burials 1891, entry 3",
+      "file": "documents/burial-1891.txt",
+      "sha256": "2d75cad3e77bab8041637d30bd8861e8b6acdc3b7b08924ba2f3d1c8107f2ab0"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "kind": "parent",
+      "person": "P1",
+      "other": "P2",
+      "role": "father",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Bram is the father of Ada",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S1",
+          "where": "entry 14",
+          "says": "Ada, daughter of Bram Quillfeather, shoemaker",
+          "stance": "supports",
+          "access": "original"
+        },
+        {
+          "source": "S2",
+          "where": "p. 31",
+          "says": "Quillfeather, Ada, 1889, father Bram, shoemaker",
+          "stance": "supports",
+          "access": "index"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "kind": "parent",
+      "person": "P1",
+      "other": "P3",
+      "role": "mother",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Odile is the mother of Ada",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S1",
+          "where": "entry 14",
+          "says": "and Odile, late Marrowby",
+          "stance": "supports",
+          "access": "original"
+        },
+        {
+          "source": "S8",
+          "where": "entry 22",
+          "says": "Her parents: Bram Quillfeather and Odile Marrowby",
+          "stance": "supports",
+          "access": "original"
+        },
+        {
+          "source": "S14",
+          "where": "p. 2",
+          "says": "the daughter of Bram and Odile Quillfeather",
+          "stance": "supports",
+          "access": "testimony"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "kind": "parent",
+      "person": "P2",
+      "other": "P4",
+      "role": "father",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Tobias of the mill is the father of Bram",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S3",
+          "where": "entry 5",
+          "says": "Bram, son of Tobias Quillfeather and Wenna. Abode: the mill. Born 28 January 1862",
+          "stance": "supports",
+          "access": "original"
+        },
+        {
+          "source": "S4",
+          "where": "clause 2",
+          "says": "To my son Bram, shoemaker in Nether Sallow, my watch and ten pounds",
+          "stance": "supports",
+          "access": "original"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "kind": "parent",
+      "person": "P2",
+      "other": "P5",
+      "role": "father",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Tobias the carter is the father of Bram",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S3",
+          "where": "entry 5",
+          "says": "Bram, son of Tobias Quillfeather and Wenna. Abode: the mill. Born 28 January 1862",
+          "stance": "context",
+          "access": "original"
+        },
+        {
+          "source": "S5",
+          "where": "entry 2",
+          "says": "20 January. Tobias Quillfeather, carter, aged 40",
+          "stance": "contradicts",
+          "access": "original"
+        },
+        {
+          "source": "S4",
+          "where": "clause 2",
+          "says": "To my son Bram, shoemaker in Nether Sallow, my watch and ten pounds",
+          "stance": "contradicts",
+          "access": "original"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "kind": "parent",
+      "person": "P2",
+      "other": "P6",
+      "role": "mother",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Wenna is the mother of Bram",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S3",
+          "where": "entry 5",
+          "says": "Bram, son of Tobias Quillfeather and Wenna. Abode: the mill",
+          "stance": "supports",
+          "access": "original"
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "kind": "fact",
+      "person": "P1",
+      "event": "migration",
+      "date": "14 May 1911",
+      "place": "New York, United States",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Ada sailed from Liverpool to New York on the Aldermere",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S7",
+          "where": "line 17",
+          "says": "Quillfeather, Ada, 22, single, boot closer. Last lived at Nether Sallow, England",
+          "stance": "supports",
+          "access": "original"
+        },
+        {
+          "source": "S7",
+          "where": "line 17",
+          "says": "Nearest relative there: her father, Bram Quillfeather, shoemaker. Going to her aunt, Mrs. Hester Dunmore, Harrow Bend, Iowa. Paid for the passage herself. Has 31 dollars",
+          "stance": "supports",
+          "access": "original"
+        },
+        {
+          "source": "S6",
+          "where": "line 9",
+          "says": "Quillfeather, Ada, 22, single, boot closer. Struck out: did not sail",
+          "stance": "context",
+          "access": "original"
+        },
+        {
+          "source": "S20",
+          "where": "the message",
+          "says": "Landed yesterday. The man says every speck on this is a lamp, and I got to ninety. Ada",
+          "stance": "supports",
+          "access": "original"
+        },
+        {
+          "source": "S14",
+          "where": "p. 2",
+          "says": "came here in 1911",
+          "stance": "supports",
+          "access": "testimony"
+        }
+      ],
+      "with": "P1-mother"
+    },
+    {
+      "id": "C7",
+      "kind": "marriage",
+      "person": "P1",
+      "other": "P7",
+      "date": "12 June 1914",
+      "place": "Harrow Bend, Iowa, United States",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Ada married Owen Tolliver",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S8",
+          "where": "entry 22",
+          "says": "12 June. Owen Tolliver, 30, shoe repairer, and Ada Quillfeather, 25, born at Nether Sallow, England",
+          "stance": "supports",
+          "access": "original"
+        }
+      ],
+      "with": "P1-mother"
+    },
+    {
+      "id": "C8",
+      "kind": "fact",
+      "person": "P1",
+      "event": "other",
+      "date": "July and August 1926",
+      "place": "Yellowstone, Wyoming, United States",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Ada and Owen drove from Harrow Bend to Yellowstone and back",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S9",
+          "where": "p. 5",
+          "says": "Mr. and Mrs. Owen Tolliver left on Monday, 19 July, by car for the Yellowstone. The shoe shop is closed until they are home",
+          "stance": "supports",
+          "access": "original"
+        },
+        {
+          "source": "S10",
+          "where": "the message",
+          "says": "Eleven days and four flat tires. Owen mended three. The last I patched with sole leather and boot thread, and it holds. A bear had the bacon. Ada",
+          "stance": "supports",
+          "access": "original"
+        },
+        {
+          "source": "S11",
+          "where": "in pencil",
+          "says": "Ada and the Ford, Yellowstone, August 1926. Her patch is still on the back wheel",
+          "stance": "supports",
+          "access": "original"
+        },
+        {
+          "source": "S12",
+          "where": "p. 5",
+          "says": "Mr. and Mrs. Owen Tolliver are home from the Yellowstone, 2,610 miles by the car's own count",
+          "stance": "supports",
+          "access": "original"
+        }
+      ],
+      "with": "P1-mother"
+    },
+    {
+      "id": "C9",
+      "kind": "fact",
+      "person": "P1",
+      "event": "other",
+      "date": "14 March 1931",
+      "place": "Harrow Bend, Iowa, United States",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Ada had an English watch that she said was her grandfather's",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S13",
+          "where": "14 March",
+          "says": "Mrs. Owen Tolliver. Silver watch, English, wound with a key. T. Q. cut inside the lid. New mainspring, 2 dollars 75. Says it was her grandfather's, at the mill",
+          "stance": "supports",
+          "access": "original"
+        },
+        {
+          "source": "S14",
+          "where": "p. 2",
+          "says": "She leaves her grandfather's watch, still going",
+          "stance": "supports",
+          "access": "original"
+        }
+      ],
+      "with": "P1-mother"
+    },
+    {
+      "id": "C10",
+      "kind": "fact",
+      "person": "P1",
+      "event": "death",
+      "date": "5 October 1958",
+      "place": "Harrow Bend, Iowa, United States",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Ada died at home in Harrow Bend",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S14",
+          "where": "p. 2",
+          "says": "Mrs. Ada Tolliver, 69, died at home on Sunday, 5 October",
+          "stance": "supports",
+          "access": "original"
+        }
+      ],
+      "with": "P1-mother"
+    },
+    {
+      "id": "C11",
+      "kind": "fact",
+      "person": "P7",
+      "event": "death",
+      "date": "1949",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Owen died before his wife",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S14",
+          "where": "p. 2",
+          "says": "Her husband Owen died in 1949",
+          "stance": "supports",
+          "access": "testimony"
+        }
+      ],
+      "with": "P1-mother"
+    },
+    {
+      "id": "C12",
+      "kind": "fact",
+      "person": "P2",
+      "event": "birth",
+      "date": "28 January 1862",
+      "place": "Nether Sallow, England",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Bram was born on 28 January 1862",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S3",
+          "where": "entry 5",
+          "says": "Bram, son of Tobias Quillfeather and Wenna. Abode: the mill. Born 28 January 1862",
+          "stance": "supports",
+          "access": "original"
+        }
+      ],
+      "with": "P2-father"
+    },
+    {
+      "id": "C13",
+      "kind": "fact",
+      "person": "P6",
+      "event": "residence",
+      "date": "1862",
+      "place": "Nether Sallow, England",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Wenna lived at the mill in Nether Sallow",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S3",
+          "where": "entry 5",
+          "says": "Bram, son of Tobias Quillfeather and Wenna. Abode: the mill",
+          "stance": "supports",
+          "access": "original"
+        }
+      ],
+      "with": "P2-mother"
+    },
+    {
+      "id": "C14",
+      "kind": "parent",
+      "person": "P3",
+      "other": "P8",
+      "role": "father",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Jory Marrowby is the father of Odile",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S21",
+          "where": "entry 4",
+          "says": "Hester Marrowby, 30, born at Nether Sallow, England. Her father: Jory Marrowby, wheelwright",
+          "stance": "supports",
+          "access": "original"
+        },
+        {
+          "source": "S7",
+          "where": "line 17",
+          "says": "Going to her aunt, Mrs. Hester Dunmore, Harrow Bend, Iowa",
+          "stance": "supports",
+          "access": "original"
+        },
+        {
+          "source": "S1",
+          "where": "entry 14",
+          "says": "and Odile, late Marrowby",
+          "stance": "context",
+          "access": "original"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "kind": "fact",
+      "person": "P8",
+      "event": "residence",
+      "date": "about 1863",
+      "place": "Nether Sallow, England",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Jory Marrowby lived in Nether Sallow",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S21",
+          "where": "entry 4",
+          "says": "Hester Marrowby, 30, born at Nether Sallow, England. Her father: Jory Marrowby, wheelwright",
+          "stance": "supports",
+          "access": "original"
+        }
+      ],
+      "with": "P3-father"
+    },
+    {
+      "id": "C16",
+      "kind": "fact",
+      "person": "P4",
+      "event": "birth",
+      "date": "about 1830",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Tobias of the mill was born about 1830",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S22",
+          "where": "entry 3",
+          "says": "13 January. Tobias Quillfeather, of the mill, miller, aged 60",
+          "stance": "supports",
+          "access": "original"
+        }
+      ],
+      "with": "P2-father"
+    },
+    {
+      "id": "C17",
+      "kind": "fact",
+      "person": "P4",
+      "event": "burial",
+      "date": "13 January 1891",
+      "place": "Nether Sallow, England",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Tobias of the mill was buried at Nether Sallow",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S22",
+          "where": "entry 3",
+          "says": "13 January. Tobias Quillfeather, of the mill, miller, aged 60",
+          "stance": "supports",
+          "access": "original"
+        }
+      ],
+      "with": "P2-father"
+    },
+    {
+      "id": "C18",
+      "kind": "fact",
+      "person": "P5",
+      "event": "birth",
+      "date": "about 1820",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Tobias the carter was born about 1820",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S5",
+          "where": "entry 2",
+          "says": "20 January. Tobias Quillfeather, carter, aged 40",
+          "stance": "supports",
+          "access": "original"
+        }
+      ],
+      "with": "P2-father"
+    },
+    {
+      "id": "C19",
+      "kind": "fact",
+      "person": "P7",
+      "event": "birth",
+      "date": "about 1884",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Owen was born about 1884",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S8",
+          "where": "entry 22",
+          "says": "12 June. Owen Tolliver, 30, shoe repairer",
+          "stance": "supports",
+          "access": "original"
+        }
+      ],
+      "with": "P1-mother"
+    },
+    {
+      "id": "C20",
+      "kind": "fact",
+      "person": "P1",
+      "event": "birth",
+      "date": "11 February 1889",
+      "place": "Nether Sallow, England",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Ada was born on 11 February 1889",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S1",
+          "where": "entry 14",
+          "says": "Ada, daughter of Bram Quillfeather, shoemaker, and Odile, late Marrowby. Born 11 February 1889",
+          "stance": "supports",
+          "access": "original"
+        },
+        {
+          "source": "S14",
+          "where": "p. 2",
+          "says": "She was born at Nether Sallow, England",
+          "stance": "supports",
+          "access": "original"
+        }
+      ],
+      "with": "P1-mother"
+    },
+    {
+      "id": "C21",
+      "kind": "fact",
+      "person": "P2",
+      "event": "residence",
+      "date": "1911",
+      "place": "Nether Sallow, England",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Bram lived in Nether Sallow when Ada sailed",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S7",
+          "where": "line 17",
+          "says": "Last lived at Nether Sallow, England. Nearest relative there: her father, Bram Quillfeather, shoemaker",
+          "stance": "supports",
+          "access": "original"
+        },
+        {
+          "source": "S20",
+          "where": "the address",
+          "says": "To Mr. Bram Quillfeather, Nether Sallow, England",
+          "stance": "supports",
+          "access": "original"
+        }
+      ],
+      "with": "P1-mother"
+    },
+    {
+      "id": "C22",
+      "kind": "fact",
+      "person": "P5",
+      "event": "burial",
+      "date": "20 January 1860",
+      "place": "Nether Sallow, England",
+      "rating": "uncertain",
+      "review": null,
+      "summary": "Tobias the carter was buried at Nether Sallow",
+      "reason": "",
+      "evidence": [
+        {
+          "source": "S5",
+          "where": "entry 2",
+          "says": "20 January. Tobias Quillfeather, carter, aged 40",
+          "stance": "supports",
+          "access": "original"
+        }
+      ],
+      "with": "P2-father"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+CENSUS 3 April 1881. Parish of Stonebeck
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 6
+----------------------------------------------------------------------
+ 16  Stonebeck
+       Thomas Emberquist           Head     48  Carrier         Marlby
+       Mary Emberquist             Wife     45                  Gill Head
+       Daniel Emberquist           Son      10  Scholar         Stonebeck
+       Ann Emberquist              Daur      9  Scholar         Stonebeck
+ 17  Stonebeck Foot
+       Charles Whortlecombe        Head     51  Carrier         Gill Head
+       Louisa Whortlecombe         Wife     51                  Marlby
+       Edward Whortlecombe         Son       1                  Stonebeck
+       Samuel Whortlecombe         Son      13                  Stonebeck
+       James Whortlecombe          Son       2                  Stonebeck
+ 18  Stonebeck
+       Robert Candlemoss           Head     46  Shepherd        Stonebeck
+       Alice Candlemoss            Wife     45                  Stonebeck
+----------------------------------------------------------------------

@@ -1,0 +1,144 @@
+{
+ "case": "04-orrell",
+ "run": 2,
+ "kind": "two true sentences",
+ "planted": [
+  "2.1",
+  "2.2"
+ ],
+ "repaired": [
+  "place"
+ ],
+ "what": "“it” is now the regulator: the pay was for winding the tower clock, not that one",
+ "story": {
+  "title": "Matthias Orrell and his clocks",
+  "people": [
+   "P1"
+  ],
+  "place": "Kelsham",
+  "opening": {
+   "text": "Matthias Orrell, a clockmaker in Kelsham, left his son a clock that he had made with his own hands.",
+   "claims": [
+    "C5",
+    "C6"
+   ],
+   "readings": [
+    {
+     "source": "S5",
+     "says": "To my son Edwin Orrell my regulator clock"
+    },
+    {
+     "source": "S5",
+     "says": "my regulator clock, which I made with my own hands in the winter of 1866"
+    },
+    {
+     "source": "S6",
+     "says": "Matthias Orrell, clockmaker"
+    }
+   ]
+  },
+  "paragraphs": [
+   [
+    {
+     "text": "In 1870 he was a clock and watch maker at 4 Tanner Row.",
+     "claims": [
+      "C2"
+     ],
+     "readings": []
+    },
+    {
+     "text": "His entry in the trade directory said: \"Clocks cleaned within the week\".",
+     "claims": [],
+     "readings": [
+      {
+       "source": "S2",
+       "says": "Clocks cleaned within the week"
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "text": "His will says he made a regulator clock with his own hands in the winter of 1866.",
+     "claims": [
+      "C6"
+     ],
+     "readings": [
+      {
+       "source": "S5",
+       "says": "which I made with my own hands in the winter of 1866"
+      }
+     ]
+    },
+    {
+     "text": "In 1877 the vestry agreed to pay him three pounds a year to wind it and keep it in order.",
+     "claims": [
+      "C3"
+     ],
+     "readings": []
+    },
+    {
+     "text": "He was also to have the key.",
+     "claims": [
+      "C3"
+     ],
+     "readings": []
+    },
+    {
+     "text": "In 1895 he reported that a jackdaw's nest had stopped the tower clock.",
+     "claims": [
+      "C4"
+     ],
+     "readings": []
+    },
+    {
+     "text": "He was paid 5s for clearing it.",
+     "claims": [
+      "C4"
+     ],
+     "readings": []
+    }
+   ],
+   [
+    {
+     "text": "His will, proved in 1912, reads: \"To my son Edwin Orrell my regulator clock\".",
+     "claims": [
+      "C5"
+     ],
+     "readings": [
+      {
+       "source": "S5",
+       "says": "To my son Edwin Orrell my regulator clock"
+      }
+     ]
+    },
+    {
+     "text": "He described it as \"my regulator clock, which I made with my own hands in the winter of 1866\".",
+     "claims": [
+      "C6"
+     ],
+     "readings": [
+      {
+       "source": "S5",
+       "says": "my regulator clock, which I made with my own hands in the winter of 1866"
+      }
+     ]
+    }
+   ]
+  ],
+  "unknown": [
+   {
+    "text": "The 1864 marriage entry already calls him a clockmaker, but does not say who taught him.",
+    "claims": [
+     "C1"
+    ],
+    "readings": [
+     {
+      "source": "S1",
+      "says": "Matthias Orrell, 25, clockmaker"
+     }
+    ]
+   }
+  ]
+ }
+}

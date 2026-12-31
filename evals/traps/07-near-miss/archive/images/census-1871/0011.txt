@@ -1,0 +1,19 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                               Page 10
+----------------------------------------------------------------------
+ 28  Netmenders' Yard
+       Henry Hazelmott             Head     40  Pilot           at sea
+       Emma Hazelmott              Wife     39                  Sandford
+       Ellen Hazelmott             Daur      9  Scholar         Port Ellery
+       Jane Hazelmott              Daur      2                  Port Ellery
+ 29  Tanyard
+       Joseph Gooseacre            Head     26  Sailmaker       Port Ellery
+       Ann Gooseacre               Wife     24                  Port Ellery
+       Emma Gooseacre              Daur      2                  Port Ellery
+ 30  Bethel Lane
+       Henry Cobblewick            Head     24  Sailmaker       Sandford
+       Sarah Cobblewick            Wife     20                  Marlby
+       Alice Cobblewick            Daur      3                  Port Ellery
+       George Cobblewick           Son       3                  Port Ellery
+----------------------------------------------------------------------

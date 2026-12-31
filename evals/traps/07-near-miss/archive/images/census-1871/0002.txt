@@ -1,0 +1,19 @@
+CENSUS 2 April 1871. Borough of Port Ellery
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 1
+----------------------------------------------------------------------
+  1  Netmenders' Yard
+       Joseph Skelderwick          Head     27  Ship's carpenterPort Ellery
+       Margaret Skelderwick        Wife     27                  Port Ellery
+  2  Tanyard
+       John Cobblewick             Head     26  Tanner          Sandford
+       Margaret Cobblewick         Wife     21                  Port Ellery
+       Mary Cobblewick             Daur      1                  Port Ellery
+       Robert Cobblewick           Son       1                  Port Ellery
+       Jane Cobblewick             Daur      3                  Port Ellery
+  3  Netmenders' Yard
+       Charles Vetchling           Head     50  Lighterman      Marlby
+       Margaret Vetchling          Wife     50                  Sandford
+       Ann Vetchling               Daur     16                  Port Ellery
+       Margaret Vetchling          Daur      5  Scholar         Port Ellery
+----------------------------------------------------------------------

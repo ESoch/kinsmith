@@ -1,0 +1,19 @@
+CENSUS 1881. Lowmarch town
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 6
+----------------------------------------------------------------------
+ 16  Orchard Terrace
+       Daniel Larchmoor            Head     27  Gardener        Hexley
+       Harriet Larchmoor           Wife     27                  Hexley
+       Ellen Larchmoor             Daur      1                  Lowmarch
+       Thomas Larchmoor            Son       3                  Lowmarch
+ 17  Gas Street
+       William Fallowmere          Head     37  Dealer          Coldharbour
+       Harriet Fallowmere          Wife     31                  Lowmarch
+ 18  Orchard Terrace
+       Thomas Quarrelbank          Head     53  Warehouseman    Coldharbour
+       Agnes Quarrelbank           Wife     50                  Lowmarch
+       Louisa Quarrelbank          Daur     14                  Lowmarch
+       Mary Quarrelbank            Daur     16                  Lowmarch
+       Robert Quarrelbank          Son       0                  Lowmarch
+----------------------------------------------------------------------

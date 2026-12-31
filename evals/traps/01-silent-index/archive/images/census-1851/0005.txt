@@ -1,0 +1,22 @@
+CENSUS taken 30 March 1851. Parish of Little Ambry, Marlshire
+No.  Abode / Name                Relation Age  Occupation      Where born
+                                                                Page 4
+----------------------------------------------------------------------
+ 10  Church End
+       Samuel Vetchling            Head     48  Blacksmith      Great Ambry
+       Margaret Vetchling          Wife     48                  Little Ambry
+       Daniel Vetchling            Son      11  Scholar         Little Ambry
+       Thomas Vetchling            Son      12  Scholar         Little Ambry
+       Edward Vetchling            Son       8  Scholar         Little Ambry
+ 11  Back Lane
+       Joseph Candlemoss           Head     48  Carter          Coldharbour
+       Elizabeth Candlemoss        Wife     44                  Great Ambry
+       Mary Candlemoss             Daur     10  Scholar         Little Ambry
+       Margaret Candlemoss         Daur     12  Scholar         Little Ambry
+       Sarah Candlemoss            Daur     10  Scholar         Little Ambry
+ 12  Back Lane
+       George Oddwell              Head     43  Maltster        Little Ambry
+       Jane Oddwell                Wife     43                  Little Ambry
+       Francis Oddwell             Son      11  Scholar         Little Ambry
+       Peter Oddwell               Son       3                  Little Ambry
+----------------------------------------------------------------------

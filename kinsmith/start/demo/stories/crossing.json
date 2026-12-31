@@ -1,0 +1,229 @@
+{
+ "title": "Struck off the first ship",
+ "people": [
+  "P1"
+ ],
+ "place": "Liverpool to New York",
+ "opening": {
+  "text": "In 1911 Ada Quillfeather stands on the passenger lists of two ships, and she sailed on only one of them.",
+  "claims": [
+   "C6"
+  ],
+  "readings": [
+   {
+    "source": "S6",
+    "says": "Quillfeather, Ada, 22, single, boot closer. Struck out: did not sail"
+   }
+  ]
+ },
+ "paragraphs": [
+  [
+   {
+    "text": "The Thornmere left Liverpool for New York on 29 April.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S6",
+      "says": "Quillfeather, Ada, 22, single, boot closer. Struck out: did not sail"
+     }
+    ]
+   },
+   {
+    "text": "Ada is on line 9 of its list, 22 years old and single, with the words “Struck out: did not sail”.",
+    "claims": [
+     "C6"
+    ],
+    "readings": [
+     {
+      "source": "S6",
+      "says": "Quillfeather, Ada, 22, single, boot closer. Struck out: did not sail"
+     }
+    ]
+   },
+   {
+    "text": "On 6 May the Aldermere left the same port, and there she is again, on line 17.",
+    "claims": [
+     "C6"
+    ],
+    "readings": []
+   }
+  ],
+  [
+   {
+    "text": "Both lists call her a boot closer.",
+    "claims": [
+     "C6"
+    ],
+    "readings": [
+     {
+      "source": "S6",
+      "says": "Quillfeather, Ada, 22, single, boot closer. Struck out: did not sail"
+     },
+     {
+      "source": "S7",
+      "says": "Quillfeather, Ada, 22, single, boot closer. Last lived at Nether Sallow, England"
+     }
+    ]
+   },
+   {
+    "text": "The second says that her father Bram, a shoemaker, was the nearest relative she had in Nether Sallow.",
+    "claims": [
+     "C6"
+    ],
+    "readings": [
+     {
+      "source": "S6",
+      "says": "Quillfeather, Ada, 22, single, boot closer. Struck out: did not sail"
+     },
+     {
+      "source": "S7",
+      "says": "Nearest relative there: her father, Bram Quillfeather, shoemaker. Going to her aunt, Mrs. Hester Dunmore, Harrow Bend, Iowa. Paid for the passage herself. Has 31 dollars"
+     }
+    ]
+   },
+   {
+    "text": "She had paid for the passage herself, and she had 31 dollars.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S7",
+      "says": "Nearest relative there: her father, Bram Quillfeather, shoemaker. Going to her aunt, Mrs. Hester Dunmore, Harrow Bend, Iowa. Paid for the passage herself. Has 31 dollars"
+     }
+    ]
+   },
+   {
+    "text": "She was going to an aunt, Hester Dunmore, in Harrow Bend, Iowa.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S7",
+      "says": "Nearest relative there: her father, Bram Quillfeather, shoemaker. Going to her aunt, Mrs. Hester Dunmore, Harrow Bend, Iowa. Paid for the passage herself. Has 31 dollars"
+     }
+    ]
+   },
+   {
+    "text": "Hester was born a Marrowby, as was Ada's mother, Odile.",
+    "claims": [
+     "C2"
+    ],
+    "readings": [
+     {
+      "source": "S21",
+      "says": "Hester Marrowby, 30, born at Nether Sallow, England. Her father: Jory Marrowby, wheelwright"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "The Aldermere reached New York on 14 May.",
+    "claims": [
+     "C6"
+    ],
+    "readings": []
+   },
+   {
+    "text": "The next day she posted a card to her father, with a picture of Luna Park on Coney Island by night.",
+    "claims": [
+     "C6"
+    ],
+    "readings": [
+     {
+      "source": "S20",
+      "says": "Landed yesterday. The man says every speck on this is a lamp, and I got to ninety. Ada"
+     }
+    ]
+   },
+   {
+    "text": "“The man says every speck on this is a lamp, and I got to ninety”, she wrote.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S20",
+      "says": "Landed yesterday. The man says every speck on this is a lamp, and I got to ninety. Ada"
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "text": "In 1914 the boot closer married a shoe repairer in Harrow Bend, Owen Tolliver.",
+    "claims": [
+     "C7"
+    ],
+    "readings": [
+     {
+      "source": "S7",
+      "says": "Quillfeather, Ada, 22, single, boot closer. Last lived at Nether Sallow, England"
+     }
+    ]
+   }
+  ]
+ ],
+ "unknown": [
+  {
+   "text": "Neither list says why she did not sail on 29 April.",
+   "claims": [],
+   "readings": [
+    {
+     "source": "S6",
+     "says": "Quillfeather, Ada, 22, single, boot closer. Struck out: did not sail"
+    },
+    {
+     "source": "S7",
+     "says": "Quillfeather, Ada, 22, single, boot closer. Last lived at Nether Sallow, England"
+    }
+   ]
+  },
+  {
+   "text": "Her card does not say whether she went to Luna Park.",
+   "claims": [],
+   "readings": [
+    {
+     "source": "S20",
+     "says": "Landed yesterday. The man says every speck on this is a lamp, and I got to ninety. Ada"
+    }
+   ]
+  },
+  {
+   "text": "No record here says whether she ever saw Nether Sallow again.",
+   "claims": [
+    "C6"
+   ],
+   "readings": []
+  }
+ ],
+ "pictures": [
+  {
+   "source": "S16",
+   "kind": "place",
+   "after": 0,
+   "caption": {
+    "text": "The Olympic, not Ada's ship, comes into New York with tugs on 21 June 1911; Ada had come on the Aldermere in May.",
+    "claims": [
+     "C6"
+    ],
+    "readings": []
+   },
+   "credit": "Detroit Publishing Co., 1911. Library of Congress, LC-DIG-det-4a27498. Cropped.",
+   "words": "A liner with four tall funnels lies in wide water, with people along its rails and small steam tugs around it."
+  },
+  {
+   "source": "S17",
+   "kind": "place",
+   "after": 3,
+   "caption": {
+    "text": "Luna Park by night, the place on Ada's card; this photograph was taken about 1905 and is not the card itself.",
+    "claims": [],
+    "readings": [
+     {
+      "source": "S20",
+      "says": "Landed yesterday. The man says every speck on this is a lamp, and I got to ninety. Ada"
+     }
+    ]
+   },
+   "credit": "Detroit Publishing Co., about 1905. Library of Congress, LC-DIG-det-4a12429. Cropped.",
+   "words": "White towers and arches, every edge set with electric bulbs, shine against a black sky."
+  }
+ ]
+}
