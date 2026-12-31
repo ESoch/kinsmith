@@ -17,6 +17,10 @@
 
 Kinsmith puts the AI agent you already use to work on your family. It asks what you know, looks for the records and cites them, and a second agent checks those records before any link is called confirmed. What you get is a private page that opens from your own disk. It works offline and by keyboard alone, fits a phone and follows your dark setting.
 
+**Watch the film.** A minute and a half, and it makes sense without the sound.
+
+https://github.com/user-attachments/assets/73b97ad1-7ccb-4cb5-80e0-ca4849c7013c
+
 [![Tests](https://github.com/ESoch/kinsmith/actions/workflows/test.yml/badge.svg)](https://github.com/ESoch/kinsmith/actions/workflows/test.yml)
 
 ## What you get
