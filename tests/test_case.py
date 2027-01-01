@@ -85,7 +85,7 @@ class Create(unittest.TestCase):
         case = Case.create(self.folder, "Mine", "Ada Quillfeather").folder
         settings = json.loads((case / ".claude" / "settings.json").read_text(encoding="utf-8"))
         self.assertEqual(list(settings), ["permissions"])
-        self.assertEqual(sorted(settings["permissions"]), ["allow", "ask"])  # ask only narrows what allow gives
+        self.assertEqual(sorted(settings["permissions"]), ["allow", "ask", "deny"])  # the last two only narrow
         self.assertEqual(settings["permissions"]["allow"], ["Bash(./kinsmith *)"])
         self.assertTrue(all(rule.startswith("Bash(./kinsmith ") for rule in settings["permissions"]["ask"]))
 

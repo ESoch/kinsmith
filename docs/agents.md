@@ -47,7 +47,7 @@ Claude's own safety check can stop an agent in the middle of family history work
 
 - It asks whether you trust the folder. Say yes: it is your own folder.
 - The folder's rules tell Codex to ask you before it makes a copy for relatives, exports the tree, or turns on a site you are signed in to. Codex reads them when it starts, so this holds from the next time you start it in the folder, and only for a command written plainly: with a redirection or a variable, as in `./kinsmith export tree.ged 2>&1`, it does not apply them.
-- Codex keeps commands off the internet unless you agree, so it will ask before `./kinsmith save` fetches a page. Say yes to those. There is a switch that stops the asking, `codex -c sandbox_workspace_write.network_access=true`, but it opens more than the internet: every command in the session can then reach programs on your own computer too. If Docker is running, that includes Docker, which can open any of your files. So leave it off, or quit Docker first.
+- Codex keeps commands off the internet unless you agree, so it will ask before `./kinsmith save` fetches a page. Say yes each time, and do not choose to stop being asked: that could let any program called `kinsmith` out of Codex's sandbox. There is a switch that stops the asking, `codex -c sandbox_workspace_write.network_access=true`, but it opens more than the internet: every command in the session can then reach programs on your own computer too. If Docker is running, that includes Docker, which can open any of your files. So leave it off, or quit Docker first.
 - Codex shows the agent only the names of skills. The instructions name the files, so nothing is lost.
 
 ## A newer version

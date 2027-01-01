@@ -198,6 +198,10 @@ class Asking(Setup):
         ):
             self.assertTrue(self.asked(f"{COMMAND} {command}"), command)
 
+    def test_an_agent_cannot_write_another_program_under_the_allowed_name(self):
+        # "./kinsmith" is allowed by name, in whatever folder the agent is. Edit rules cover every tool that writes.
+        self.assertEqual(self.rules()["deny"], ["Edit(/**/kinsmith)"])
+
     def test_ordinary_work_does_not_stop_to_ask(self):
         for command in (
             "next",

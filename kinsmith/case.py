@@ -200,7 +200,7 @@ class Case:
         from . import update  # imports this module
 
         update.give(folder)
-        rules = {"allow": [f"Bash({COMMAND} *)"], "ask": claude_asks()}
+        rules = {"allow": [f"Bash({COMMAND} *)"], "ask": claude_asks(), "deny": ["Edit(/**/kinsmith)"]}
         write(folder / ".claude" / "settings.json", json.dumps({"permissions": rules}) + "\n")
         write(folder / "kinsmith", command_script())
         # Written last: a folder counts as a case only once everything else is in place.
