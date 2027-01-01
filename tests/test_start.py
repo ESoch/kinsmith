@@ -76,6 +76,13 @@ class Instructions(unittest.TestCase):
         self.assertIn("Tell the owner", said)
         self.assertIn("Never fill in `--life deceased`", said)
 
+    def test_the_owner_hears_confirmed_only_of_what_a_second_agent_passed(self):
+        """A researcher rates a finding before anyone has checked it, and that word is not yet the tree's."""
+        text = (START / "skills" / "grow-the-tree" / "SKILL.md").read_text(encoding="utf-8")
+        said = next((line for line in text.splitlines() if line.startswith("- Say how sure")), "")
+        self.assertIn("confirmed or probable only once a second agent has passed it", said)
+        self.assertIn("not checked yet", said)
+
     def test_each_skill_says_what_it_is_for(self):
         for path in START.glob("skills/*/SKILL.md"):
             head = path.read_text(encoding="utf-8").split("---")[1]

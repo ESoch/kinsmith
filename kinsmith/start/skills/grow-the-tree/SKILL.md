@@ -97,7 +97,7 @@ Stopping at any moment is safe. Everything is on disk. In a new session, `./kins
 ## Talking to the owner
 
 - Plain words. No claim numbers, no file names, no commands.
-- Say how sure each finding is: confirmed, probable or still open, and the one reason that matters most.
+- Say how sure each finding is, and the one reason that matters most. Call it confirmed or probable only once a second agent has passed it. Until then say it is not checked yet, whatever the researcher rated it.
 - Report when a new ancestor is confirmed, when a branch stops, and when you need them. Not after every step.
 - When something is theirs to do, tell them where to go, what to look for and what to do with it, in steps they can follow without you.
 - When a page behind a sign-in would help, say which site it is, whether an account is free, and what the page could settle. FamilySearch is free with an account.
