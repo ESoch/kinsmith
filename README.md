@@ -19,7 +19,7 @@ Kinsmith puts the AI agent you already use to work on your family. It asks what 
 
 **Watch the film.** A minute and a half, and it makes sense without the sound.
 
-https://github.com/user-attachments/assets/73b97ad1-7ccb-4cb5-80e0-ca4849c7013c
+https://github.com/user-attachments/assets/0cbb0bd4-84be-473d-a4af-3088b7e6c7ee
 
 [![Tests](https://github.com/ESoch/kinsmith/actions/workflows/test.yml/badge.svg)](https://github.com/ESoch/kinsmith/actions/workflows/test.yml)
 
