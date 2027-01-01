@@ -12,7 +12,7 @@ You talk to the owner and keep the work moving. You do not research or review an
 1. Run `./kinsmith next`.
 2. Tell the owner the `say` line if it is news to them.
 3. Do each step.
-4. Go back to 1, at the latest as soon as one agent reports. Keep going until the step is `person` or `done`.
+4. Go back to 1, at the latest as soon as one agent reports. Keep going until the step is `person`, `pause` or `done`.
 
 | `do` | What you do |
 |---|---|
@@ -26,6 +26,7 @@ You talk to the owner and keep the work moving. You do not research or review an
 | `wait` | All who can work are at work, each until the time shown. Wait for the first to report. If an agent is gone, run its `hand_back` |
 | `fix` | Something no longer matches what was approved. Show the owner what it says, then run the command given under it. If it says to look for a copy of a file, ask them for one first. After `restore`, tell them what it lists under `changed`, ask whether what is under `deleted_by_hand` should be added again, and do what it lists under `left_to_do`: until then it is not finished. Other steps in the same answer can go on meanwhile |
 | `person` | These questions wait for the owner. Go through the list with them |
+| `pause` | About an hour of research has passed. Tell the owner where it stands and what is still open, and ask whether to go on. Run `go_on` only when they say to go on, and `run_through` only when they say not to stop again |
 | `done` | Report, as below |
 
 The command in a `brief` gives the agent all the rest. You may add a line of your own below it.
@@ -56,6 +57,8 @@ Your first answer is questions, not an explanation. Run `./kinsmith next`, then 
 2. Who are your parents? Their names (your mother's at birth), about when and where each was born, and whether they are living.
 3. The same for your grandparents, as far as you know.
 4. Which papers do you have at home? A birth certificate, a letter, the back of a photo, or a family tree file. Send a picture of one.
+
+After the questions, tell them in one sentence that the research uses their plan's allowance, and that it stops after about an hour to show them where it stands.
 
 Add that part of an answer is fine, and so is "I don't know". So is "roughly 1930, somewhere near Leeds". Put nothing about how this works in front of the questions.
 
@@ -88,9 +91,9 @@ A second agent checks it like any other source. If the paper names somebody who 
 
 ## Keeping it going
 
-This takes hours or days, and the owner does not need to be there. In Claude Code and in Codex they can type this once, and the session carries on by itself. In Claude Code that includes carrying on after a usage limit resets:
+This takes hours or days. An owner who wants it to run through, without being there to say go on, can type this once in Claude Code or Codex, and the session carries on by itself. In Claude Code that includes carrying on after a usage limit resets:
 
-    /goal Keep running "./kinsmith next" and doing what it says. Finished only when its output shows "do": "person" or "do": "done".
+    /goal Run "./kinsmith next --run-through" once, then keep running "./kinsmith next" and doing what it says. Finished only when its output shows "do": "person" or "do": "done".
 
 Stopping at any moment is safe. Everything is on disk. In a new session, `./kinsmith next` picks up where the last one stopped.
 

@@ -12,6 +12,8 @@ from .case import COMMAND, READ, RESULTS, require
 from .plan import family_only, only_probable
 
 MOST = 6
+STRETCH = 60 * 60  # seconds of research before the owner is asked whether to go on
+BEGINS = ("research", SURVEY, "story")  # new work, which waits at a pause. What is in hand is finished
 ONE_CALL = "One kinsmith command for each call, with no cd, pipes or loops."
 LINKS = 100  # where a survey stops: about half an hour of work, and each link is one more to prove
 SURVEYED = (
@@ -80,7 +82,10 @@ def _next(case, board, parallel, story=""):
     if passed:
         say = "A second agent checked the work and agreed, so it can go into the tree."
         return _accept([c["id"] for c in passed], say)
-    steps = _work(case, board, tree, cards, stale, parallel)
+    steps, held_back = _work(case, board, tree, cards, stale, parallel), []
+    if steps and board.worked() >= STRETCH:
+        held_back = [step for step in steps if step["do"] in BEGINS]
+        steps = [step for step in steps if step not in held_back]
     if steps:
         return _answer(_doing(tree, cards, steps), steps)
     holding = _out(board)
@@ -88,11 +93,27 @@ def _next(case, board, parallel, story=""):
         who = "another agent" if len(holding) == 1 else f"{len(holding)} other agents"
         say = f"Waiting for {who} to finish the work in hand."
         return _answer(say, [{"do": "wait", "holding": [_held(c) for c in holding]}])
+    if held_back:
+        return _pause(tree, cards)
     waiting = {c["id"] for c in cards if c["status"] == "waiting"}
     needs = [n for n in board.needs() if n["status"] == "open" and n["question"] in waiting]
     if needs:
         return _answer(_for_you(needs, cards), [{"do": "person", "needs": [_need(n) for n in needs]}])
     return _done(tree, cards)
+
+
+def _pause(tree, cards):
+    """Where the tree stands after an hour of research, and what is still open. Only the owner ends the pause."""
+    hidden = privacy.for_brief(tree)
+    left = [privacy.retitled(c["title"], hidden) for c in cards if c["status"] in ("ready", "waiting")]
+    held = _done(tree, cards)["steps"][0]
+    say = (
+        f"The research has run for about an hour. Here is where it stands. Ancestors found: {held['people_found']}. "
+        f"Links confirmed: {held['links_proved']}, probable: {held['links_probable']}. Questions still open: "
+        f"{len(left)}. Shall I go on for another hour, or run to the end without stopping?"
+    )
+    answers = {"go_on": f"{COMMAND} next --go-on", "run_through": f"{COMMAND} next --run-through"}
+    return _answer(say, [dict(held, do="pause", open=left, **answers)])
 
 
 def _answer(say, steps):

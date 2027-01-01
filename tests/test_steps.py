@@ -7,8 +7,10 @@ import shlex
 import shutil
 import subprocess
 import tempfile
+import time
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from kinsmith import cli, coverage, interview, site, steps
 from kinsmith.board import Board
@@ -49,9 +51,9 @@ class Setup(unittest.TestCase):
         t["people"][0].update(born="1862, England")
         self.case.write_tree(t)
 
-    def research(self, step, result="absent", ratings=None):
+    def research(self, step, result="absent", ratings=None, card=None):
         """Do what the brief asks of a researcher."""
-        card = self.board.take(step["agent"], step["question"])
+        card = card or self.board.take(step["agent"], step["question"])
         folder = self.case.folder / "work" / card["folder"]
         rows = json.loads((folder / "attempts.json").read_text())
         for n, row in enumerate(rows):
@@ -84,6 +86,119 @@ class Setup(unittest.TestCase):
                 acts = {"survey": self.look_in_print, "research": self.research, "review": self.review}
                 acts.get(step["do"], lambda s: self.board.accept(s["question"]))(step)
         self.fail("next never said done")
+
+
+class AfterAnHour(Setup):
+    """One "let's start" once ran for five hours. The owner is asked after one, unless they said not to."""
+
+    def later(self, minutes):
+        self.now += minutes * 60
+
+    def step(self, parallel=1):
+        return self.next(parallel)["steps"][0]
+
+    def question(self, minutes):
+        """One question researched, reviewed and accepted, with this long before each of the last two."""
+        self.research(self.step())
+        self.later(minutes)
+        self.review(self.step())
+        self.later(minutes)
+        self.board.accept(self.step()["question"])
+
+    def test_the_pause_comes_after_an_hour_and_not_before(self):
+        self.family()
+        self.question(20)
+        self.later(19)
+        self.assertEqual(self.step()["do"], "research")
+        self.later(2)
+        found = self.next()
+        self.assertEqual([s["do"] for s in found["steps"]], ["pause"])
+        pause = found["steps"][0]
+        self.assertEqual(pause["go_on"], "./kinsmith next --go-on")
+        self.assertEqual(pause["run_through"], "./kinsmith next --run-through")
+        self.assertTrue(pause["open"], "what is still open")
+        for words in ("about an hour", f"Questions still open: {len(pause['open'])}", "Shall I go on"):
+            self.assertIn(words, found["say"])
+        self.assertNotRegex(found["say"], r"kinsmith|\b[PSC]\d")
+        self.assertEqual(self.does(), ["pause"], "it waits for the owner")
+
+    def test_agents_at_work_finish_and_are_reviewed_first(self):
+        self.family()
+        one, two = self.next(2)["steps"]
+        cards = [self.board.take(step["agent"], step["question"], 180) for step in (one, two)]
+        self.later(25)
+        self.research(one, card=cards[0])
+        self.later(25)
+        review = next(s for s in self.next(2)["steps"] if s["do"] == "review")
+        self.review(review)
+        self.later(15)
+        self.assertEqual(self.does(2), ["accept"])
+        self.board.accept(one["question"])
+        found = self.next(2)
+        self.assertEqual([s["do"] for s in found["steps"]], ["wait"], "nothing new is begun")
+        self.research(two, card=cards[1])
+        self.assertEqual(self.does(2), ["review"], "what was handed in is still checked")
+        self.review(self.step(2))
+        self.board.accept(two["question"])
+        found = self.next(2)
+        self.assertEqual([s["do"] for s in found["steps"]], ["pause"])
+        self.assertNotIn("still_out", found)
+
+    def test_going_on_gives_a_full_new_hour(self):
+        self.family()
+        self.question(25)
+        self.later(11)
+        self.assertEqual(self.does(), ["pause"])
+        self.board.go_on()
+        self.assertEqual(self.step()["do"], "research")
+        self.question(20)
+        self.later(19)
+        self.assertEqual(self.step()["do"], "research")
+        self.later(2)
+        self.assertEqual(self.does(), ["pause"])
+
+    def test_an_owner_who_said_to_run_through_is_not_asked(self):
+        self.family()
+        self.board.go_on(through=True)
+        for _ in range(3):
+            self.question(25)
+            self.assertNotEqual(self.step()["do"], "pause")
+        self.board.go_on()  # and they may want the pauses back
+        self.question(25)
+        self.later(11)
+        self.assertEqual(self.does(), ["pause"])
+
+    def test_the_days_a_case_stood_still_do_not_count(self):
+        self.family()
+        self.question(20)
+        self.later(3 * 24 * 60)
+        self.assertEqual(self.step()["do"], "research")
+        self.assertEqual(self.board.worked(), 40 * 60)
+
+    def test_nothing_is_paused_while_the_owner_is_asked_or_when_nothing_is_left(self):
+        with mock.patch.object(steps, "STRETCH", 0):
+            self.assertEqual(self.does(), ["ask"])
+        self.family()
+        self.follow()
+        with mock.patch.object(steps, "STRETCH", 0):
+            self.assertEqual(self.does(), ["done"])
+
+    def test_the_owner_s_two_answers_are_options_of_next(self):
+        def said(*options):
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                self.assertEqual(cli.main(["--case", str(self.case.folder), "next", *options]), 0)
+            return json.loads(out.getvalue())["steps"][0]["do"]
+
+        self.now = int(time.time()) - 70 * 60  # the command goes by the real clock
+        self.family()
+        self.question(25)
+        self.assertEqual(said(), "pause")
+        self.assertEqual(said("--go-on"), "research")
+        self.assertEqual(said(), "research")
+        self.assertEqual(said("--run-through"), "research")
+        with mock.patch.object(steps, "STRETCH", 1):
+            self.assertEqual(said(), "research", "no more pauses, however long it runs")
 
 
 class Order(Setup):
@@ -652,6 +767,7 @@ class Done(Setup):
 
     def test_rounds_that_are_never_finished_end_too(self):
         self.ready()
+        self.board.go_on(through=True)  # more than an hour of rounds, with an owner who does not want to be asked
         for unfinished in (self.put_down, self.research, self.leave):
             with self.subTest(unfinished.__name__):
                 turns, stopped = self.ends(unfinished)

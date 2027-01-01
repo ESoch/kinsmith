@@ -83,6 +83,14 @@ class Instructions(unittest.TestCase):
         self.assertIn("confirmed or probable only once a second agent has passed it", said)
         self.assertIn("not checked yet", said)
 
+    def test_the_owner_is_told_about_the_allowance_and_the_pause(self):
+        text = (START / "skills" / "grow-the-tree" / "SKILL.md").read_text(encoding="utf-8")
+        said = next((part for part in text.split("\n\n") if "allowance" in part), "")
+        self.assertIn("stops after about an hour", said)
+        self.assertIn("| `pause` |", text)
+        goal = next(line for line in text.splitlines() if "/goal " in line)
+        self.assertIn("./kinsmith next --run-through", goal)
+
     def test_each_skill_says_what_it_is_for(self):
         for path in START.glob("skills/*/SKILL.md"):
             head = path.read_text(encoding="utf-8").split("---")[1]

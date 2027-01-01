@@ -65,6 +65,7 @@ HEADINGS = (
 )
 NEEDS = ("open", "order", "ask", "decide")
 BUSY = ("active", "submitted", "passed")
+BREAK = 30 * 60  # a longer gap between two steps in the history was no research: the case stood still
 NO_TREE = {"people": [], "sources": [], "claims": []}  # where the board has no copy that can be used
 A_COPY = "Look for a copy of it, in a backup for example, and put that in its place. Only if there is none, run:"
 KEPT = {  # what a copy on the board has to be. One that is not was damaged, and counts as none
@@ -741,6 +742,21 @@ class Board:
             return False
 
     # The survey. Where it stands is its last entry in the history
+
+    def worked(self):
+        """Seconds of research since the owner last said to go on. None count once they said to run through."""
+        with self.tx() as db:
+            said = self._kept(db, "stretch") or {}
+            steps = "SELECT at FROM history WHERE seq > ? AND action NOT IN ('sync', 'warn') ORDER BY seq"
+            times = [at for (at,) in db.execute(steps, (said.get("after", 0),))] + [self.clock()]
+        gaps = (later - earlier for earlier, later in zip(times, times[1:]))
+        return 0 if said.get("through") else sum(gap for gap in gaps if 0 < gap <= BREAK)
+
+    def go_on(self, through=False):
+        """The owner has said to go on, or with `through` to run to the end without asking again."""
+        with self.tx(shown=False) as db:
+            last = db.execute("SELECT max(seq) FROM history").fetchone()[0] or 0
+            self._keep(db, "stretch", {"after": last, "through": through})
 
     def survey(self):
         with self.tx() as db:

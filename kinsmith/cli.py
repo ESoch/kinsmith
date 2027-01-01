@@ -167,6 +167,9 @@ def parser():
     sub = command("next", "what can happen now, as steps to carry out")
     sub.add_argument("--parallel", type=int, default=1, help="how many agents may be at work, with those already out")
     sub.add_argument("--story", metavar="P2", default="", help="the owner wants a story about this person now")
+    said = sub.add_mutually_exclusive_group()
+    said.add_argument("--go-on", action="store_true", help="the owner saw where it stands and wants more")
+    said.add_argument("--run-through", action="store_true", help="the owner wants no more pauses")
     command("plan", "which records could settle a question, and which were tried", "question")
     command("needs", "what only the owner can do")
 
@@ -820,6 +823,8 @@ def inside(args, case):
         require(not args.let and not args.pictures, "--with and --pictures only go with --share")
         print(f"Built {site.build(case, board)}")
     elif name == "next":
+        if args.go_on or args.run_through:
+            board.go_on(through=args.run_through)
         show(dict(steps.next_steps(case, board, args.parallel, args.story), **update.notice(case.folder)))
     elif name == "plan":
         print(plan(board, args.question))
