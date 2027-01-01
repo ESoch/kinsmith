@@ -105,15 +105,29 @@ def _next(case, board, parallel, story=""):
 def _pause(tree, cards):
     """Where the tree stands after an hour of research, and what is still open. Only the owner ends the pause."""
     hidden = privacy.for_brief(tree)
-    left = [privacy.retitled(c["title"], hidden) for c in cards if c["status"] in ("ready", "waiting")]
+    left = [c for c in cards if c["status"] in ("ready", "waiting") and not only_probable(c, tree)]
     held = _done(tree, cards)["steps"][0]
+    reached, links = _reached(tree), f"Links confirmed: {held['links_proved']}, probable: {held['links_probable']}."
     say = (
-        f"The research has run for about an hour. Here is where it stands. Ancestors found: {held['people_found']}. "
-        f"Links confirmed: {held['links_proved']}, probable: {held['links_probable']}. Questions still open: "
-        f"{len(left)}. Shall I go on for another hour, or run to the end without stopping?"
+        f"The research has run for about an hour. Here is where it stands. Ancestors reached by checked links alone: "
+        f"{reached}. Further names that hang on an unchecked link: {held['people_found'] - reached}. {links} "
+        f"Questions still open: {len(left)}. Shall I go on for another hour, or run to the end without stopping?"
     )
     answers = {"go_on": f"{COMMAND} next --go-on", "run_through": f"{COMMAND} next --run-through"}
-    return _answer(say, [dict(held, do="pause", open=left, **answers)])
+    some = [privacy.retitled(c["title"], hidden) for c in left[:MOST]]
+    return _answer(
+        say, [{**answers, **held, "do": "pause", "people_reached": reached, "open_in_all": len(left), "open": some}]
+    )
+
+
+def _reached(tree):
+    """How many ancestors the starting person is tied to with no unchecked link in between."""
+    alive, above, found = T.living(tree), T.parents(tree), [tree["root"]]
+    for person in found:  # the list grows while it is read
+        for link in above.get(person, ()):
+            if (link["rating"] in T.PROVED or T.settled(link, alive)) and link["other"] not in found:
+                found.append(link["other"])
+    return len(found) - 1
 
 
 def _answer(say, steps):

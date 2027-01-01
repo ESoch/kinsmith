@@ -117,10 +117,45 @@ class AfterAnHour(Setup):
         self.assertEqual(pause["go_on"], "./kinsmith next --go-on")
         self.assertEqual(pause["run_through"], "./kinsmith next --run-through")
         self.assertTrue(pause["open"], "what is still open")
-        for words in ("about an hour", f"Questions still open: {len(pause['open'])}", "Shall I go on"):
+        for words in ("about an hour", f"Questions still open: {pause['open_in_all']}", "Shall I go on"):
             self.assertIn(words, found["say"])
         self.assertNotRegex(found["say"], r"kinsmith|\b[PSC]\d")
         self.assertEqual(self.does(), ["pause"], "it waits for the owner")
+
+    def test_a_probable_link_is_not_told_as_open_and_the_list_stays_short(self):
+        # A link that waits for a better record has an answer. One agent told the owner their own father was open.
+        self.family()
+        step = self.step()
+        card = self.board.take(step["agent"], step["question"])
+        self.board.add_need("open", step["question"], "The marriage page", "It needs a sign-in")
+        self.research(step, ratings=dict.fromkeys(card["claims"], "probable"), card=card)
+        self.review(self.step())
+        self.board.accept(step["question"])
+        self.assertEqual(self.board.card(step["question"])["status"], "waiting")
+        with mock.patch.object(self.board, "worked", return_value=3600), mock.patch.object(steps, "MOST", 1):
+            found = self.next()
+        pause = found["steps"][0]
+        self.assertEqual((pause["do"], len(pause["open"])), ("pause", 1))
+        cards = [c for c in self.board.cards() if c["status"] in ("ready", "waiting")]
+        self.assertEqual(pause["open_in_all"], len(cards) - 1, "all but the probable one")
+        self.assertIn(f"Questions still open: {len(cards) - 1}.", found["say"])
+        self.assertNotIn(card["title"], pause["open"])
+        self.assertLess(list(pause).index("run_through"), list(pause).index("open"), "a long answer may be cut")
+        # In the five hours 116 links were checked, and six ancestors reached: the rest hung on a link that was not
+        known = len(steps.T.Descent(self.case.tree()).nearest) - 1
+        self.assertEqual((pause["people_reached"], pause["people_found"]), (1, known))
+        self.assertIn(
+            f"reached by checked links alone: 1. Further names that hang on an unchecked link: {known - 1}.",
+            found["say"],
+        )
+
+    def test_the_familys_word_about_a_living_child_reaches_their_parent(self):
+        self.family()
+        t = self.case.tree()
+        link = next(c for c in t["claims"] if c["kind"] == "parent" and c["person"] == t["root"])
+        for rating, alive, reached in (("family", True, 1), ("family", False, 0), ("uncertain", True, 0)):
+            with mock.patch.object(steps.T, "living", return_value={t["root"]} if alive else set()):
+                self.assertEqual(steps._reached(dict(t, claims=[dict(link, rating=rating)])), reached, rating)
 
     def test_agents_at_work_finish_and_are_reviewed_first(self):
         self.family()
