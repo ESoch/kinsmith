@@ -1,5 +1,14 @@
 # What has changed
 
+## 0.1.1
+
+- **The research stops after about an hour** and shows you where it stands: how many ancestors are reached by checked links alone, and what is still open. You say whether it goes on, or runs to the end.
+- **You are told when no copies of web pages are being saved,** and what to do about it.
+- A record that lies in the wrong folder is refused with the command that puts it right.
+- Your agent calls a link confirmed or probable only once a second agent has passed it.
+
+Got an older copy? See [A newer version](docs/agents.md#a-newer-version).
+
 ## 0.1.0, an early version
 
 The first version.
