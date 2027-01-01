@@ -24,6 +24,12 @@ TELLING = (
     "record, and a second agent checks it before you see it. If you would rather have none, say so."
 )
 TOLD = {"story": "Being written now", "story-review": "Being checked by a second agent now"}
+OFFLINE = (
+    "No copies of web pages are being saved, because Kinsmith could not reach the internet. Pages on the web change "
+    "and disappear, so this is worth putting right. Check that this computer is online. If your agent app keeps "
+    "commands off the internet, say yes when it asks to let Kinsmith save a page, and if it never asks, tell your "
+    "agent to ask you. Pages already cited can be saved afterwards."
+)
 
 
 def next_steps(case, board, parallel=1, story=""):
@@ -36,6 +42,8 @@ def next_steps(case, board, parallel=1, story=""):
         if any(card["id"] == SURVEY for card in out):
             found["say"] += " An agent is still looking up what is already published."
         found["still_out"] = [_held(card) for card in out]
+    if fetch.untold_offline(case, board):  # only the session that talks to the owner asks for next steps
+        found["say"] = f"{OFFLINE} {found['say']}"
     return found
 
 

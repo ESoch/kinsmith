@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from kinsmith import archives, fetch, index
+from kinsmith import archives, fetch, index, steps
 from kinsmith.board import Board
 from kinsmith.case import Case, Refused
 from tests.family import tree
@@ -504,6 +504,73 @@ class LivingPeople(Setup):
         web = Web({"https://example.org/register": redirect("/people/ilse-quillfeather")})
         self.refused(web, says="living")
         self.assertEqual(len(web.asked), 2)
+
+
+class Offline(Web):
+    """A computer whose commands cannot reach the web: no name is found."""
+
+    def resolve(self, host, port):
+        if host in self.hosts:
+            return self.hosts[host]
+        raise socket.gaierror(8, "nodename nor servname provided, or not known")
+
+
+class NoConnection(Setup):
+    """Only addresses are kept then, and nobody else will tell the owner that."""
+
+    def unreached(self, web, *hosts):
+        for host in hosts:
+            with self.assertRaises(Refused):
+                self.save(web, f"https://{host}/register")
+
+    def say(self):
+        return steps.next_steps(self.case, self.board)["say"]
+
+    def test_the_owner_is_told_once_that_no_copies_are_kept_and_what_to_do(self):
+        usual = self.say()
+        self.unreached(Offline(), "example.org", "example.net", "example.com")
+        said = self.say()
+        self.assertTrue(said.startswith("No copies of web pages are being saved"), said)
+        self.assertIn("could not reach the internet", said)
+        self.assertIn("say yes when it asks", said)
+        self.assertTrue(said.endswith(usual), said)
+        self.assertNotRegex(said[: -len(usual)], r"kinsmith |\./|\b[PSCT]\d")  # nothing only an agent can use
+        self.assertEqual(self.say(), usual)
+        self.unreached(Offline(), "example.edu", "one.example.org", "two.example.net")
+        self.assertEqual(self.say(), usual, "once in a case")
+
+    def test_one_site_that_cannot_be_reached_is_ordinary(self):
+        usual = self.say()
+        self.unreached(Offline(), "example.org", "www.example.org", "example.org", "example.net", "example.net")
+        self.assertEqual(self.say(), usual)
+
+    def test_a_missing_page_or_a_refusal_is_not_a_lack_of_connection(self):
+        usual = self.say()
+        hosts = ("example.org", "example.net", "example.com")
+        for status in (404, 403, 500):
+            self.unreached(Web({f"https://{host}/register": (status, {}, b"no") for host in hosts}), *hosts)
+        self.assertEqual(self.say(), usual)
+
+    def test_any_site_that_answers_starts_the_count_again(self):
+        usual = self.say()
+        there = {"example.info": ["93.184.216.34"]}
+        self.unreached(Offline(), "example.org", "example.net")
+        self.save(Offline(hosts=there), "https://example.info/register")
+        self.unreached(Offline(), "example.com", "example.edu")
+        self.assertEqual(self.say(), usual, "a page was saved in between")
+        self.unreached(Offline({"https://example.info/register": (404, {}, b"no")}, there), "example.info")
+        self.unreached(Offline(), "example.org", "example.net")
+        self.assertEqual(self.say(), usual, "a site answered in between")
+        self.unreached(Offline(), "example.com")
+        self.assertIn("No copies", self.say())
+
+    def test_a_site_that_takes_no_connection_counts_too(self):
+        class Dead(Web):
+            def get(self, host, port, target, address, headers, limit):
+                raise OSError(51, "Network is unreachable")
+
+        self.unreached(Dead(), "example.org", "example.net", "example.com")
+        self.assertIn("No copies of web pages are being saved", self.say())
 
 
 class Network(Setup):

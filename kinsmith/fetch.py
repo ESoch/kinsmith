@@ -65,6 +65,9 @@ MAGIC = (
 )
 
 
+SEVERAL = 3  # sites out of reach before that is not about one site
+
+
 class _Gone(Refused):
     """A site that is not there to be asked, which is not a site that said no."""
 
@@ -190,6 +193,7 @@ class _Visit:
 
     def __init__(self, net, case, board, tree):
         self.net, self.case, self.board, self.tree, self.robots = net, case, board, tree, {}
+        self.answered = False  # whether any site has, so the web can be reached
 
     def check(self, url):
         """(host, port, path with query) of an address that may be asked for."""
@@ -260,6 +264,7 @@ class _Visit:
             except (OSError, http.client.HTTPException) as error:
                 failure = type(error).__name__
                 continue
+            self.answered = True
             # Nothing packed was asked for. Read as it came, a packed robots.txt would look like no rules.
             require(
                 status != 200 or found.get("content-encoding", "identity").lower() == "identity",
@@ -498,6 +503,26 @@ def refusals(case, tree):
     ]
 
 
+def _keep_unreached(case, board, site=None):
+    """Keep which sites could not be reached since one last answered. With no `site`, one just has."""
+    with board.tx():
+        held = requests(case)
+        before = held.get("unreached", [])
+        after = sorted({*before, site}) if site else []
+        if after != before:
+            keep_requests(case, dict(held, unreached=after))
+
+
+def untold_offline(case, board):
+    """Whether the owner is now to be told that no copies are being kept. True once in a case."""
+    with board.tx():
+        held = requests(case)
+        if held.get("told_offline") or len(held.get("unreached", ())) < SEVERAL:
+            return False
+        keep_requests(case, dict(held, told_offline=True))
+        return True
+
+
 def save(case, board, url, citation, copy_of=None, opener=None):
     """Fetch one page into documents/ and add it as a source. Returns the source."""
     net, citation = opener or Net(), citation.strip()
@@ -505,7 +530,17 @@ def save(case, board, url, citation, copy_of=None, opener=None):
     require(citation, "Say what this page is, as a citation")
     tree = case.valid_tree()
     require(not copy_of or any(s["id"] == copy_of for s in tree["sources"]), f"There is no source {copy_of}")
-    final, headers, body = _Visit(net, case, board, tree).fetch(url)
+    visit, missed = _Visit(net, case, board, tree), None
+    try:
+        final, headers, body = visit.fetch(url)
+    except _Gone:
+        missed = urlsplit(url).hostname
+        raise
+    finally:
+        if visit.answered:
+            _keep_unreached(case, board)
+        elif missed:
+            _keep_unreached(case, board, main_address(bare_host(_host(missed))))
     suffix, words = _kind(body, headers.get("content-type", ""))
     # A page is kept as it came, and as words that search can read. The words are the source's file.
     files = [(suffix, body)] + ([(".txt", words)] if words else [])
