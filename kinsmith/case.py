@@ -96,10 +96,17 @@ def codex_rules():
 
 
 def looks_empty(folder):
-    """Holds only a Mac's own file, or what Claude Code writes when told not to ask again about a command."""
+    """Holds only a Mac's own file, or what Claude Code writes when told not to ask again about a command. Only as
+    ordinary files: what a link leads to would be made private along with the family's files."""
+
+    def is_file_named(path, name):
+        return path.name == name and path.is_file() and not path.is_symlink()
+
     for path in folder.iterdir():
-        allowed = path.name == ".claude" and path.is_dir() and not path.is_symlink()
-        if not (allowed and {p.name for p in path.iterdir()} <= {"settings.local.json"}) and path.name != ".DS_Store":
+        if path.name == ".claude" and path.is_dir() and not path.is_symlink():
+            if not all(is_file_named(inside, "settings.local.json") for inside in path.iterdir()):
+                return False
+        elif not is_file_named(path, ".DS_Store"):
             return False
     return True
 
@@ -132,8 +139,9 @@ def command_script():
     if versions:
         program = f"versions={shlex.quote(str(versions))}\n{NEWEST}"
         gone = (
-            "Kinsmith's plugin is not installed any more. Install it again: claude plugin install kinsmith@kinsmith "
-            "(Codex: codex plugin add kinsmith@kinsmith). How: "
+            "Kinsmith's plugin is not installed any more. Install it again: "
+            "claude plugin install kinsmith --marketplace ESoch/kinsmith (Codex: "
+            "codex plugin marketplace add ESoch/kinsmith && codex plugin add kinsmith@kinsmith). How: "
             "https://github.com/ESoch/kinsmith/blob/main/docs/agents.md"
         )
     elif script.is_file():
@@ -176,6 +184,15 @@ class Case:
         require(not folder.exists() or looks_empty(folder), f"{folder} is not empty. Choose a new folder")
         folder.mkdir(parents=True, exist_ok=True)
         folder.chmod(0o700)
+        made = []
+        try:  # first what an app's sandbox may refuse, so that the command can be run again once it is approved
+            for name in (".agents", ".codex"):
+                (folder / name).mkdir(mode=0o700)
+                made.append(folder / name)
+        except OSError:
+            for path in made:
+                path.rmdir()
+            raise
         for name in ("work", "documents"):
             (folder / name).mkdir(mode=0o700)
         write(folder / ".gitignore", "*\n")

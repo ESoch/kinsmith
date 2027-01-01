@@ -334,6 +334,14 @@ class Said(unittest.TestCase):
         ):
             self.assertIn(said, allowed)
 
+    def test_both_pages_say_when_codex_does_not_ask(self):
+        """It reads the folder's rules when it starts, and applies them only to a command written plainly."""
+        for name, start in (("agents.md", "- The folder's rules"), ("design.md", "A new case asks")):
+            lines = (ROOT / "docs" / name).read_text(encoding="utf-8").splitlines()
+            line = next(line for line in lines if line.startswith(start))
+            for words in ("next time", "redirection", "variable"):
+                self.assertIn(words, line, name)
+
     def test_the_case_instructions_say_whose_decision_it_is(self):
         text = (ROOT / "kinsmith" / "start" / "AGENTS.md").read_text(encoding="utf-8")
         self.assertIn("`./kinsmith allow` is the owner's decision", text)

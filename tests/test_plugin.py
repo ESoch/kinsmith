@@ -9,6 +9,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from kinsmith import __version__
 from kinsmith.cli import parser
@@ -18,6 +19,8 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "skills" / "family-tree" / "SKILL.md"
 QUESTION = "What is your full name? If it has changed, the one you were born with too."
 REPOSITORY = "https://github.com/ESoch/kinsmith"
+CLAUDE_INSTALL = "claude plugin install kinsmith --marketplace ESoch/kinsmith"
+CODEX_INSTALL = ("codex plugin marketplace add ESoch/kinsmith", "codex plugin add kinsmith@kinsmith")
 
 
 def manifest(name):
@@ -117,6 +120,41 @@ class EmptyFolder(Folders):
         self.assertIn("is not empty", err)
         self.assertFalse((folder / "tree.json").exists())
 
+    @unittest.skipUnless(os.name == "posix", "needs links and file modes")
+    def test_a_link_or_a_folder_by_a_name_that_does_not_count_stops_it(self):
+        for name in (".DS_Store", ".claude/settings.local.json"):
+            for kind in ("link", "folder"):
+                folder = self.temp / f"{kind}-{name.replace('/', '-')}"
+                (folder / name).parent.mkdir(parents=True)
+                theirs = self.temp / f"theirs-{folder.name}"
+                theirs.write_text("x", encoding="utf-8")
+                theirs.chmod(0o644)
+                (folder / name).symlink_to(theirs) if kind == "link" else (folder / name).mkdir()
+                with self.subTest(name=name, kind=kind):
+                    code, _, err = run("new", folder, "--person", "Ada Quill")
+                    self.assertEqual((code, theirs.stat().st_mode & 0o777), (1, 0o644))
+                    self.assertIn("is not empty", err)
+
+    def new_where_it_may_not_make(self, refused):
+        """As in Codex's sandbox, which refuses .agents and .codex and then asks to run the command again."""
+        folder, mkdir = self.temp / refused[1:], Path.mkdir
+        folder.mkdir()
+
+        def refuse(path, *args, **kwargs):
+            if path.name == refused:
+                raise PermissionError(1, "Operation not permitted", str(path))
+            return mkdir(path, *args, **kwargs)
+
+        with mock.patch.object(Path, "mkdir", refuse):
+            return folder, run("new", folder, "--person", "Ada Quill")
+
+    def test_a_folder_it_may_not_make_leaves_nothing_behind(self):
+        for refused in (".codex", ".agents"):
+            with self.subTest(refused):
+                folder, (code, _, _) = self.new_where_it_may_not_make(refused)
+                self.assertEqual((code, [p.name for p in folder.iterdir()]), (1, []))
+                self.assertEqual(run("new", folder, "--person", "Ada Quill")[0], 0)
+
 
 @unittest.skipUnless(os.name == "posix", "needs a shell")
 class Installed(Folders):
@@ -170,10 +208,17 @@ class Installed(Folders):
         ran = self.kinsmith("next")
         self.assertEqual(ran.returncode, 1)
         self.assertEqual(len(ran.stderr.strip().splitlines()), 1, ran.stderr)
-        for command in ("claude plugin install kinsmith@kinsmith", "codex plugin add kinsmith@kinsmith"):
+        for command in (CLAUDE_INSTALL, " && ".join(CODEX_INSTALL)):  # each works with the marketplace gone
             self.assertIn(command, ran.stderr)
         self.release("0.3.0")
         self.said("check")
+
+    def test_the_page_for_agents_installs_the_same_way(self):
+        page = (ROOT / "docs" / "agents.md").read_text(encoding="utf-8")
+        row = next(line for line in page.splitlines() if line.startswith("| Install |"))
+        for command in (CLAUDE_INSTALL, *CODEX_INSTALL):
+            self.assertIn(f"`{command}`", row)
+        self.assertNotIn("claude plugin marketplace add", row)
 
     def test_an_update_from_a_plugin_says_to_update_the_plugin(self):
         self.start(self.release("0.1.0"))

@@ -25,7 +25,7 @@ Install it once, open an empty folder and say "Let's start my family tree". Your
 
 | | Claude Code | Codex |
 |---|---|---|
-| Install | `claude plugin marketplace add ESoch/kinsmith`<br>`claude plugin install kinsmith@kinsmith` | `codex plugin marketplace add ESoch/kinsmith`<br>`codex plugin add kinsmith@kinsmith` |
+| Install | `claude plugin install kinsmith --marketplace ESoch/kinsmith` | `codex plugin marketplace add ESoch/kinsmith`<br>`codex plugin add kinsmith@kinsmith` |
 | Update | `claude plugin marketplace update kinsmith`<br>`claude plugin update kinsmith@kinsmith` | `codex plugin marketplace upgrade kinsmith`<br>`codex plugin add kinsmith@kinsmith` |
 | Remove | `claude plugin uninstall kinsmith@kinsmith`<br>`claude plugin marketplace remove kinsmith` | `codex plugin remove kinsmith@kinsmith`<br>`codex plugin marketplace remove kinsmith` |
 
@@ -46,13 +46,15 @@ Claude's own safety check can stop an agent in the middle of family history work
     cd ~/my-family && codex
 
 - It asks whether you trust the folder. Say yes: it is your own folder.
-- The folder's rules tell Codex to ask you before it makes a copy for relatives, exports the tree, or turns on a site you are signed in to.
+- The folder's rules tell Codex to ask you before it makes a copy for relatives, exports the tree, or turns on a site you are signed in to. Codex reads them when it starts, so this holds from the next time you start it in the folder, and only for a command written plainly: with a redirection or a variable, as in `./kinsmith export tree.ged 2>&1`, it does not apply them.
 - Codex keeps commands off the internet unless you agree, so it will ask before `./kinsmith save` fetches a page. Say yes to those. There is a switch that stops the asking, `codex -c sandbox_workspace_write.network_access=true`, but it opens more than the internet: every command in the session can then reach programs on your own computer too. If Docker is running, that includes Docker, which can open any of your files. So leave it off, or quit Docker first.
 - Codex shows the agent only the names of skills. The instructions name the files, so nothing is lost.
 
 ## A newer version
 
 **Got a newer version?** From its folder run `scripts/kinsmith --case ~/my-family update`. Instructions you edited are left as they are. With the plugin, update the plugin and then run `./kinsmith update` in your family's folder.
+
+If an older family's folder says Kinsmith is no longer there and to run `bin/kinsmith`, the program has moved: from its folder run `scripts/kinsmith --case FOLDER update`.
 
 ## Sites with a sign-in
 

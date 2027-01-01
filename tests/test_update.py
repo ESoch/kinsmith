@@ -254,6 +254,12 @@ class Documents(unittest.TestCase):
             line = next((line for line in lines if "Got a newer version?" in line), "")
             self.assertRegex(line, r"`scripts/kinsmith --case \S+ update`", name)
 
+    def test_the_agents_page_says_what_to_run_when_an_older_folder_names_the_old_place(self):
+        page = (ROOT / "docs" / "agents.md").read_text(encoding="utf-8")
+        section = page.split("\n## A newer version\n")[1].split("\n## ")[0]
+        line = next((line for line in section.splitlines() if "`bin/kinsmith`" in line), "")
+        self.assertIn("`scripts/kinsmith --case FOLDER update`", line)
+
 
 class OddNames(Cases):
     """Every printed command that carries a path must survive a shell."""
