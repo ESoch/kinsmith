@@ -192,6 +192,9 @@ class Asking(Setup):
             "--case . page --share out",
             "export tree.ged",
             "--case . export tree.ged --living",
+            "-- allow ancestry.com --yes",
+            "-- page --share out",
+            "-- export tree.ged",
         ):
             self.assertTrue(self.asked(f"{COMMAND} {command}"), command)
 

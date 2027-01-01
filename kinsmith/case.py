@@ -80,7 +80,7 @@ def claude_asks():
     anywhere = [f"{command} *{option}*" if option else f"{command} *" for command, option in calls]
     # The later forms catch the same commands with something written before them.
     asks += [ask for ask, (_, option) in zip(anywhere, calls) if option]
-    asks += [f"--case* {ask}" for ask in anywhere]
+    asks += [f"{before} {ask}" for before in ("--case*", "--") for ask in anywhere]
     return [f"Bash({COMMAND} {ask})" for ask in asks]
 
 
