@@ -92,9 +92,10 @@ class Folders(unittest.TestCase):
 
 class EmptyFolder(Folders):
     def new(self, *files):
-        folder = self.temp / "empty"
+        folder = self.temp / f"empty-{len(list(self.temp.iterdir()))}"
         folder.mkdir()
         for name in files:
+            (folder / name).parent.mkdir(parents=True, exist_ok=True)
             (folder / name).write_text("x", encoding="utf-8")
         return folder, run("new", folder, "--person", "Ada Quill")
 
@@ -102,6 +103,13 @@ class EmptyFolder(Folders):
         folder, (code, _, err) = self.new(".DS_Store")
         self.assertEqual(code, 0, err)
         self.assertTrue((folder / "tree.json").is_file())
+
+    def test_what_claude_code_writes_when_told_not_to_ask_again_does_not_stop_it(self):
+        allowed = ".claude/settings.local.json"  # written before the command it allows is run
+        folder, (code, _, err) = self.new(allowed)
+        self.assertEqual(code, 0, err)
+        self.assertTrue((folder / allowed).is_file())
+        self.assertEqual(self.new(".claude/skills/mine.md")[1][0], 1)
 
     def test_anything_else_in_the_folder_still_stops_it(self):
         folder, (code, _, err) = self.new(".DS_Store", ".hidden")

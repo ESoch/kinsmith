@@ -10,7 +10,7 @@ Read [docs/design.md](docs/design.md). The three rules at the top decide every c
 
     python3 scripts/test.py                        # all the tests, several at a time
     python3 scripts/test.py evals.traps.test_traps # the tests of the traps
-    scripts/kinsmith demo                              # the whole process, on an invented family
+    scripts/kinsmith demo                          # the whole process, on an invented family
     scripts/gate.sh                                # everything, from a clean copy of your commit
 
 If you change how a page looks, remake the pictures on the front page. This needs [uv](https://docs.astral.sh/uv/) and Chrome:

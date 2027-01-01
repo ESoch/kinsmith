@@ -4,7 +4,7 @@
 
 **Give your name. Get a family tree you can question.** Open any link and read the record behind it. Open any gap and read why it is empty.
 
-**[Start your own](#start)** with a paid Claude plan, on macOS or Linux. Or try [the invented family below](#in-a-terminal) on your computer.
+**[Start your own](#start)** with a paid Claude plan, on macOS or Linux. Or try [the invented family below](#see-a-wrong-ancestor-ruled-out-first) on your computer.
 
 > **An early version, looking for testers.** Try it on your own family, then [say how it went](https://github.com/ESoch/kinsmith/issues/new?template=tried.yml). Leave names and pictures out.
 
@@ -73,26 +73,31 @@ Double-click `site/index.html` in `my-family` to see your tree. It fills in whil
 
 ### In a terminal
 
-You also need Python 3.9 or later and git. Type these lines in a terminal (Terminal on a Mac). Nothing else needs installing.
+You also need Python 3.9 or later, git and [Claude Code](https://code.claude.com/docs/en/setup). Type these lines in a terminal (Terminal on a Mac). Install Kinsmith once:
 
-    git clone https://github.com/ESoch/kinsmith
-    cd kinsmith
+    claude plugin install kinsmith --marketplace ESoch/kinsmith
 
-**See a wrong ancestor ruled out first,** in an invented family. It takes a few seconds, needs no agent, and prints the address of a family page:
+Then make an empty folder for your family, and start Claude in it:
 
-    scripts/kinsmith demo
-
-`scripts/kinsmith demo --steps` prints every check, attempts to get round the review among them.
-
-**Then your own family.** Kinsmith is tested with [Claude Code](https://code.claude.com/docs/en/setup), and Codex can run it: see [what was tested](docs/agents.md#what-was-tested). It runs on your plan or credit: a plan's limits decide how far one sitting gets, and a long run cost an estimated $40 at API prices.
-
-    scripts/kinsmith new ~/my-family --person "Your Full Name"
+    mkdir ~/my-family
     cd ~/my-family
     claude
 
 Say: **"Let's start my family tree."**
 
-It asks about your parents and grandparents and about papers at home, or reads a family tree file (GEDCOM). Open `site/index.html` in your family's folder and watch the tree fill in. Stop when you like. Later, open the folder and say "carry on".
+It asks your name, then about your parents and grandparents and about papers at home, or reads a family tree file (GEDCOM). Open `site/index.html` in that folder and watch the tree fill in. Stop when you like. Later, open the folder and say "carry on".
+
+It runs on your plan or credit: a plan's limits decide how far one sitting gets, and a long run cost an estimated $40 at API prices. Codex can run Kinsmith too: see [how to install it](docs/agents.md#as-a-plugin) and [what was tested](docs/agents.md#what-was-tested).
+
+### See a wrong ancestor ruled out first
+
+In an invented family. It takes a few seconds, needs no agent, and prints the address of a family page:
+
+    git clone https://github.com/ESoch/kinsmith
+    cd kinsmith
+    scripts/kinsmith demo
+
+`scripts/kinsmith demo --steps` prints every check, attempts to get round the review among them.
 
 ## How it works
 

@@ -95,6 +95,15 @@ def codex_rules():
     )
 
 
+def looks_empty(folder):
+    """Holds only a Mac's own file, or what Claude Code writes when told not to ask again about a command."""
+    for path in folder.iterdir():
+        allowed = path.name == ".claude" and path.is_dir() and not path.is_symlink()
+        if not (allowed and {p.name for p in path.iterdir()} <= {"settings.local.json"}) and path.name != ".DS_Store":
+            return False
+    return True
+
+
 # Run by the case's command before it prints its folder, so that an apostrophe in the path stays inside the quotes.
 QUOTE = r"""folder=$(printf '%s' "$folder" | sed "s/'/'\\\\''/g")"""
 
@@ -164,8 +173,7 @@ class Case:
         folder = Path(folder)
         require(title.strip() and person.strip(), "Give the starting person a name")
         require(not folder.exists() or folder.is_dir(), f"{folder} is a file")
-        looks_empty = not folder.exists() or all(p.name == ".DS_Store" for p in folder.iterdir())  # a Mac's own file
-        require(looks_empty, f"{folder} is not empty. Choose a new folder")
+        require(not folder.exists() or looks_empty(folder), f"{folder} is not empty. Choose a new folder")
         folder.mkdir(parents=True, exist_ok=True)
         folder.chmod(0o700)
         for name in ("work", "documents"):
