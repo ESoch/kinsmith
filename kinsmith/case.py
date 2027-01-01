@@ -17,6 +17,8 @@ LISTS = ("people", "claims", "sources")
 FIELDS = ("record", *WORDS[:3], "read", "result", "finding", "check", "spellings", *WORDS[4:], *LISTS)
 READ = ("original", "copy", "index", "catalogue")
 RESULTS = ("found", "absent", "partial", "unreadable", "blocked")
+# what a paper or a saved page comes as, so that a copy of it can be offered for documents/
+PAPERS = (".txt", ".md", ".pdf", ".jpg", ".jpeg", ".png", ".gif", ".tif", ".tiff", ".webp", ".heic", ".htm", ".html")
 UNTOUCHED = ("query", "locator", "read", "result", "finding", "check", "spellings", "alternative", "limit", "next")
 NOTHING = ("na", "nil", "no", "none", "nothing", "null", "ok", "unknown", "yes")
 SUFFIXES = ("jr", "sr", "junior", "senior", "ii", "iii", "iv")  # not words a search goes by
@@ -264,9 +266,30 @@ class Case:
         """The path of a saved file, which must be a real file in this case's documents folder."""
         path = self.folder / name
         wrong = self.misplaced(name)
-        require(not wrong, f"{name} {wrong}")
+        if wrong:
+            raise Refused(f"{name} {wrong}{self._way_in(path.resolve())}")
         require(path.is_file(), f"{name} is missing. Save it into the documents folder first")
         return no_link(path)
+
+    def _way_in(self, paper):
+        """The end of a refusal for a paper that lies elsewhere in the case: the command that puts a copy in
+        documents/. There is none for what the program or an agent wrote, which is never a source.
+        """
+        if self.folder not in paper.parents or not paper.is_file() or paper.suffix.lower() not in PAPERS:
+            return ""
+        parts = paper.relative_to(self.folder).parts
+        if parts[0] in ("documents", "site", "work", "AGENTS.md", "CLAUDE.md") or any(p[:1] == "." for p in parts):
+            return ""
+        stem, number = "-".join(parts[-2:])[: -len(paper.suffix)], 1
+        copy = self.folder / "documents" / (stem + paper.suffix)
+        while copy.exists() and copy.read_bytes() != paper.read_bytes():  # another folder's file of the same name
+            number += 1
+            copy = copy.with_name(f"{stem}-{number}{paper.suffix}")
+        there = shlex.quote(f"documents/{copy.name}")
+        return (
+            f". Run the same command again with --file {there}, after this one: "
+            f"cp -n -- {shlex.quote(paper.relative_to(self.folder).as_posix())} {there}"
+        )
 
     def document_problems(self, tree):
         """Saved files that are not what they were, as (source ID, what is wrong, how to put it right)."""

@@ -3,6 +3,7 @@
 import json
 import os
 import shlex
+import subprocess
 import unittest
 
 from tests.test_cli import run
@@ -85,6 +86,35 @@ class OwnFiles(Commands):
         for name in ("documents/letter.txt", "documents/census/page.txt"):
             self.ok("add", "source", "A page", "--file", name)
         self.ok("check")
+
+    @unittest.skipUnless(os.name == "posix", "runs cp")
+    def test_a_paper_elsewhere_in_the_case_is_refused_with_the_command_that_puts_it_right(self):
+        (self.documents / "Mum's papers-page 1.txt").write_text("another page 1", encoding="utf-8")
+        for name in ("archive/reg/0006.txt", "archive/Mum's papers/page 1.txt", "question.md", "-scan.jpg"):
+            paper = self.case.folder / name
+            paper.parent.mkdir(parents=True, exist_ok=True)
+            paper.write_text(f"what {name} says", encoding="utf-8")
+            said = self.refused("add", "source", "A page", f"--file={name}").strip()
+            self.assertIn("after this one: ", said)
+            command = shlex.split(said.split("after this one: ")[1])
+            self.assertEqual(command[:3], ["cp", "-n", "--"], said)
+            subprocess.run(command, cwd=self.case.folder, check=True)
+            self.assertIn(f"--file {shlex.quote(command[4])}", said)
+            self.ok("add", "source", "A page", "--file", command[4])
+            self.assertEqual((self.case.folder / command[4]).read_text(encoding="utf-8"), f"what {name} says")
+        kept = (self.documents / "Mum's papers-page 1.txt").read_text(encoding="utf-8")
+        self.assertEqual(kept, "another page 1", "a file with the same name is left as it was")
+        self.ok("check")
+
+    def test_what_the_program_or_an_agent_wrote_is_never_offered_for_copying(self):
+        for name in ("work/q/research.md", "site/index.html", ".claude/notes.md"):
+            (self.case.folder / name).parent.mkdir(parents=True, exist_ok=True)
+            (self.case.folder / name).write_text("ours", encoding="utf-8")
+        ours = ("tree.json", "searches.jsonl", "board.sqlite", "kinsmith", "AGENTS.md", "CLAUDE.md", ".gitignore")
+        for name in (*ours, "work/q/research.md", "site/index.html", ".claude/notes.md", "archive/not-there.txt"):
+            said = self.refused("add", "source", "A page", "--file", name)
+            self.assertIn("is not in documents/", said, name)
+            self.assertNotIn("cp ", said, name)
 
     def test_correcting_a_source_holds_to_the_same(self):
         self.ok("add", "source", "A letter", "--file", "documents/letter.txt")
