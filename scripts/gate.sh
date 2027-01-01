@@ -17,13 +17,13 @@ one='set -e
 "$PY" scripts/test.py
 "$PY" scripts/test.py evals.traps.test_traps
 own=$(mktemp -d); trap "rm -rf \"$own\"" EXIT  # so that two gates at once do not share a file
-"$PY" bin/kinsmith demo "$own/demo" > "$own/demo.txt"; tail -3 "$own/demo.txt"; test -f "$own/demo/site/index.html"'
+"$PY" scripts/kinsmith demo "$own/demo" > "$own/demo.txt"; tail -3 "$own/demo.txt"; test -f "$own/demo/site/index.html"'
 
 for python in ${PYTHONS:-/usr/bin/python3 python3}; do
     echo "== $(uname -s), $python"
     PY=$python sh -c "$one"
 done
-bin/kinsmith demo "$temp/demo" > "$temp/demo.txt" && echo "bin/kinsmith demo: exit 0, $(grep ' steps ' "$temp/demo.txt")"
+scripts/kinsmith demo "$temp/demo" > "$temp/demo.txt" && echo "scripts/kinsmith demo: exit 0, $(grep ' steps ' "$temp/demo.txt")"
 
 if [ "${1:-}" = "--linux" ]; then
     for image in python:3.9-slim python:3-slim; do

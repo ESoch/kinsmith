@@ -6,9 +6,9 @@ A family tree names living people, so a leak here matters even when nothing else
 
 Report it privately, with [this form](https://github.com/ESoch/kinsmith/security/advisories/new). You need a GitHub account.
 
-Do not open a public issue for this. Do not send names, records or pictures from your own tree: `./kinsmith report` prints what is needed without them. If you can, show the problem in the invented family that `bin/kinsmith demo` makes.
+Do not open a public issue for this. Do not send names, records or pictures from your own tree: `./kinsmith report` prints what is needed without them. If you can, show the problem in the invented family that `scripts/kinsmith demo` makes.
 
-Only the newest version gets fixes. Got a newer version? From its folder run `bin/kinsmith --case FOLDER update` to bring your family's folder up to date.
+Only the newest version gets fixes. Got a newer version? From its folder run `scripts/kinsmith --case FOLDER update` to bring your family's folder up to date.
 
 ## What is meant to hold
 

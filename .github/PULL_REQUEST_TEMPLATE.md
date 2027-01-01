@@ -4,7 +4,7 @@
 
 - [ ] `python3 scripts/test.py` passes
 - [ ] `python3 scripts/test.py evals.traps.test_traps` passes
-- [ ] `bin/kinsmith demo` passes
+- [ ] `scripts/kinsmith demo` passes
 - [ ] Examples, tests and screenshots use invented people only. Nothing comes from a real family.
 
 ## If a skill changes

@@ -243,7 +243,7 @@ class Agents:
         return {"model": model, "effort": effort, "usd": self.usd, "ended": "success", "outside": [], "minutes": 0.1}
 
     def kinsmith(self, folder, said, *words):
-        command = [sys.executable, "-B", str(folder / ".kinsmith-tool" / "bin" / "kinsmith"), "--case", str(folder)]
+        command = [sys.executable, "-B", str(folder / ".kinsmith-tool" / "scripts" / "kinsmith"), "--case", str(folder)]
         done = subprocess.run([*command, *words], capture_output=True, text=True)
         said.append(done.stdout + done.stderr)
         return done

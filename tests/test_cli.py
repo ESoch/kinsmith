@@ -182,8 +182,8 @@ class SaidToAPerson(unittest.TestCase):
 
     def test_no_command_says_which_are_for_whom_and_succeeds(self):
         said = "For you: new, demo, page, export, needs, allow, update, report.\n"
-        said += "Your agent uses the rest: bin/kinsmith --help\n"
-        with mock.patch.object(sys, "argv", ["bin/kinsmith"]):
+        said += "Your agent uses the rest: scripts/kinsmith --help\n"
+        with mock.patch.object(sys, "argv", ["scripts/kinsmith"]):
             self.assertEqual(run(), (0, said, ""))
 
     def test_help_lists_the_commands_for_people_first_and_each_has_its_line(self):
@@ -198,16 +198,16 @@ class SaidToAPerson(unittest.TestCase):
         self.assertLessEqual(max(map(len, out.splitlines())), 80, out)
 
     def test_a_mistyped_command_gets_one_line_with_the_nearest_one(self):
-        with mock.patch.object(sys, "argv", ["bin/kinsmith"]):
-            said = "There is no command nwe. Did you mean new? All commands: bin/kinsmith --help\n"
+        with mock.patch.object(sys, "argv", ["scripts/kinsmith"]):
+            said = "There is no command nwe. Did you mean new? All commands: scripts/kinsmith --help\n"
             self.assertEqual(run("nwe", "x"), (2, "", said))
-            said = "There is no command xyzzy. All commands: bin/kinsmith --help\n"
+            said = "There is no command xyzzy. All commands: scripts/kinsmith --help\n"
             self.assertEqual(run("--case", str(self.temp), "xyzzy"), (2, "", said))
 
     def test_the_wrong_folder_says_where_to_go(self):
         said = (
             f"Refused: {self.temp} is not a family's folder. Go to the one you made, or make one from Kinsmith's "
-            'folder: bin/kinsmith new FOLDER --person "FULL NAME"\n'
+            'folder: scripts/kinsmith new FOLDER --person "FULL NAME"\n'
         )
         self.assertEqual(run("--case", str(self.temp), "check"), (1, "", said))
 
@@ -253,7 +253,7 @@ class AsTyped(unittest.TestCase):
         self.assertIn("For you:", self.typed(copied, where).stdout)
 
     def test_from_the_clone(self):
-        self.assert_hints_name("bin/kinsmith", [sys.executable, "bin/kinsmith"], ROOT)
+        self.assert_hints_name("scripts/kinsmith", [sys.executable, "scripts/kinsmith"], ROOT)
 
     def test_from_a_familys_folder(self):
         with tempfile.TemporaryDirectory() as temp:

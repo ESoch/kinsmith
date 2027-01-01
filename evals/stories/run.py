@@ -159,7 +159,7 @@ def judge(folder, data):
 
 def ask(folder, person):
     """What `next` says to do for the story about this person: the step, with its brief."""
-    command = [sys.executable, "-B", str(folder / TOOL / "bin" / "kinsmith"), "--case", str(folder)]
+    command = [sys.executable, "-B", str(folder / TOOL / "scripts" / "kinsmith"), "--case", str(folder)]
     done = subprocess.run([*command, "next", "--story", person], check=True, capture_output=True, text=True)
     return json.loads(done.stdout)["steps"][0]
 

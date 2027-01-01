@@ -99,21 +99,46 @@ def codex_rules():
 QUOTE = r"""folder=$(printf '%s' "$folder" | sed "s/'/'\\\\''/g")"""
 
 
+def versions_folder():
+    """Where a plugin keeps its versions, if this copy is one of them: .../cache/kinsmith/kinsmith. Both apps name
+    each copy after its version and later delete the old ones. None for a clone, a ZIP or an installed package."""
+    home = Path(__file__).resolve().parents[1]
+    numbered = re.fullmatch(r"\d+(\.\d+)*", home.name)
+    return home.parent if numbered and home.parent.name == "kinsmith" and home.parents[2].name == "cache" else None
+
+
+# The highest version there that has the program, so that 0.10.0 comes after 0.9.0.
+NEWEST = """newest=$(for one in "$versions"/*; do
+    if [ -f "$one/scripts/kinsmith" ]; then printf '%s\\n' "${one##*/}"; fi
+done | sort -t. -k1,1n -k2,2n -k3,3n | tail -n 1)
+program=$versions/$newest/scripts/kinsmith
+"""
+
+
 def command_script():
-    """The small script that runs this copy of the program on the folder it stands in."""
-    script = Path(__file__).resolve().parents[1] / "bin" / "kinsmith"
-    if script.is_file():
-        program, there = shlex.quote(str(script)), '[ -f "$program" ]'
-        gone = "Kinsmith is no longer at $program. From its new folder run: bin/kinsmith --case '$folder' update"
+    """The small script that runs this copy of the program, or the plugin's newest, on the folder it stands in."""
+    versions = versions_folder()
+    script = Path(__file__).resolve().parents[1] / "scripts" / "kinsmith"
+    there = '[ -f "$program" ]'
+    if versions:
+        program = f"versions={shlex.quote(str(versions))}\n{NEWEST}"
+        gone = (
+            "Kinsmith's plugin is not installed any more. Install it again: claude plugin install kinsmith@kinsmith "
+            "(Codex: codex plugin add kinsmith@kinsmith). How: "
+            "https://github.com/ESoch/kinsmith/blob/main/docs/agents.md"
+        )
+    elif script.is_file():
+        program = f"program={shlex.quote(str(script))}\n"
+        gone = "Kinsmith is no longer at $program. From its new folder run: scripts/kinsmith --case '$folder' update"
     else:
-        program, there = "kinsmith", 'command -v "$program" >/dev/null'
+        program, there = "program=kinsmith\n", 'command -v "$program" >/dev/null'
         gone = "Kinsmith is not installed any more. Install it again, then run: kinsmith --case '$folder' update"
     return (
         "#!/bin/sh\n"
         "# Kinsmith, AGPL-3.0-only with an additional permission: see LICENSE and ADDITIONAL-PERMISSION.md at "
         "https://github.com/ESoch/kinsmith\n"
         "# Runs Kinsmith on this folder. If you move the program, run its update command on this folder.\n"
-        f'program={program}\nfolder=$(CDPATH= cd -- "$(dirname "$0")" && pwd)\n'
+        f'{program}folder=$(CDPATH= cd -- "$(dirname "$0")" && pwd)\n'
         f'{there} || {{ {QUOTE}; printf "%s\\n" "{gone}" >&2; exit 1; }}\n'
         'export KINSMITH_TYPED="$0"\n'  # so that a hint can name the command the way it was typed
         'exec "$program" --case "$folder" "$@"\n'
@@ -126,7 +151,7 @@ class Case:
         require(
             (self.folder / "tree.json").is_file() or (self.folder / "board.sqlite").is_file(),
             f"{self.folder} is not a family's folder. Go to the one you made, or make one from Kinsmith's folder: "
-            'bin/kinsmith new FOLDER --person "FULL NAME"',
+            'scripts/kinsmith new FOLDER --person "FULL NAME"',
         )
         if os.name == "posix":  # a private folder keeps everything inside it private
             require(
@@ -139,7 +164,8 @@ class Case:
         folder = Path(folder)
         require(title.strip() and person.strip(), "Give the starting person a name")
         require(not folder.exists() or folder.is_dir(), f"{folder} is a file")
-        require(not folder.exists() or not any(folder.iterdir()), f"{folder} is not empty. Choose a new folder")
+        looks_empty = not folder.exists() or all(p.name == ".DS_Store" for p in folder.iterdir())  # a Mac's own file
+        require(looks_empty, f"{folder} is not empty. Choose a new folder")
         folder.mkdir(parents=True, exist_ok=True)
         folder.chmod(0o700)
         for name in ("work", "documents"):

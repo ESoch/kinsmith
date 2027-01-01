@@ -1,0 +1,14 @@
+{
+  "name": "kinsmith",
+  "description": "Kinsmith, from its own repository.",
+  "owner": {
+    "name": "ESoch"
+  },
+  "plugins": [
+    {
+      "name": "kinsmith",
+      "source": "./",
+      "description": "Build a sourced family tree with the AI agent you already use."
+    }
+  ]
+}

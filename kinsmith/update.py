@@ -143,14 +143,14 @@ def _command(folder):
 def _compared(folder):
     """Which copy of the program the case was compared with. That copy cannot know of a newer one elsewhere."""
     home = Path(__file__).resolve().parents[1]
-    if (home / "bin" / "kinsmith").is_file():
-        step, program = "From its folder", "bin/kinsmith"
+    there = f"--case {shlex.quote(str(folder))} update"
+    if cases.versions_folder():  # the family's own command already runs the plugin's newest
+        step = f"Update the plugin, then run: {COMMAND} update"
+    elif (home / "scripts" / "kinsmith").is_file():
+        step = f"From its folder run: scripts/kinsmith {there}"
     else:
-        step, program = "Install it, then", "kinsmith"
-    return [
-        f"Compared with Kinsmith {__version__} in {home}",
-        f"Got a newer version? {step} run: {program} --case {shlex.quote(str(folder))} update",
-    ]
+        step = f"Install it, then run: kinsmith {there}"
+    return [f"Compared with Kinsmith {__version__} in {home}", f"Got a newer version? {step}"]
 
 
 def run(folder):

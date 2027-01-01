@@ -267,7 +267,7 @@ class Demo(unittest.TestCase):
         self.assertIn('"done"', run("--case", self.folder, "next")[1])
 
     def test_the_command_it_ends_with_can_be_run(self):
-        self.assertIn('Start your own:  bin/kinsmith new FOLDER --person "FULL NAME"', self.said)
+        self.assertIn('Start your own:  scripts/kinsmith new FOLDER --person "FULL NAME"', self.said)
 
     def test_it_shows_each_part_with_its_count_and_no_single_step(self):
         counts = [int(n) for n in re.findall(r"^  \S.*? +(\d+) steps$", self.said, re.M)]

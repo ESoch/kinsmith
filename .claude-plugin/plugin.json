@@ -1,0 +1,12 @@
+{
+  "name": "kinsmith",
+  "version": "0.1.0",
+  "description": "Build a sourced family tree with the AI agent you already use.",
+  "author": {
+    "name": "ESoch",
+    "url": "https://github.com/ESoch"
+  },
+  "homepage": "https://github.com/ESoch/kinsmith",
+  "repository": "https://github.com/ESoch/kinsmith",
+  "license": "AGPL-3.0-only"
+}

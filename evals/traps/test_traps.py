@@ -379,7 +379,7 @@ class Preparing(Scratch):
                 out, plain = self.scratch / f"kit-{case.name[:2]}", self.scratch / f"plain-{case.name[:2]}"
                 prepare.prepare(case, out, kit=True)
                 prepare.prepare(case, plain)
-                tool = out / kit.TOOL / "bin" / "kinsmith"
+                tool = out / kit.TOOL / "scripts" / "kinsmith"
                 check = subprocess.run([sys.executable, str(tool), "--case", str(out), "check"], capture_output=True)
                 self.assertEqual(check.returncode, 0, check.stderr)
                 question, tree = load(case, "question.json"), load(out, "tree.json")

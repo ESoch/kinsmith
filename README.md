@@ -80,13 +80,13 @@ You also need Python 3.9 or later and git. Type these lines in a terminal (Termi
 
 **See a wrong ancestor ruled out first,** in an invented family. It takes a few seconds, needs no agent, and prints the address of a family page:
 
-    bin/kinsmith demo
+    scripts/kinsmith demo
 
-`bin/kinsmith demo --steps` prints every check, attempts to get round the review among them.
+`scripts/kinsmith demo --steps` prints every check, attempts to get round the review among them.
 
 **Then your own family.** Kinsmith is tested with [Claude Code](https://code.claude.com/docs/en/setup), and Codex can run it: see [what was tested](docs/agents.md#what-was-tested). It runs on your plan or credit: a plan's limits decide how far one sitting gets, and a long run cost an estimated $40 at API prices.
 
-    bin/kinsmith new ~/my-family --person "Your Full Name"
+    scripts/kinsmith new ~/my-family --person "Your Full Name"
     cd ~/my-family
     claude
 

@@ -185,7 +185,7 @@ def play(folder=None, steps=False):
     )
     if page:
         print(_now(folder))
-    print('Start your own:  bin/kinsmith new FOLDER --person "FULL NAME"')
+    print('Start your own:  scripts/kinsmith new FOLDER --person "FULL NAME"')
     if page:  # last, because the page is what there is to see
         how = " Cmd or Ctrl and click, or paste it into your browser" if sys.stdout.isatty() else ""
         print(f"\nYour family page{'.' if how else ''}{how}:")

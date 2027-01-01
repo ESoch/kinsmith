@@ -18,8 +18,8 @@ class Kit:
         shutil.copytree(
             ROOT / "kinsmith", self.tool / "kinsmith", ignore=shutil.ignore_patterns("__pycache__", "*.pyc")
         )
-        (self.tool / "bin").mkdir()
-        shutil.copy2(ROOT / "bin" / "kinsmith", self.tool / "bin" / "kinsmith")
+        (self.tool / "scripts").mkdir()
+        shutil.copy2(ROOT / "scripts" / "kinsmith", self.tool / "scripts" / "kinsmith")
         stage = self.folder / ".new-case"
         self._call("new", str(stage), "--person", person)
         for path in stage.iterdir():
@@ -27,7 +27,7 @@ class Kit:
         stage.rmdir()
 
     def _call(self, *words):
-        command = [sys.executable, "-B", str(self.tool / "bin" / "kinsmith"), *words]
+        command = [sys.executable, "-B", str(self.tool / "scripts" / "kinsmith"), *words]
         return subprocess.run(command, check=True, capture_output=True, text=True).stdout
 
     def run(self, *words):

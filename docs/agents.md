@@ -40,7 +40,7 @@ Claude's own safety check can stop an agent in the middle of family history work
 
 ## A newer version
 
-**Got a newer version?** From its folder run `bin/kinsmith --case ~/my-family update`. Instructions you edited are left as they are.
+**Got a newer version?** From its folder run `scripts/kinsmith --case ~/my-family update`. Instructions you edited are left as they are.
 
 ## Sites with a sign-in
 

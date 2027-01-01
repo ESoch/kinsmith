@@ -27,7 +27,7 @@ def command_in(line, after):
 def copy_of_kit(folder):
     """Another download of the program, somewhere else."""
     ignore = shutil.ignore_patterns("__pycache__")
-    for name in ("kinsmith", "bin"):
+    for name in ("kinsmith", "scripts"):
         shutil.copytree(ROOT / name, folder / name, ignore=ignore)
     return folder
 
@@ -145,9 +145,9 @@ class Updating(Cases):
 
     def test_the_command_is_pointed_at_this_program(self):
         command = self.case / "kinsmith"
-        command.write_text('#!/bin/sh\nexec /nowhere/bin/kinsmith "$@"\n', encoding="utf-8")
+        command.write_text('#!/bin/sh\nexec /nowhere/scripts/kinsmith "$@"\n', encoding="utf-8")
         self.assertIn("now runs this copy of the program", self.kp("update"))
-        self.assertIn(str(ROOT / "bin" / "kinsmith"), self.text("kinsmith"))
+        self.assertIn(str(ROOT / "scripts" / "kinsmith"), self.text("kinsmith"))
         ran = subprocess.run([str(command), "check"], capture_output=True, text=True)
         self.assertEqual(ran.returncode, 0, ran.stderr)
         if os.name == "posix":
@@ -210,7 +210,7 @@ class ProgramGone(Cases):
     def test_the_command_says_in_one_line_what_to_do(self):
         tool = copy_of_kit(self.temp / "tool's copy")
         case = self.temp / "Gran's family"
-        subprocess.run([str(tool / "bin" / "kinsmith"), "new", str(case), "--person", "Ada"], check=True,
+        subprocess.run([str(tool / "scripts" / "kinsmith"), "new", str(case), "--person", "Ada"], check=True,
                        capture_output=True)  # fmt: skip
         shutil.rmtree(tool)
         ran = subprocess.run(["./kinsmith", "next"], cwd=case, capture_output=True, text=True)
@@ -219,7 +219,7 @@ class ProgramGone(Cases):
         for words in ("no longer", str(tool)):
             self.assertIn(words, ran.stderr)
         repair = command_in(ran.stderr.strip(), "run: ")
-        self.assertEqual(repair, ["bin/kinsmith", "--case", str(case), "update"])
+        self.assertEqual(repair, ["scripts/kinsmith", "--case", str(case), "update"])
         done = subprocess.run(repair, cwd=copy_of_kit(self.temp / "new copy"), capture_output=True, text=True)
         self.assertEqual(done.returncode, 0, done.stderr)
         again = subprocess.run(["./kinsmith", "check"], cwd=case, capture_output=True, text=True)
@@ -238,13 +238,13 @@ class AnotherCopy(Cases):
         self.assertIn(f"Compared with Kinsmith {__version__} in {ROOT}", said)
         line = next(line for line in said.splitlines() if line.startswith("Got a newer version?"))
         command = command_in(line, "run: ")
-        self.assertEqual(command, ["bin/kinsmith", "--case", str(case), "update"])
+        self.assertEqual(command, ["scripts/kinsmith", "--case", str(case), "update"])
 
         ran = subprocess.run(command, cwd=newer, capture_output=True, text=True)
         self.assertEqual(ran.returncode, 0, ran.stderr)
         self.assertIn(f"in {newer}", ran.stdout)
         self.assertIn("One new rule.", (case / "AGENTS.md").read_text(encoding="utf-8"))
-        self.assertIn(str(newer / "bin" / "kinsmith"), (case / "kinsmith").read_text(encoding="utf-8"))
+        self.assertIn(str(newer / "scripts" / "kinsmith"), (case / "kinsmith").read_text(encoding="utf-8"))
 
 
 class Documents(unittest.TestCase):
@@ -252,7 +252,7 @@ class Documents(unittest.TestCase):
         for name in ("docs/agents.md", "SECURITY.md"):
             lines = (ROOT / name).read_text(encoding="utf-8").splitlines()
             line = next((line for line in lines if "Got a newer version?" in line), "")
-            self.assertRegex(line, r"`bin/kinsmith --case \S+ update`", name)
+            self.assertRegex(line, r"`scripts/kinsmith --case \S+ update`", name)
 
 
 class OddNames(Cases):

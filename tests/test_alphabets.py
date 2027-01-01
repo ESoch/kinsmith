@@ -75,7 +75,7 @@ class RepeatedLetters(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         folder = Path(temp.name)
         (folder / "family.ged").write_text(FAMILY, encoding="utf-8")
-        kinsmith, case = str(ROOT / "bin" / "kinsmith"), str(folder / "case")
+        kinsmith, case = str(ROOT / "scripts" / "kinsmith"), str(folder / "case")
         self.run_python(kinsmith, "new", case, "--person", "Ada Quillfeather", cwd=folder)
         for command in (["import", "family.ged"], ["export", "out.ged"], ["page", "--share", "copy"]):
             with self.subTest(command=command[0]):

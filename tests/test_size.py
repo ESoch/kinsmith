@@ -11,7 +11,7 @@ from pathlib import Path
 from kinsmith import plan
 from kinsmith import tree as T
 
-KINSMITH = Path(__file__).resolve().parent.parent / "bin" / "kinsmith"
+KINSMITH = Path(__file__).resolve().parent.parent / "scripts" / "kinsmith"
 LIMIT = 60  # seconds for one command: generous, since each takes a second or two at most
 
 
