@@ -19,6 +19,18 @@ On 30 December 2026, all on macOS:
 - **Codex CLI 0.180:** one question, on an invented family with its records on disk. Codex gave the research and the review to two separate agents, found the right father although the family's own book named another, and the folder passed `./kinsmith check`. It was not tried with the interview or with research on the web.
 - **Other agents:** not tried. On Linux the program's own tests pass, but no agent was run there.
 
+## As a plugin
+
+Install it once, open an empty folder and say "Let's start my family tree". Your family is made in that folder. Type these in a terminal.
+
+| | Claude Code | Codex |
+|---|---|---|
+| Install | `claude plugin marketplace add ESoch/kinsmith`<br>`claude plugin install kinsmith@kinsmith` | `codex plugin marketplace add ESoch/kinsmith`<br>`codex plugin add kinsmith@kinsmith` |
+| Update | `claude plugin marketplace update kinsmith`<br>`claude plugin update kinsmith@kinsmith` | `codex plugin marketplace upgrade kinsmith`<br>`codex plugin add kinsmith@kinsmith` |
+| Remove | `claude plugin uninstall kinsmith@kinsmith`<br>`claude plugin marketplace remove kinsmith` | `codex plugin remove kinsmith@kinsmith`<br>`codex plugin marketplace remove kinsmith` |
+
+Your family's `./kinsmith` runs the newest version the plugin has. After an update, `./kinsmith update` brings the folder's instructions up to date. Removing the plugin leaves your family's folder as it is. Its `./kinsmith` stops once the app has deleted the plugin's files, which Codex does at once and Claude Code later, and then says how to install it again.
+
 ## Claude Code
 
     cd ~/my-family && claude
@@ -40,7 +52,7 @@ Claude's own safety check can stop an agent in the middle of family history work
 
 ## A newer version
 
-**Got a newer version?** From its folder run `scripts/kinsmith --case ~/my-family update`. Instructions you edited are left as they are.
+**Got a newer version?** From its folder run `scripts/kinsmith --case ~/my-family update`. Instructions you edited are left as they are. With the plugin, update the plugin and then run `./kinsmith update` in your family's folder.
 
 ## Sites with a sign-in
 
