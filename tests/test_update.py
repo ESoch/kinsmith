@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import shlex
 import shutil
 import subprocess
@@ -8,12 +9,14 @@ import unittest
 from pathlib import Path
 
 from kinsmith import __version__
+from kinsmith import case as cases
 from kinsmith.case import START, digest
 from tests.test_cli import run
 
 ROOT = Path(__file__).resolve().parents[1]
 REVIEW = "skills/evidence-review/SKILL.md"
 RECORD = ".kinsmith.json"
+CODEX = ".codex/rules/kinsmith.rules"
 
 
 def command_in(line, after):
@@ -49,6 +52,8 @@ class Cases(unittest.TestCase):
         return (self.case / name).read_text(encoding="utf-8")
 
     def kit(self, name):
+        if name == CODEX:  # written by the program, from its list of what the owner decides
+            return cases.codex_rules()
         source = START / name.split("/", 1)[1] if name.startswith(".") else START / name
         return source.read_text(encoding="utf-8")
 
@@ -104,6 +109,22 @@ class Updating(Cases):
             self.assertRegex(said, r"(?s)Left as you have them.*CLAUDE\.md")
             self.assertEqual(self.text("CLAUDE.md"), "My own words.\n")
         self.assertIsNone(self.notice())
+
+    def test_a_folder_made_by_an_older_version_gets_the_rules_for_codex(self):
+        shutil.rmtree(self.case / ".codex", ignore_errors=True)
+        record = self.record()
+        record["files"].pop(CODEX, None)
+        (self.case / RECORD).write_text(json.dumps(record), encoding="utf-8")
+        self.assertIsNotNone(self.notice())
+        self.assertRegex(self.kp("update"), rf"(?s)Added:.*{re.escape(CODEX)}")
+        self.assertIn('decision="prompt"', self.text(CODEX))
+        self.assertIsNone(self.notice())
+
+    def test_rules_for_codex_that_the_owner_edited_are_kept(self):
+        (self.case / CODEX).parent.mkdir(parents=True, exist_ok=True)
+        (self.case / CODEX).write_text("# My own rules.\n", encoding="utf-8")
+        self.assertRegex(self.kp("update"), rf"(?s)Left as you have them.*{re.escape(CODEX)}")
+        self.assertEqual(self.text(CODEX), "# My own rules.\n")
 
     def test_an_edited_file_is_named_again_when_the_kit_changes_again(self):
         self.given_earlier("CLAUDE.md")

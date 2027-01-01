@@ -27,6 +27,7 @@ def shipped():
         if path.is_file() and path.name != ".DS_Store":
             for home in SKILLS:
                 files[home + path.relative_to(start / "skills").as_posix()] = path.read_text(encoding="utf-8")
+    files[".codex/rules/kinsmith.rules"] = cases.codex_rules()
     return files
 
 

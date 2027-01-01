@@ -34,7 +34,7 @@ from . import (
     update,
 )
 from .board import CORRECT, NEEDS, Board
-from .case import COMMAND, Case, Refused, digest, require, untouched, write
+from .case import COMMAND, OWNERS_CALL, Case, Refused, digest, require, untouched, write
 from .plan import family_only
 from .unread import NO_COUNTRY
 
@@ -394,7 +394,7 @@ def outside(args):
     if args.command == "new":
         case = Case.create(args.folder, args.title or f"The family of {args.person}", args.person)
         there = shlex.quote(str(case.folder))
-        print(f"Started {case.folder}\nNext:  cd {there}\n       claude")
+        print(f"Started {case.folder}\nNext:  cd {there}\n       claude   (or: codex)")
         print("Say:   Let's start my family tree.")
     elif args.command == "demo":
         from . import demo
@@ -905,6 +905,17 @@ def readable(args):
             )
 
 
+def as_words(command, typed_words):
+    """An owner's choice written as --share=FOLDER is one word, and Codex's rules could not see into it to ask."""
+    if command in OWNERS_CALL:
+        for option in ("--case", *OWNERS_CALL["page"]):
+            require(
+                not any(word.startswith(f"{option}=") for word in typed_words),
+                f"Write {option} and what follows it as two words, with a space instead of =. Only then can your "
+                "agent's app ask you first",
+            )
+
+
 def main(argv=None):
     if os.name == "posix":
         os.umask(0o077)
@@ -914,6 +925,7 @@ def main(argv=None):
         return 0
     try:
         readable(args)
+        as_words(args.command, sys.argv[1:] if argv is None else argv)
         done = outside(args)
         return done if done is not False else inside(args, find_case(args.case))
     except Refused as error:

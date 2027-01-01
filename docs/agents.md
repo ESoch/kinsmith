@@ -34,6 +34,7 @@ Claude's own safety check can stop an agent in the middle of family history work
     cd ~/my-family && codex
 
 - It asks whether you trust the folder. Say yes: it is your own folder.
+- The folder's rules tell Codex to ask you before it makes a copy for relatives, exports the tree, or turns on a site you are signed in to.
 - Codex keeps commands off the internet unless you agree, so it will ask before `./kinsmith save` fetches a page. To allow it for one session, start it with `codex -c sandbox_workspace_write.network_access=true`. That opens the internet to every command in the session, so leave it off if you would rather be asked.
 - Codex shows the agent only the names of skills. The instructions name the files, so nothing is lost.
 

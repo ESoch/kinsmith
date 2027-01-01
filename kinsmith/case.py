@@ -68,17 +68,31 @@ def write(path, text):
 
 COMMAND = "./kinsmith"  # what every agent is told to run. Each case has its own
 RESTORE = f"Put it back with: {COMMAND} restore"
-# What only the owner decides. Claude Code reads ask rules before allow rules, so an agent has to ask first.
-# The later forms catch the same commands with something written before them.
-OWNERS_CALL = (
-    "allow *",
-    "page --share *",
-    "export *",
-    "page *--share*",
-    "--case* allow *",
-    "--case* page *--share*",
-    "--case* export *",
-)
+# What only the owner decides: a command, and where only part of it is theirs, its options. The first option is the
+# one that makes it theirs. The program refuses the others without it.
+OWNERS_CALL = {"allow": (), "page": ("--share", "--with", "--pictures"), "export": ()}
+
+
+def claude_asks():
+    """Claude Code reads ask rules before allow rules, so an agent has to ask first. In its rules * is any text."""
+    calls = [(command, options[0] if options else "") for command, options in OWNERS_CALL.items()]
+    asks = [" ".join(filter(None, (command, option, "*"))) for command, option in calls]
+    anywhere = [f"{command} *{option}*" if option else f"{command} *" for command, option in calls]
+    # The later forms catch the same commands with something written before them.
+    asks += [ask for ask, (_, option) in zip(anywhere, calls) if option]
+    asks += [f"--case* {ask}" for ask in anywhere]
+    return [f"Bash({COMMAND} {ask})" for ask in asks]
+
+
+def codex_rules():
+    """The same for Codex. Its rules match whole words from the start, so each of the options is named, and
+    anything written before the command asks."""
+    starts = [[command, list(options)] if options else [command] for command, options in OWNERS_CALL.items()]
+    why = "Only the owner decides this. Ask them first."
+    return "# What only the owner decides. Codex asks before it runs one of these.\n" + "".join(
+        f'prefix_rule(pattern={json.dumps([COMMAND, *start])}, decision="prompt", justification="{why}")\n'
+        for start in [*starts, ["--case"], ["--"]]
+    )
 
 
 # Run by the case's command before it prints its folder, so that an apostrophe in the path stays inside the quotes.
@@ -135,7 +149,7 @@ class Case:
         from . import update  # imports this module
 
         update.give(folder)
-        rules = {"allow": [f"Bash({COMMAND} *)"], "ask": [f"Bash({COMMAND} {owners})" for owners in OWNERS_CALL]}
+        rules = {"allow": [f"Bash({COMMAND} *)"], "ask": claude_asks()}
         write(folder / ".claude" / "settings.json", json.dumps({"permissions": rules}) + "\n")
         write(folder / "kinsmith", command_script())
         # Written last: a folder counts as a case only once everything else is in place.

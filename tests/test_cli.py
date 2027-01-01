@@ -178,7 +178,7 @@ class SaidToAPerson(unittest.TestCase):
     def test_new_says_where_to_go_what_to_start_and_what_to_say(self):
         _, next_, agent, say = self.new().splitlines()
         self.assertEqual(shlex.split(next_.partition("Next:")[2]), ["cd", str(self.folder)])
-        self.assertEqual((agent, say), ("       claude", "Say:   Let's start my family tree."))
+        self.assertEqual((agent, say), ("       claude   (or: codex)", "Say:   Let's start my family tree."))
 
     def test_no_command_says_which_are_for_whom_and_succeeds(self):
         said = "For you: new, demo, page, export, needs, allow, update, report.\n"

@@ -1,7 +1,9 @@
 """The owner, and nobody else, says a site may be read in their own browser. Off until then."""
 
+import itertools
 import json
 import re
+import shlex
 import socket
 import unittest
 from datetime import date
@@ -10,6 +12,7 @@ from unittest import mock
 
 from kinsmith import archives
 from kinsmith.case import COMMAND, Refused
+from kinsmith.cli import parser
 from tests.family import told
 from tests.test_cli import run
 from tests.test_steps import Setup
@@ -210,6 +213,94 @@ class Asking(Setup):
         ):
             self.assertEqual(run(*args)[0], 2, args)
         self.assertFalse((self.case.folder / "x").exists())
+
+
+def prefix_matches(pattern, words):
+    """Codex's reading of a prefix rule: whole words, in order, from the start. A list is a choice of words."""
+    return len(words) >= len(pattern) and all(
+        word in (part if isinstance(part, list) else [part]) for part, word in zip(pattern, words)
+    )
+
+
+def every_order(options):
+    """Any of these options, none or all, in every order."""
+    for size in range(len(options) + 1):
+        for chosen in itertools.permutations(options, size):
+            yield [word for option in chosen for word in option]
+
+
+def options_of(command):
+    commands = next(action for action in parser()._actions if action.dest == "command")
+    return [action for action in commands.choices[command]._actions if action.dest != "help"]
+
+
+class AskingCodex(Setup):
+    """Codex asks before the same commands. It reads the folder's own rules."""
+
+    def rules(self):
+        path = self.case.folder / ".codex" / "rules" / "kinsmith.rules"
+        self.assertTrue(path.is_file(), "a new folder has no rules for Codex")
+        found = re.findall(r'^prefix_rule\(pattern=(.+), decision="(\w+)"', path.read_text(encoding="utf-8"), re.M)
+        return [(json.loads(pattern), decision) for pattern, decision in found]
+
+    def asked(self, words):
+        return any(decision == "prompt" and prefix_matches(pattern, words) for pattern, decision in self.rules())
+
+    def assert_asked(self, args):
+        parser().parse_args(args)  # an order the command line does accept
+        for before in ([], ["--case", "."]):
+            self.assertTrue(self.asked([COMMAND, *before, *args]), [*before, *args])
+
+    def test_codex_asks_before_a_copy_for_relatives_in_every_order_of_options(self):
+        options = [["--share", "out"], ["--with", "S1", "S2"], ["--pictures", "S3"]]
+        named = {word for option in options for word in option if word.startswith("--")}
+        self.assertEqual({o for action in options_of("page") for o in action.option_strings}, named)
+        for args in every_order(options):
+            if "--share" in args:
+                self.assert_asked(["page", *args])
+
+    def test_codex_asks_before_an_export_or_a_site_is_allowed(self):
+        for args in every_order([["--living"], ["--version", "7.0"], ["--with", "S1"]]):
+            self.assert_asked(["export", "tree.ged", *args])
+        for args in (["ancestry.com"], ["ancestry.com", "--yes"], ["--yes", "ancestry.com"], ["--no", "ancestry.com"]):
+            self.assert_asked(["allow", *args])
+
+    def test_codex_asks_when_two_dashes_come_before_the_command(self):  # newer Pythons take them
+        for words in (["allow", "ancestry.com"], ["export", "tree.ged"], ["page", "--share", "out"]):
+            self.assertTrue(self.asked([COMMAND, "--", *words]), words)
+
+    def test_codex_does_not_stop_to_ask_about_ordinary_work(self):
+        for command in (
+            "next",
+            "page",
+            "brief P1",
+            "check",
+            "update",
+            "lookup P2 --for birth",
+            "save https://example.org/a --citation 'A page'",
+            "search export",
+            "add claim parent P1 P2 --role father --with P1-father --summary 'page --share'",
+        ):
+            self.assertFalse(self.asked([COMMAND, *shlex.split(command)]), command)
+
+    def test_an_owners_choice_is_refused_when_a_value_is_joined_to_its_option(self):
+        """No rule that matches whole words can see into one, so Codex would not ask."""
+        folder = str(self.case.folder)
+        out = self.case.folder.parent / "joined"
+        for args in (
+            ("--case", folder, "page", f"--share={out}"),
+            ("--case", folder, "page", "--with=S1", "--share", str(out)),
+            ("--case", folder, "page", "--pictures=S1", "--share", str(out)),
+            (f"--case={folder}", "page", "--share", str(out)),
+            (f"--case={folder}", "export", str(out)),
+            (f"--case={folder}", "allow", "ancestry.com", "--yes"),
+        ):
+            code, _, err = run(*args)
+            self.assertEqual(code, 1, args)
+            self.assertIn("two words", err)
+        self.assertFalse(out.exists())
+        self.assertNotIn("allowed", self.case.tree())
+        self.assertEqual(run(f"--case={folder}", "check")[0], 0)
 
 
 class Said(unittest.TestCase):
