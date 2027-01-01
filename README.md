@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/0cbb0bd4-84be-473d-a4af-3088b7e6c7ee
 
 <sub>Photograph: National Park Service. [Credits for every photograph in the invented family](kinsmith/start/demo/CREDITS.md).</sub>
 
-**One sentence starts it, and the page fills in by itself.** Your agent asks about your parents and the papers you have at home. Then it searches, checks and carries on. Leave the page open: new people and links appear while the agents work. Stop when you like and go on another day.
+**One sentence starts it, and the page fills in by itself.** Your agent asks about your parents and the papers you have at home. Then it searches and checks. After about an hour it shows you where it stands and asks whether to go on. Leave the page open: new people and links appear while the agents work. Stop when you like and go on another day.
 
 **Drag a year to see who was alive together.** Each life is a bar on its side of the family, and the page says what happened that year.
 
